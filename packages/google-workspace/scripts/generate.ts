@@ -38,7 +38,7 @@ const SIMPLE_SHAPES: Record<string, readonly [string, string]> = {
 };
 
 /** Google Workspace's provider spec for the shared smithy→SDK compiler. */
-const makeGoogleWorkspaceSpec = (metadata: { baseUrl?: string }): SdkSpec => ({
+const makeGoogleWorkspaceSpec = (metadata: { baseUrl?: string; batchUrl?: string }): SdkSpec => ({
   // Op shapes carry a trailing-underscore suffix when a schema owns their
   // name (see scripts/convert.ts allocOp); strip it so the exported const
   // matches the v0 function name (`Tokeninfo_` → `tokeninfo`).
@@ -47,13 +47,16 @@ const makeGoogleWorkspaceSpec = (metadata: { baseUrl?: string }): SdkSpec => ({
   sourceNote: ".generated-specs (converted Google Discovery documents)",
 
   // Each Google service has its own host: bake `rootUrl + servicePath` from
-  // the model metadata into the op's Http trait (read by GoogleWorkspaceProtocol).
+  // the model metadata into the op's Http trait (read by GoogleWorkspaceProtocol),
+  // with the API's HTTP batch endpoint (`rootUrl + batchPath`, read by
+  // `Batch.batch`) when the discovery document declares one.
   structPipes: ({ httpTrait }) =>
     httpTrait
       ? [
           `T.Http(${JSON.stringify({
             ...(httpTrait as Record<string, unknown>),
             baseUrl: metadata.baseUrl ?? "",
+            ...(metadata.batchUrl ? { batchUrl: metadata.batchUrl } : {}),
           })})`,
         ]
       : [],

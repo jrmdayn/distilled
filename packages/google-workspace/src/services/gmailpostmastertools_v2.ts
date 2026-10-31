@@ -781,6 +781,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "v2/{+name}",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetDomainsRequest" });
@@ -797,6 +798,7 @@ function __c1(j: number): any {
             method: "GET",
             uri: "v2/{+name}",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetDomainsUsersRequest" });
@@ -814,6 +816,7 @@ function __c2(j: number): any {
             method: "GET",
             uri: "v2/{+name}",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetVerificationTokenDomainsRequest" });
@@ -839,6 +842,7 @@ function __c3(j: number): any {
             method: "GET",
             uri: "v2/domains",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListDomainsRequest" });
@@ -866,6 +870,7 @@ function __c4(j: number): any {
             method: "GET",
             uri: "v2/{+parent}/users",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListDomainsUsersRequest" });
@@ -893,6 +898,7 @@ function __c5(j: number): any {
             method: "PATCH",
             uri: "v2/{+name}",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchDomainsUsersRequest" });
@@ -910,6 +916,7 @@ function __c6(j: number): any {
             method: "POST",
             uri: "v2/{+parent}/domainStats:query",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "QueryDomainsDomainStatsRequest" });
@@ -933,6 +940,7 @@ function __c7(j: number): any {
             method: "POST",
             uri: "v2/{+name}:verify",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "VerifyDomainsRequest" });
@@ -957,6 +965,7 @@ function __c8(j: number): any {
             method: "POST",
             uri: "v2/domainStats:batchQuery",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchQueryDomainStatsRequest_" });
@@ -1111,6 +1120,7 @@ function __c10(j: number): any {
             method: "POST",
             uri: "v2/domains",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateDomainsRequest" });
@@ -1149,6 +1159,7 @@ function __c12(j: number): any {
             method: "POST",
             uri: "v2/{+parent}/users",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateDomainsUsersRequest" });
@@ -1179,6 +1190,7 @@ function __c14(j: number): any {
             method: "DELETE",
             uri: "v2/{+name}",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteDomainsRequest" });
@@ -1201,6 +1213,7 @@ function __c16(j: number): any {
             method: "DELETE",
             uri: "v2/{+name}",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteDomainsUsersRequest" });
@@ -1217,6 +1230,7 @@ function __c17(j: number): any {
             method: "GET",
             uri: "v2/{+name}",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetComplianceStatusDomainsRequest" });

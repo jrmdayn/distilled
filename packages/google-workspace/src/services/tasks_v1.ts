@@ -595,6 +595,7 @@ function __c0(j: number): any {
             method: "POST",
             uri: "tasks/v1/lists/{tasklist}/tasks",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertTasksRequest" });
@@ -612,6 +613,7 @@ function __c1(j: number): any {
             method: "GET",
             uri: "tasks/v1/users/@me/lists",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListTasklistsRequest" });
@@ -650,6 +652,7 @@ function __c2(j: number): any {
             method: "GET",
             uri: "tasks/v1/lists/{tasklist}/tasks",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListTasksRequest" });
@@ -681,6 +684,7 @@ function __c3(j: number): any {
             method: "POST",
             uri: "tasks/v1/lists/{tasklist}/tasks/{task}/move",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "MoveTasksRequest" });
@@ -698,6 +702,7 @@ function __c4(j: number): any {
             method: "PATCH",
             uri: "tasks/v1/users/@me/lists/{tasklist}",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchTasklistsRequest" });
@@ -716,6 +721,7 @@ function __c5(j: number): any {
             method: "PATCH",
             uri: "tasks/v1/lists/{tasklist}/tasks/{task}",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchTasksRequest" });
@@ -733,6 +739,7 @@ function __c6(j: number): any {
             method: "PUT",
             uri: "tasks/v1/users/@me/lists/{tasklist}",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateTasklistsRequest" });
@@ -751,6 +758,7 @@ function __c7(j: number): any {
             method: "PUT",
             uri: "tasks/v1/lists/{tasklist}/tasks/{task}",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateTasksRequest" });
@@ -767,6 +775,7 @@ function __c8(j: number): any {
             method: "POST",
             uri: "tasks/v1/lists/{tasklist}/clear",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ClearTasksRequest" });
@@ -789,6 +798,7 @@ function __c10(j: number): any {
             method: "DELETE",
             uri: "tasks/v1/users/@me/lists/{tasklist}",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteTasklistsRequest" });
@@ -806,6 +816,7 @@ function __c11(j: number): any {
             method: "DELETE",
             uri: "tasks/v1/lists/{tasklist}/tasks/{task}",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteTasksRequest" });
@@ -822,6 +833,7 @@ function __c12(j: number): any {
             method: "GET",
             uri: "tasks/v1/users/@me/lists/{tasklist}",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetTasklistsRequest" });
@@ -854,6 +866,7 @@ function __c14(j: number): any {
             method: "GET",
             uri: "tasks/v1/lists/{tasklist}/tasks/{task}",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetTasksRequest" });
@@ -928,6 +941,7 @@ function __c16(j: number): any {
             method: "POST",
             uri: "tasks/v1/users/@me/lists",
             baseUrl: "https://tasks.googleapis.com/",
+            batchUrl: "https://tasks.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertTasklistsRequest" });

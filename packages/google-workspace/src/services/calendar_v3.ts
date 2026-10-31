@@ -1923,6 +1923,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "users/me/calendarList/{calendarId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "GetCalendarListRequest" });
@@ -2013,6 +2014,7 @@ function __c5(j: number): any {
             method: "GET",
             uri: "calendars/{calendarId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "GetCalendarsRequest" });
@@ -2063,6 +2065,7 @@ function __c7(j: number): any {
             method: "GET",
             uri: "colors",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "GetColorsRequest" });
@@ -2101,6 +2104,7 @@ function __c8(j: number): any {
             method: "GET",
             uri: "calendars/{calendarId}/events/{eventId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "GetEventsRequest" });
@@ -2383,6 +2387,7 @@ function __c11(j: number): any {
             method: "GET",
             uri: "users/me/settings/{setting}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "GetSettingsRequest" });
@@ -2416,6 +2421,7 @@ function __c13(j: number): any {
             method: "POST",
             uri: "calendars/{calendarId}/events/import",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "ImportEventsRequest" });
@@ -2434,6 +2440,7 @@ function __c14(j: number): any {
             method: "POST",
             uri: "calendars/{calendarId}/acl",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "InsertAclRequest" });
@@ -2451,6 +2458,7 @@ function __c15(j: number): any {
             method: "POST",
             uri: "users/me/calendarList",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "InsertCalendarListRequest" });
@@ -2467,6 +2475,7 @@ function __c16(j: number): any {
             method: "POST",
             uri: "calendars",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "InsertCalendarsRequest" });
@@ -2490,6 +2499,7 @@ function __c17(j: number): any {
             method: "POST",
             uri: "calendars/{calendarId}/events",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "InsertEventsRequest" });
@@ -2516,6 +2526,7 @@ function __c18(j: number): any {
             method: "GET",
             uri: "calendars/{calendarId}/events/{eventId}/instances",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "InstancesEventsRequest" });
@@ -2558,6 +2569,7 @@ function __c20(j: number): any {
             method: "GET",
             uri: "calendars/{calendarId}/acl",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "ListAclRequest" });
@@ -2592,6 +2604,7 @@ function __c21(j: number): any {
             method: "GET",
             uri: "users/me/calendarList",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "ListCalendarListRequest" });
@@ -2638,6 +2651,7 @@ function __c22(j: number): any {
             method: "GET",
             uri: "calendars/{calendarId}/events",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "ListEventsRequest" });
@@ -2662,6 +2676,7 @@ function __c24(j: number): any {
             method: "GET",
             uri: "users/me/settings",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "ListSettingsRequest" });
@@ -2694,6 +2709,7 @@ function __c25(j: number): any {
             method: "POST",
             uri: "calendars/{calendarId}/events/{eventId}/move",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "MoveEventsRequest" });
@@ -2713,6 +2729,7 @@ function __c26(j: number): any {
             method: "PATCH",
             uri: "calendars/{calendarId}/acl/{ruleId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "PatchAclRequest" });
@@ -2731,6 +2748,7 @@ function __c27(j: number): any {
             method: "PATCH",
             uri: "users/me/calendarList/{calendarId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "PatchCalendarListRequest" });
@@ -2748,6 +2766,7 @@ function __c28(j: number): any {
             method: "PATCH",
             uri: "calendars/{calendarId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "PatchCalendarsRequest" });
@@ -2773,6 +2792,7 @@ function __c29(j: number): any {
             method: "PATCH",
             uri: "calendars/{calendarId}/events/{eventId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "PatchEventsRequest" });
@@ -2808,6 +2828,7 @@ function __c30(j: number): any {
             method: "POST",
             uri: "freeBusy",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "QueryFreebusyRequest" });
@@ -2873,6 +2894,7 @@ function __c31(j: number): any {
             method: "POST",
             uri: "calendars/{calendarId}/events/quickAdd",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "QuickAddEventsRequest" });
@@ -2889,6 +2911,7 @@ function __c32(j: number): any {
             method: "POST",
             uri: "channels/stop",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "StopChannelsRequest" });
@@ -2926,6 +2949,7 @@ function __c34(j: number): any {
             method: "POST",
             uri: "calendars/{calendarId}/transferOwnership",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "TransferOwnershipCalendarsRequest" });
@@ -2945,6 +2969,7 @@ function __c35(j: number): any {
             method: "PUT",
             uri: "calendars/{calendarId}/acl/{ruleId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "UpdateAclRequest" });
@@ -2963,6 +2988,7 @@ function __c36(j: number): any {
             method: "PUT",
             uri: "users/me/calendarList/{calendarId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "UpdateCalendarListRequest" });
@@ -2980,6 +3006,7 @@ function __c37(j: number): any {
             method: "PUT",
             uri: "calendars/{calendarId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "UpdateCalendarsRequest" });
@@ -3005,6 +3032,7 @@ function __c38(j: number): any {
             method: "PUT",
             uri: "calendars/{calendarId}/events/{eventId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "UpdateEventsRequest" });
@@ -3026,6 +3054,7 @@ function __c39(j: number): any {
             method: "POST",
             uri: "calendars/{calendarId}/acl/watch",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "WatchAclRequest" });
@@ -3049,6 +3078,7 @@ function __c40(j: number): any {
             method: "POST",
             uri: "users/me/calendarList/watch",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "WatchCalendarListRequest" });
@@ -3065,6 +3095,7 @@ function __c41(j: number): any {
             method: "POST",
             uri: "calendars/{calendarId}/clear",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "ClearCalendarsRequest" });
@@ -3106,6 +3137,7 @@ function __c43(j: number): any {
             method: "POST",
             uri: "calendars/{calendarId}/events/watch",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "WatchEventsRequest" });
@@ -3125,6 +3157,7 @@ function __c44(j: number): any {
             method: "POST",
             uri: "users/me/settings/watch",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "WatchSettingsRequest" });
@@ -3142,6 +3175,7 @@ function __c45(j: number): any {
             method: "DELETE",
             uri: "calendars/{calendarId}/acl/{ruleId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "DeleteAclRequest" });
@@ -3158,6 +3192,7 @@ function __c46(j: number): any {
             method: "DELETE",
             uri: "users/me/calendarList/{calendarId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "DeleteCalendarListRequest" });
@@ -3174,6 +3209,7 @@ function __c47(j: number): any {
             method: "DELETE",
             uri: "calendars/{calendarId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "DeleteCalendarsRequest" });
@@ -3193,6 +3229,7 @@ function __c48(j: number): any {
             method: "DELETE",
             uri: "calendars/{calendarId}/events/{eventId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "DeleteEventsRequest" });
@@ -3210,6 +3247,7 @@ function __c49(j: number): any {
             method: "GET",
             uri: "calendars/{calendarId}/acl/{ruleId}",
             baseUrl: "https://www.googleapis.com/calendar/v3/",
+            batchUrl: "https://www.googleapis.com/batch/calendar/v3",
           }),
         ),
       ).annotate({ identifier: "GetAclRequest" });

@@ -126,6 +126,7 @@ function __c0(j: number): any {
             method: "POST",
             uri: "groups/v1/groups/{groupId}/archive",
             baseUrl: "https://groupsmigration.googleapis.com/",
+            batchUrl: "https://groupsmigration.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertArchiveRequest" });

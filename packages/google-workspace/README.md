@@ -32,3 +32,34 @@ program.pipe(Effect.provide(Live), Effect.runPromise);
 ## Auth
 
 Required: `GOOGLE_ACCESS_TOKEN`, `GOOGLE_PROJECT_ID`.
+
+## Batching
+
+`Batch.batch` runs calls concurrently and sends them through each API's
+[batch endpoint](https://developers.google.com/workspace/calendar/api/guides/batch)
+as one `multipart/mixed` request instead of one request per call. Each call
+still returns its own result and fails with its own typed error.
+
+```ts
+import { Effect } from "effect";
+import * as Batch from "@distilled.cloud/google-workspace/Batch";
+import { deleteEvents, insertEvents } from "@distilled.cloud/google-workspace/calendar_v3";
+
+const program = Effect.gen(function* () {
+  const [created] = yield* Batch.batch([
+    insertEvents({ calendarId: "primary", body: { summary: "Standup" } }),
+    deleteEvents({ calendarId: "primary", eventId: "stale-event-id" }),
+  ]);
+  return created;
+});
+```
+
+- Calls to different APIs go out as one request per API. A call that makes
+  several requests in sequence has each one batched with whatever the other
+  calls send at the same time.
+- Groups larger than `maxBatchSize` (default 50, the Calendar limit) are
+  split into several batch requests.
+- `{ mode: "result" }` returns every call's outcome as a `Result` instead of
+  failing with the first error.
+- Every part still counts against the API's quota. Batching saves round
+  trips, not quota.

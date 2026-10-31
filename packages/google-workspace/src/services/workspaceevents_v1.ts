@@ -782,6 +782,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "v1/{+name}",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSubscriptionsRequest" });
@@ -800,6 +801,7 @@ function __c1(j: number): any {
             method: "GET",
             uri: "v1/{+name}",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetTasksRequest" });
@@ -817,6 +819,7 @@ function __c2(j: number): any {
             method: "GET",
             uri: "v1/{+name}",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetTasksPushNotificationConfigsRequest" });
@@ -835,6 +838,7 @@ function __c3(j: number): any {
             method: "GET",
             uri: "v1/subscriptions",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListSubscriptionsRequest" });
@@ -863,6 +867,7 @@ function __c4(j: number): any {
             method: "GET",
             uri: "v1/{+parent}/pushNotificationConfigs",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListTasksPushNotificationConfigsRequest" });
@@ -891,6 +896,7 @@ function __c5(j: number): any {
             method: "PATCH",
             uri: "v1/{+name}",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchSubscriptionsRequest" });
@@ -908,6 +914,7 @@ function __c6(j: number): any {
             method: "POST",
             uri: "v1/{+name}:reactivate",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ReactivateSubscriptionsRequest" });
@@ -942,6 +949,7 @@ function __c7(j: number): any {
             method: "POST",
             uri: "v1/message:stream",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "StreamMessageRequest" });
@@ -993,6 +1001,7 @@ function __c9(j: number): any {
             method: "GET",
             uri: "v1/{+name}:subscribe",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SubscribeTasksRequest" });
@@ -1016,6 +1025,7 @@ function __c10(j: number): any {
             method: "POST",
             uri: "v1/{+name}:cancel",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CancelTasksRequest" });
@@ -1121,6 +1131,7 @@ function __c14(j: number): any {
             method: "POST",
             uri: "v1/subscriptions",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateSubscriptionsRequest" });
@@ -1210,6 +1221,7 @@ function __c17(j: number): any {
             method: "POST",
             uri: "v1/{+parent}",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateTasksPushNotificationConfigsRequest" });
@@ -1260,6 +1272,7 @@ function __c20(j: number): any {
             method: "DELETE",
             uri: "v1/{+name}",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteSubscriptionsRequest" });
@@ -1277,6 +1290,7 @@ function __c21(j: number): any {
             method: "DELETE",
             uri: "v1/{+name}",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteTasksPushNotificationConfigsRequest" });
@@ -1299,6 +1313,7 @@ function __c23(j: number): any {
             method: "GET",
             uri: "v1/{+name}",
             baseUrl: "https://workspaceevents.googleapis.com/",
+            batchUrl: "https://workspaceevents.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetOperationsRequest" });

@@ -529,6 +529,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "v1beta1/settings",
             baseUrl: "https://alertcenter.googleapis.com/",
+            batchUrl: "https://alertcenter.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSettingsV1beta1Request" });
@@ -574,6 +575,7 @@ function __c2(j: number): any {
             method: "GET",
             uri: "v1beta1/alerts",
             baseUrl: "https://alertcenter.googleapis.com/",
+            batchUrl: "https://alertcenter.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListAlertsRequest" });
@@ -601,6 +603,7 @@ function __c3(j: number): any {
             method: "GET",
             uri: "v1beta1/alerts/{alertId}/feedback",
             baseUrl: "https://alertcenter.googleapis.com/",
+            batchUrl: "https://alertcenter.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListAlertsFeedbackRequest" });
@@ -632,6 +635,7 @@ function __c4(j: number): any {
             method: "POST",
             uri: "v1beta1/alerts/{alertId}:undelete",
             baseUrl: "https://alertcenter.googleapis.com/",
+            batchUrl: "https://alertcenter.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UndeleteAlertsRequest" });
@@ -649,6 +653,7 @@ function __c5(j: number): any {
             method: "PATCH",
             uri: "v1beta1/settings",
             baseUrl: "https://alertcenter.googleapis.com/",
+            batchUrl: "https://alertcenter.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateSettingsV1beta1Request" });
@@ -672,6 +677,7 @@ function __c6(j: number): any {
             method: "POST",
             uri: "v1beta1/alerts:batchDelete",
             baseUrl: "https://alertcenter.googleapis.com/",
+            batchUrl: "https://alertcenter.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchDeleteAlertsRequest_" });
@@ -726,6 +732,7 @@ function __c9(j: number): any {
             method: "POST",
             uri: "v1beta1/alerts:batchUndelete",
             baseUrl: "https://alertcenter.googleapis.com/",
+            batchUrl: "https://alertcenter.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchUndeleteAlertsRequest_" });
@@ -744,6 +751,7 @@ function __c10(j: number): any {
             method: "POST",
             uri: "v1beta1/alerts/{alertId}/feedback",
             baseUrl: "https://alertcenter.googleapis.com/",
+            batchUrl: "https://alertcenter.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateAlertsFeedbackRequest" });
@@ -776,6 +784,7 @@ function __c12(j: number): any {
             method: "DELETE",
             uri: "v1beta1/alerts/{alertId}",
             baseUrl: "https://alertcenter.googleapis.com/",
+            batchUrl: "https://alertcenter.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteAlertsRequest" });
@@ -795,6 +804,7 @@ function __c13(j: number): any {
             method: "GET",
             uri: "v1beta1/alerts/{alertId}",
             baseUrl: "https://alertcenter.googleapis.com/",
+            batchUrl: "https://alertcenter.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetAlertsRequest" });
@@ -850,6 +860,7 @@ function __c16(j: number): any {
             method: "GET",
             uri: "v1beta1/alerts/{alertId}/metadata",
             baseUrl: "https://alertcenter.googleapis.com/",
+            batchUrl: "https://alertcenter.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetMetadataAlertsRequest" });

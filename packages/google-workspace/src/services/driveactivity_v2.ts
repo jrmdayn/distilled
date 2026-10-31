@@ -707,6 +707,7 @@ function __c0(j: number): any {
             method: "POST",
             uri: "v2/activity:query",
             baseUrl: "https://driveactivity.googleapis.com/",
+            batchUrl: "https://driveactivity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "QueryActivityRequest" });

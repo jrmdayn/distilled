@@ -1073,7 +1073,12 @@ function __c0(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v2/{+name}", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v2/{+name}",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetConferenceRecordsParticipantsRequest" });
   }
@@ -1113,7 +1118,12 @@ function __c2(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v2/{+name}", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v2/{+name}",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetConferenceRecordsParticipantsParticipantSessionsRequest" });
   }
@@ -1137,7 +1147,12 @@ function __c4(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v2/{+name}", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v2/{+name}",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetConferenceRecordsRecordingsRequest" });
   }
@@ -1170,7 +1185,12 @@ function __c6(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v2/{+name}", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v2/{+name}",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetConferenceRecordsSmartNotesRequest" });
   }
@@ -1207,7 +1227,12 @@ function __c9(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v2/{+name}", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v2/{+name}",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetConferenceRecordsTranscriptsRequest" });
   }
@@ -1233,7 +1258,12 @@ function __c11(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v2/{+name}", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v2/{+name}",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetConferenceRecordsTranscriptsEntriesRequest" });
   }
@@ -1260,7 +1290,12 @@ function __c13(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v2/{+name}", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v2/{+name}",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetSpacesRequest" });
   }
@@ -1272,7 +1307,12 @@ function __c14(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v2/{+name}", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v2/{+name}",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetSpacesMembersRequest" });
   }
@@ -1290,6 +1330,7 @@ function __c15(j: number): any {
             method: "GET",
             uri: "v2/conferenceRecords",
             baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListConferenceRecordsRequest" });
@@ -1318,6 +1359,7 @@ function __c16(j: number): any {
             method: "GET",
             uri: "v2/{+parent}/participants",
             baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListConferenceRecordsParticipantsRequest" });
@@ -1347,6 +1389,7 @@ function __c17(j: number): any {
             method: "GET",
             uri: "v2/{+parent}/participantSessions",
             baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListConferenceRecordsParticipantsParticipantSessionsRequest" });
@@ -1374,6 +1417,7 @@ function __c18(j: number): any {
             method: "GET",
             uri: "v2/{+parent}/recordings",
             baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListConferenceRecordsRecordingsRequest" });
@@ -1401,6 +1445,7 @@ function __c19(j: number): any {
             method: "GET",
             uri: "v2/{+parent}/smartNotes",
             baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListConferenceRecordsSmartNotesRequest" });
@@ -1428,6 +1473,7 @@ function __c20(j: number): any {
             method: "GET",
             uri: "v2/{+parent}/transcripts",
             baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListConferenceRecordsTranscriptsRequest" });
@@ -1455,6 +1501,7 @@ function __c21(j: number): any {
             method: "GET",
             uri: "v2/{+parent}/entries",
             baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListConferenceRecordsTranscriptsEntriesRequest" });
@@ -1482,6 +1529,7 @@ function __c22(j: number): any {
             method: "GET",
             uri: "v2/{+parent}/members",
             baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListSpacesMembersRequest" });
@@ -1503,7 +1551,12 @@ function __c23(j: number): any {
           name: S.String.pipe(T.Label()),
           body: S.optional(__S(475, __c29, 11).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "PATCH", uri: "v2/{+name}", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "PATCH",
+            uri: "v2/{+name}",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "PatchSpacesRequest" });
   }
@@ -1517,7 +1570,12 @@ function __c24(j: number): any {
           updateMask: S.optional(S.String.pipe(T.Query())),
           body: S.optional(__S(432, __c27, 0).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "PATCH", uri: "v2/{+name}", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "PATCH",
+            uri: "v2/{+name}",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "PatchSpacesMembersRequest" });
   }
@@ -1550,6 +1608,7 @@ function __c25(j: number): any {
             method: "POST",
             uri: "v2/{+parent}/members:batchUpdate",
             baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchUpdateSpacesMembersRequest" });
@@ -1586,7 +1645,12 @@ function __c28(j: number): any {
         S.Struct({
           body: S.optional(__S(475, __c29, 11).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "POST", uri: "v2/spaces", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "POST",
+            uri: "v2/spaces",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "CreateSpacesRequest" });
   }
@@ -1691,6 +1755,7 @@ function __c30(j: number): any {
             method: "POST",
             uri: "v2/{+parent}/members",
             baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateSpacesMembersRequest" });
@@ -1703,7 +1768,12 @@ function __c31(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "DELETE", uri: "v2/{+name}", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "DELETE",
+            uri: "v2/{+name}",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "DeleteSpacesMembersRequest" });
   }
@@ -1726,6 +1796,7 @@ function __c33(j: number): any {
             method: "POST",
             uri: "v2/{+name}:endActiveConference",
             baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "EndActiveConferenceSpacesRequest" });
@@ -1738,7 +1809,12 @@ function __c34(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v2/{+name}", baseUrl: "https://meet.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v2/{+name}",
+            baseUrl: "https://meet.googleapis.com/",
+            batchUrl: "https://meet.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetConferenceRecordsRequest" });
   }

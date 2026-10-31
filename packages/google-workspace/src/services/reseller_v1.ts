@@ -740,6 +740,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "apps/reseller/v1/customers/{customerId}/subscriptions/{subscriptionId}",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSubscriptionsRequest" });
@@ -754,6 +755,7 @@ function __c1(j: number): any {
             method: "GET",
             uri: "apps/reseller/v1/resellernotify/getwatchdetails",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetwatchdetailsResellernotifyRequest" });
@@ -778,6 +780,7 @@ function __c2(j: number): any {
             method: "POST",
             uri: "apps/reseller/v1/customers",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertCustomersRequest" });
@@ -798,6 +801,7 @@ function __c3(j: number): any {
             method: "POST",
             uri: "apps/reseller/v1/customers/{customerId}/subscriptions",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertSubscriptionsRequest" });
@@ -818,6 +822,7 @@ function __c4(j: number): any {
             method: "GET",
             uri: "apps/reseller/v1/subscriptions",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListSubscriptionsRequest" });
@@ -845,6 +850,7 @@ function __c5(j: number): any {
             method: "PATCH",
             uri: "apps/reseller/v1/customers/{customerId}",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCustomersRequest" });
@@ -861,6 +867,7 @@ function __c6(j: number): any {
             method: "POST",
             uri: "apps/reseller/v1/resellernotify/register",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "RegisterResellernotifyRequest" });
@@ -888,6 +895,7 @@ function __c8(j: number): any {
             method: "POST",
             uri: "apps/reseller/v1/customers/{customerId}/subscriptions/{subscriptionId}/startPaidService",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "StartPaidServiceSubscriptionsRequest" });
@@ -905,6 +913,7 @@ function __c9(j: number): any {
             method: "POST",
             uri: "apps/reseller/v1/customers/{customerId}/subscriptions/{subscriptionId}/suspend",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SuspendSubscriptionsRequest" });
@@ -921,6 +930,7 @@ function __c10(j: number): any {
             method: "POST",
             uri: "apps/reseller/v1/resellernotify/unregister",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UnregisterResellernotifyRequest" });
@@ -938,6 +948,7 @@ function __c11(j: number): any {
             method: "PUT",
             uri: "apps/reseller/v1/customers/{customerId}",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateCustomersRequest" });
@@ -955,6 +966,7 @@ function __c12(j: number): any {
             method: "POST",
             uri: "apps/reseller/v1/customers/{customerId}/subscriptions/{subscriptionId}/activate",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ActivateSubscriptionsRequest" });
@@ -1062,6 +1074,7 @@ function __c15(j: number): any {
             method: "POST",
             uri: "apps/reseller/v1/customers/{customerId}/subscriptions/{subscriptionId}/changePlan",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ChangePlanSubscriptionsRequest" });
@@ -1080,6 +1093,7 @@ function __c16(j: number): any {
             method: "POST",
             uri: "apps/reseller/v1/customers/{customerId}/subscriptions/{subscriptionId}/changeRenewalSettings",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ChangeRenewalSettingsSubscriptionsRequest" });
@@ -1098,6 +1112,7 @@ function __c17(j: number): any {
             method: "POST",
             uri: "apps/reseller/v1/customers/{customerId}/subscriptions/{subscriptionId}/changeSeats",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ChangeSeatsSubscriptionsRequest" });
@@ -1116,6 +1131,7 @@ function __c18(j: number): any {
             method: "DELETE",
             uri: "apps/reseller/v1/customers/{customerId}/subscriptions/{subscriptionId}",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteSubscriptionsRequest" });
@@ -1134,6 +1150,7 @@ function __c19(j: number): any {
             method: "GET",
             uri: "apps/reseller/v1/customers/{customerId}",
             baseUrl: "https://reseller.googleapis.com/",
+            batchUrl: "https://reseller.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCustomersRequest" });

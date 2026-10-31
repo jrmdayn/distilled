@@ -299,6 +299,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "{groupUniqueId}",
             baseUrl: "https://www.googleapis.com/groups/v1/groups/",
+            batchUrl: "https://www.googleapis.com/batch/groupssettings/v1",
           }),
         ),
       ).annotate({ identifier: "GetGroupsRequest" });
@@ -388,6 +389,7 @@ function __c2(j: number): any {
             method: "PATCH",
             uri: "{groupUniqueId}",
             baseUrl: "https://www.googleapis.com/groups/v1/groups/",
+            batchUrl: "https://www.googleapis.com/batch/groupssettings/v1",
           }),
         ),
       ).annotate({ identifier: "PatchGroupsRequest" });
@@ -405,6 +407,7 @@ function __c3(j: number): any {
             method: "PUT",
             uri: "{groupUniqueId}",
             baseUrl: "https://www.googleapis.com/groups/v1/groups/",
+            batchUrl: "https://www.googleapis.com/batch/groupssettings/v1",
           }),
         ),
       ).annotate({ identifier: "UpdateGroupsRequest" });

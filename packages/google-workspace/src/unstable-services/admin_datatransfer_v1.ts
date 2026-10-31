@@ -296,6 +296,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "admin/datatransfer/v1/applications/{applicationId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetApplicationsRequest" });
@@ -341,6 +342,7 @@ function __c3(j: number): any {
             method: "GET",
             uri: "admin/datatransfer/v1/transfers/{dataTransferId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetTransfersRequest" });
@@ -384,6 +386,7 @@ function __c5(j: number): any {
             method: "POST",
             uri: "admin/datatransfer/v1/transfers",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertTransfersRequest" });
@@ -402,6 +405,7 @@ function __c6(j: number): any {
             method: "GET",
             uri: "admin/datatransfer/v1/applications",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListApplicationsRequest" });
@@ -434,6 +438,7 @@ function __c7(j: number): any {
             method: "GET",
             uri: "admin/datatransfer/v1/transfers",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListTransfersRequest" });

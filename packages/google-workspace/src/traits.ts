@@ -36,9 +36,14 @@ export {
  * operation's `uri` is the discovery method `path` (no leading slash,
  * possibly containing RFC 6570 reserved-expansion `{+param}` tokens) and is
  * appended verbatim by the protocol.
+ *
+ * `batchUrl` is `rootUrl + batchPath`: the API's HTTP batch endpoint, which
+ * `Batch.batch` sends grouped calls to. Absent when the discovery document
+ * declares no `batchPath`.
  */
 export interface GoogleWorkspaceHttpTrait extends HttpTrait {
   readonly baseUrl: string;
+  readonly batchUrl?: string;
 }
 
 /** Operation-level HTTP binding carrying the Google Workspace per-service base URL. */

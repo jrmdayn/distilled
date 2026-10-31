@@ -17,8 +17,9 @@
  *
  * Model conventions:
  *   • namespace `com.googleworkspace.<name>_<version>`; metadata carries
- *     `{ service, version, title, baseUrl }` (baseUrl = rootUrl + servicePath,
- *     baked into each op's `T.Http` trait by generate.ts).
+ *     `{ service, version, title, baseUrl, batchUrl? }` (baseUrl = rootUrl +
+ *     servicePath, batchUrl = rootUrl + batchPath, both baked into each op's
+ *     `T.Http` trait by generate.ts).
  *   • operations `ns#<UpperFirst(fn)>` where fn = v0's
  *     `safeIdentifier(method) + Pascal(resource path)` — the generator's
  *     default `lowerFirst` export naming reproduces the v0 function names.
@@ -59,6 +60,8 @@ interface DiscoveryDoc {
   title: string;
   rootUrl: string;
   servicePath: string;
+  /** Path of the API's HTTP batch endpoint, relative to `rootUrl` (e.g. `batch`, `batch/calendar/v3`). */
+  batchPath?: string;
   parameters?: Record<string, ParameterSchema>;
   schemas?: Record<string, SchemaObject>;
   resources?: Record<string, ResourceObject>;
@@ -634,6 +637,7 @@ const convertDoc = (doc: DiscoveryDoc): object => {
       version: doc.version,
       title: doc.title,
       baseUrl: `${doc.rootUrl}${doc.servicePath}`,
+      ...(doc.batchPath ? { batchUrl: `${doc.rootUrl}${doc.batchPath}` } : {}),
     },
     shapes,
   };

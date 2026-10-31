@@ -2814,6 +2814,7 @@ function __c0(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/settings/delegates",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateUsersSettingsDelegatesRequest" });
@@ -2842,6 +2843,7 @@ function __c2(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/settings/filters",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateUsersSettingsFiltersRequest" });
@@ -2893,6 +2895,7 @@ function __c4(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/settings/forwardingAddresses",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateUsersSettingsForwardingAddressesRequest" });
@@ -2921,6 +2924,7 @@ function __c6(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/settings/sendAs",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateUsersSettingsSendAsRequest" });
@@ -2966,6 +2970,7 @@ function __c8(j: number): any {
             method: "DELETE",
             uri: "gmail/v1/users/{userId}/drafts/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersDraftsRequest" });
@@ -2983,6 +2988,7 @@ function __c9(j: number): any {
             method: "DELETE",
             uri: "gmail/v1/users/{userId}/labels/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersLabelsRequest" });
@@ -3000,6 +3006,7 @@ function __c10(j: number): any {
             method: "DELETE",
             uri: "gmail/v1/users/{userId}/messages/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersMessagesRequest" });
@@ -3017,6 +3024,7 @@ function __c11(j: number): any {
             method: "DELETE",
             uri: "gmail/v1/users/{userId}/settings/cse/identities/{cseEmailAddress}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersSettingsCseIdentitiesRequest" });
@@ -3034,6 +3042,7 @@ function __c12(j: number): any {
             method: "DELETE",
             uri: "gmail/v1/users/{userId}/settings/delegates/{delegateEmail}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersSettingsDelegatesRequest" });
@@ -3051,6 +3060,7 @@ function __c13(j: number): any {
             method: "DELETE",
             uri: "gmail/v1/users/{userId}/settings/filters/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersSettingsFiltersRequest" });
@@ -3068,6 +3078,7 @@ function __c14(j: number): any {
             method: "DELETE",
             uri: "gmail/v1/users/{userId}/settings/forwardingAddresses/{forwardingEmail}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersSettingsForwardingAddressesRequest" });
@@ -3085,6 +3096,7 @@ function __c15(j: number): any {
             method: "DELETE",
             uri: "gmail/v1/users/{userId}/settings/sendAs/{sendAsEmail}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersSettingsSendAsRequest" });
@@ -3103,6 +3115,7 @@ function __c16(j: number): any {
             method: "DELETE",
             uri: "gmail/v1/users/{userId}/settings/sendAs/{sendAsEmail}/smimeInfo/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersSettingsSendAsSmimeInfoRequest" });
@@ -3120,6 +3133,7 @@ function __c17(j: number): any {
             method: "DELETE",
             uri: "gmail/v1/users/{userId}/threads/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersThreadsRequest" });
@@ -3138,6 +3152,7 @@ function __c18(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/settings/cse/keypairs/{keyPairId}:disable",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DisableUsersSettingsCseKeypairsRequest" });
@@ -3156,6 +3171,7 @@ function __c19(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/settings/cse/keypairs/{keyPairId}:enable",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "EnableUsersSettingsCseKeypairsRequest" });
@@ -3172,6 +3188,7 @@ function __c20(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/autoForwarding",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetAutoForwardingUsersSettingsRequest" });
@@ -3200,6 +3217,7 @@ function __c22(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/imap",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetImapUsersSettingsRequest" });
@@ -3229,6 +3247,7 @@ function __c24(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/language",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetLanguageUsersSettingsRequest" });
@@ -3255,6 +3274,7 @@ function __c26(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/pop",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetPopUsersSettingsRequest" });
@@ -3282,6 +3302,7 @@ function __c28(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/profile",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetProfileUsersRequest" });
@@ -3309,6 +3330,7 @@ function __c29(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/drafts/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersDraftsRequest" });
@@ -3326,6 +3348,7 @@ function __c30(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/labels/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersLabelsRequest" });
@@ -3345,6 +3368,7 @@ function __c31(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/messages/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersMessagesRequest" });
@@ -3363,6 +3387,7 @@ function __c32(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/messages/{messageId}/attachments/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersMessagesAttachmentsRequest" });
@@ -3380,6 +3405,7 @@ function __c33(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/cse/identities/{cseEmailAddress}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersSettingsCseIdentitiesRequest" });
@@ -3397,6 +3423,7 @@ function __c34(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/cse/keypairs/{keyPairId}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersSettingsCseKeypairsRequest" });
@@ -3414,6 +3441,7 @@ function __c35(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/delegates/{delegateEmail}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersSettingsDelegatesRequest" });
@@ -3431,6 +3459,7 @@ function __c36(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/filters/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersSettingsFiltersRequest" });
@@ -3448,6 +3477,7 @@ function __c37(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/forwardingAddresses/{forwardingEmail}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersSettingsForwardingAddressesRequest" });
@@ -3471,6 +3501,7 @@ function __c38(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/messages/batchDelete",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchDeleteUsersMessagesRequest" });
@@ -3502,6 +3533,7 @@ function __c41(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/sendAs/{sendAsEmail}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersSettingsSendAsRequest" });
@@ -3520,6 +3552,7 @@ function __c42(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/sendAs/{sendAsEmail}/smimeInfo/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersSettingsSendAsSmimeInfoRequest" });
@@ -3555,6 +3588,7 @@ function __c44(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/threads/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersThreadsRequest" });
@@ -3590,6 +3624,7 @@ function __c47(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/vacation",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetVacationUsersSettingsRequest" });
@@ -3628,6 +3663,7 @@ function __c49(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/messages/import",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ImportUsersMessagesRequest" });
@@ -3647,6 +3683,7 @@ function __c50(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/messages",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertUsersMessagesRequest" });
@@ -3665,6 +3702,7 @@ function __c51(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/settings/sendAs/{sendAsEmail}/smimeInfo",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertUsersSettingsSendAsSmimeInfoRequest" });
@@ -3685,6 +3723,7 @@ function __c52(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/drafts",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersDraftsRequest" });
@@ -3718,6 +3757,7 @@ function __c53(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/history",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersHistoryRequest" });
@@ -3772,6 +3812,7 @@ function __c54(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/labels",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersLabelsRequest" });
@@ -3807,6 +3848,7 @@ function __c55(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/messages/batchModify",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchModifyUsersMessagesRequest" });
@@ -3850,6 +3892,7 @@ function __c57(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/messages",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersMessagesRequest" });
@@ -3876,6 +3919,7 @@ function __c58(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/cse/identities",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersSettingsCseIdentitiesRequest" });
@@ -3903,6 +3947,7 @@ function __c59(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/cse/keypairs",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersSettingsCseKeypairsRequest" });
@@ -3928,6 +3973,7 @@ function __c60(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/delegates",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersSettingsDelegatesRequest" });
@@ -3952,6 +3998,7 @@ function __c61(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/filters",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersSettingsFiltersRequest" });
@@ -3976,6 +4023,7 @@ function __c62(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/forwardingAddresses",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersSettingsForwardingAddressesRequest" });
@@ -4000,6 +4048,7 @@ function __c63(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/sendAs",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersSettingsSendAsRequest" });
@@ -4025,6 +4074,7 @@ function __c64(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/settings/sendAs/{sendAsEmail}/smimeInfo",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersSettingsSendAsSmimeInfoRequest" });
@@ -4054,6 +4104,7 @@ function __c65(j: number): any {
             method: "GET",
             uri: "gmail/v1/users/{userId}/threads",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersThreadsRequest" });
@@ -4091,6 +4142,7 @@ function __c66(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/messages/{id}/modify",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ModifyUsersMessagesRequest" });
@@ -4108,6 +4160,7 @@ function __c67(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/drafts",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateUsersDraftsRequest" });
@@ -4197,6 +4250,7 @@ function __c71(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/threads/{id}/modify",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ModifyUsersThreadsRequest" });
@@ -4215,6 +4269,7 @@ function __c72(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/settings/cse/keypairs/{keyPairId}:obliterate",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ObliterateUsersSettingsCseKeypairsRequest" });
@@ -4233,6 +4288,7 @@ function __c73(j: number): any {
             method: "PATCH",
             uri: "gmail/v1/users/{userId}/labels/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchUsersLabelsRequest" });
@@ -4251,6 +4307,7 @@ function __c74(j: number): any {
             method: "PATCH",
             uri: "gmail/v1/users/{userId}/settings/cse/identities/{emailAddress}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchUsersSettingsCseIdentitiesRequest" });
@@ -4269,6 +4326,7 @@ function __c75(j: number): any {
             method: "PATCH",
             uri: "gmail/v1/users/{userId}/settings/sendAs/{sendAsEmail}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchUsersSettingsSendAsRequest" });
@@ -4286,6 +4344,7 @@ function __c76(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/drafts/send",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SendUsersDraftsRequest" });
@@ -4303,6 +4362,7 @@ function __c77(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/messages/send",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SendUsersMessagesRequest" });
@@ -4321,6 +4381,7 @@ function __c78(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/settings/sendAs/{sendAsEmail}/smimeInfo/{id}/setDefault",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SetDefaultUsersSettingsSendAsSmimeInfoRequest" });
@@ -4337,6 +4398,7 @@ function __c79(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/stop",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "StopUsersRequest" });
@@ -4354,6 +4416,7 @@ function __c80(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/messages/{id}/trash",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "TrashUsersMessagesRequest" });
@@ -4371,6 +4434,7 @@ function __c81(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/labels",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateUsersLabelsRequest" });
@@ -4414,6 +4478,7 @@ function __c83(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/threads/{id}/trash",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "TrashUsersThreadsRequest" });
@@ -4431,6 +4496,7 @@ function __c84(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/messages/{id}/untrash",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UntrashUsersMessagesRequest" });
@@ -4448,6 +4514,7 @@ function __c85(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/threads/{id}/untrash",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UntrashUsersThreadsRequest" });
@@ -4465,6 +4532,7 @@ function __c86(j: number): any {
             method: "PUT",
             uri: "gmail/v1/users/{userId}/settings/autoForwarding",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateAutoForwardingUsersSettingsRequest" });
@@ -4482,6 +4550,7 @@ function __c87(j: number): any {
             method: "PUT",
             uri: "gmail/v1/users/{userId}/settings/imap",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateImapUsersSettingsRequest" });
@@ -4499,6 +4568,7 @@ function __c88(j: number): any {
             method: "PUT",
             uri: "gmail/v1/users/{userId}/settings/language",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateLanguageUsersSettingsRequest" });
@@ -4516,6 +4586,7 @@ function __c89(j: number): any {
             method: "PUT",
             uri: "gmail/v1/users/{userId}/settings/pop",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdatePopUsersSettingsRequest" });
@@ -4534,6 +4605,7 @@ function __c90(j: number): any {
             method: "PUT",
             uri: "gmail/v1/users/{userId}/drafts/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateUsersDraftsRequest" });
@@ -4552,6 +4624,7 @@ function __c91(j: number): any {
             method: "PUT",
             uri: "gmail/v1/users/{userId}/labels/{id}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateUsersLabelsRequest" });
@@ -4570,6 +4643,7 @@ function __c92(j: number): any {
             method: "PUT",
             uri: "gmail/v1/users/{userId}/settings/sendAs/{sendAsEmail}",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateUsersSettingsSendAsRequest" });
@@ -4587,6 +4661,7 @@ function __c93(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/settings/cse/identities",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateUsersSettingsCseIdentitiesRequest" });
@@ -4623,6 +4698,7 @@ function __c95(j: number): any {
             method: "PUT",
             uri: "gmail/v1/users/{userId}/settings/vacation",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateVacationUsersSettingsRequest" });
@@ -4640,6 +4716,7 @@ function __c96(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/settings/sendAs/{sendAsEmail}/verify",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "VerifyUsersSettingsSendAsRequest" });
@@ -4666,6 +4743,7 @@ function __c97(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/watch",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "WatchUsersRequest" });
@@ -4691,6 +4769,7 @@ function __c98(j: number): any {
             method: "POST",
             uri: "gmail/v1/users/{userId}/settings/cse/keypairs",
             baseUrl: "https://gmail.googleapis.com/",
+            batchUrl: "https://gmail.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateUsersSettingsCseKeypairsRequest" });

@@ -5258,6 +5258,7 @@ function __c0(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/{+parent}/chrome/printServers:batchDeletePrintServers",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchDeletePrintServersCustomersChromePrintServersRequest" });
@@ -5282,6 +5283,7 @@ function __c1(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/customers/{customerKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCustomersRequest" });
@@ -5301,6 +5303,7 @@ function __c2(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/{+name}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCustomersChromePrintersRequest" });
@@ -5319,6 +5322,7 @@ function __c3(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/{+name}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCustomersChromePrintServersRequest" });
@@ -5336,6 +5340,7 @@ function __c4(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/groups/{groupKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchGroupsRequest" });
@@ -5354,6 +5359,7 @@ function __c5(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/groups/{groupKey}/members/{memberKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchMembersRequest" });
@@ -5372,6 +5378,7 @@ function __c6(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/customer/{customerId}/orgunits/{+orgUnitPath}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchOrgunitsRequest" });
@@ -5391,6 +5398,7 @@ function __c7(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/customer/{customer}/resources/buildings/{buildingId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchResourcesBuildingsRequest" });
@@ -5409,6 +5417,7 @@ function __c8(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/customer/{customer}/resources/calendars/{calendarResourceId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchResourcesCalendarsRequest" });
@@ -5427,6 +5436,7 @@ function __c9(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/customer/{customer}/resources/features/{featureKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchResourcesFeaturesRequest" });
@@ -5445,6 +5455,7 @@ function __c10(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/customer/{customer}/roles/{roleId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchRolesRequest" });
@@ -5464,6 +5475,7 @@ function __c11(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customerId}/devices/chromeos:countChromeOsDevices",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CountChromeOsDevicesCustomerDevicesChromeosRequest" });
@@ -5488,6 +5500,7 @@ function __c12(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/customer/{customerId}/schemas/{schemaKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchSchemasRequest" });
@@ -5505,6 +5518,7 @@ function __c13(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/users/{userKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchUsersRequest" });
@@ -5522,6 +5536,7 @@ function __c14(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/users/{userKey}/photos/thumbnail",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchUsersPhotosRequest" });
@@ -5546,6 +5561,7 @@ function __c15(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customer}/resources/features/{oldName}/rename",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "RenameResourcesFeaturesRequest" });
@@ -5562,6 +5578,7 @@ function __c16(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/users/{userKey}/signOut",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SignOutUsersRequest" });
@@ -5578,6 +5595,7 @@ function __c17(j: number): any {
             method: "POST",
             uri: "admin/directory_v1/channels/stop",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "StopChannelsRequest" });
@@ -5615,6 +5633,7 @@ function __c19(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/users/{userKey}/twoStepVerification/turnOff",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "TurnOffTwoStepVerificationRequest" });
@@ -5638,6 +5657,7 @@ function __c20(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/users/{userKey}/undelete",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UndeleteUsersRequest" });
@@ -5657,6 +5677,7 @@ function __c21(j: number): any {
             method: "PUT",
             uri: "admin/directory/v1/customer/{customerId}/devices/chromeos/{deviceId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateChromeosdevicesRequest" });
@@ -5674,6 +5695,7 @@ function __c22(j: number): any {
             method: "PUT",
             uri: "admin/directory/v1/customers/{customerKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateCustomersRequest" });
@@ -5691,6 +5713,7 @@ function __c23(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/{+parent}/chrome/printers",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCustomersChromePrintersRequest" });
@@ -5708,6 +5731,7 @@ function __c24(j: number): any {
             method: "PUT",
             uri: "admin/directory/v1/groups/{groupKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateGroupsRequest" });
@@ -5726,6 +5750,7 @@ function __c25(j: number): any {
             method: "PUT",
             uri: "admin/directory/v1/groups/{groupKey}/members/{memberKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateMembersRequest" });
@@ -5744,6 +5769,7 @@ function __c26(j: number): any {
             method: "PUT",
             uri: "admin/directory/v1/customer/{customerId}/orgunits/{+orgUnitPath}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateOrgunitsRequest" });
@@ -5763,6 +5789,7 @@ function __c27(j: number): any {
             method: "PUT",
             uri: "admin/directory/v1/customer/{customer}/resources/buildings/{buildingId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateResourcesBuildingsRequest" });
@@ -5781,6 +5808,7 @@ function __c28(j: number): any {
             method: "PUT",
             uri: "admin/directory/v1/customer/{customer}/resources/calendars/{calendarResourceId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateResourcesCalendarsRequest" });
@@ -5799,6 +5827,7 @@ function __c29(j: number): any {
             method: "PUT",
             uri: "admin/directory/v1/customer/{customer}/resources/features/{featureKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateResourcesFeaturesRequest" });
@@ -5817,6 +5846,7 @@ function __c30(j: number): any {
             method: "PUT",
             uri: "admin/directory/v1/customer/{customer}/roles/{roleId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateRolesRequest" });
@@ -5835,6 +5865,7 @@ function __c31(j: number): any {
             method: "PUT",
             uri: "admin/directory/v1/customer/{customerId}/schemas/{schemaKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateSchemasRequest" });
@@ -5852,6 +5883,7 @@ function __c32(j: number): any {
             method: "PUT",
             uri: "admin/directory/v1/users/{userKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateUsersRequest" });
@@ -5869,6 +5901,7 @@ function __c33(j: number): any {
             method: "PUT",
             uri: "admin/directory/v1/users/{userKey}/photos/thumbnail",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateUsersPhotosRequest" });
@@ -5886,6 +5919,7 @@ function __c34(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/{+parent}/chrome/printServers",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCustomersChromePrintServersRequest" });
@@ -5914,6 +5948,7 @@ function __c35(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/users/watch",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "WatchUsersRequest" });
@@ -5932,6 +5967,7 @@ function __c36(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/users/{userKey}/aliases/watch",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "WatchUsersAliasesRequest" });
@@ -5955,6 +5991,7 @@ function __c37(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/users:createGuest",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateGuestUsersRequest" });
@@ -6048,6 +6085,7 @@ function __c39(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/users/{userKey}/asps/{codeId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteAspsRequest" });
@@ -6064,6 +6102,7 @@ function __c40(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/{+name}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCustomersChromePrintersRequest" });
@@ -6080,6 +6119,7 @@ function __c41(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/{+name}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCustomersChromePrintServersRequest" });
@@ -6097,6 +6137,7 @@ function __c42(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/customer/{customer}/domainaliases/{domainAliasName}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteDomainAliasesRequest" });
@@ -6114,6 +6155,7 @@ function __c43(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/customer/{customer}/domains/{domainName}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteDomainsRequest" });
@@ -6130,6 +6172,7 @@ function __c44(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/groups/{groupKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteGroupsRequest" });
@@ -6147,6 +6190,7 @@ function __c45(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/groups/{groupKey}/aliases/{alias}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteGroupsAliasesRequest" });
@@ -6164,6 +6208,7 @@ function __c46(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/groups/{groupKey}/members/{memberKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteMembersRequest" });
@@ -6181,6 +6226,7 @@ function __c47(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/customer/{customerId}/devices/mobile/{resourceId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteMobiledevicesRequest" });
@@ -6198,6 +6244,7 @@ function __c48(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/customer/{customerId}/orgunits/{+orgUnitPath}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteOrgunitsRequest" });
@@ -6215,6 +6262,7 @@ function __c49(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/customer/{customer}/resources/buildings/{buildingId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteResourcesBuildingsRequest" });
@@ -6232,6 +6280,7 @@ function __c50(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/customer/{customer}/resources/calendars/{calendarResourceId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteResourcesCalendarsRequest" });
@@ -6249,6 +6298,7 @@ function __c51(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/customer/{customer}/resources/features/{featureKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteResourcesFeaturesRequest" });
@@ -6266,6 +6316,7 @@ function __c52(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/customer/{customer}/roleassignments/{roleAssignmentId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteRoleAssignmentsRequest" });
@@ -6283,6 +6334,7 @@ function __c53(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/customer/{customer}/roles/{roleId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteRolesRequest" });
@@ -6300,6 +6352,7 @@ function __c54(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/customer/{customerId}/schemas/{schemaKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteSchemasRequest" });
@@ -6317,6 +6370,7 @@ function __c55(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/users/{userKey}/tokens/{clientId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteTokensRequest" });
@@ -6333,6 +6387,7 @@ function __c56(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/users/{userKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersRequest" });
@@ -6350,6 +6405,7 @@ function __c57(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/users/{userKey}/aliases/{alias}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersAliasesRequest" });
@@ -6366,6 +6422,7 @@ function __c58(j: number): any {
             method: "DELETE",
             uri: "admin/directory/v1/users/{userKey}/photos/thumbnail",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUsersPhotosRequest" });
@@ -6382,6 +6439,7 @@ function __c59(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/users/{userKey}/verificationCodes/generate",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GenerateVerificationCodesRequest" });
@@ -6399,6 +6457,7 @@ function __c60(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/users/{userKey}/asps/{codeId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetAspsRequest" });
@@ -6433,6 +6492,7 @@ function __c62(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customerId}/devices/chromeos/{deviceId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetChromeosdevicesRequest" });
@@ -6691,6 +6751,7 @@ function __c65(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customerId}/devices/chromeos/{deviceId}/commands/{commandId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCustomerDevicesChromeosCommandsRequest" });
@@ -6728,6 +6789,7 @@ function __c66(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customers/{customerKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCustomersRequest" });
@@ -6785,6 +6847,7 @@ function __c68(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customerId}/devices/chromeos/{resourceId}/action",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ActionChromeosdevicesRequest" });
@@ -6809,6 +6872,7 @@ function __c70(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/{+name}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCustomersChromePrintersRequest" });
@@ -6825,6 +6889,7 @@ function __c71(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/{+name}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCustomersChromePrintServersRequest" });
@@ -6842,6 +6907,7 @@ function __c72(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/domainaliases/{domainAliasName}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetDomainAliasesRequest" });
@@ -6874,6 +6940,7 @@ function __c74(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/domains/{domainName}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetDomainsRequest" });
@@ -6912,6 +6979,7 @@ function __c77(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/groups/{groupKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetGroupsRequest" });
@@ -6958,6 +7026,7 @@ function __c79(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/groups/{groupKey}/members/{memberKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetMembersRequest" });
@@ -6993,6 +7062,7 @@ function __c81(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customerId}/devices/mobile/{resourceId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetMobiledevicesRequest" });
@@ -7071,6 +7141,7 @@ function __c83(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customerId}/orgunits/{+orgUnitPath}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetOrgunitsRequest" });
@@ -7106,6 +7177,7 @@ function __c85(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/resources/buildings/{buildingId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetResourcesBuildingsRequest" });
@@ -7159,6 +7231,7 @@ function __c87(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/resources/calendars/{calendarResourceId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetResourcesCalendarsRequest" });
@@ -7207,6 +7280,7 @@ function __c89(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customerId}/devices/mobile/{resourceId}/action",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ActionMobiledevicesRequest" });
@@ -7224,6 +7298,7 @@ function __c90(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/resources/features/{featureKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetResourcesFeaturesRequest" });
@@ -7253,6 +7328,7 @@ function __c92(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/roleassignments/{roleAssignmentId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetRoleAssignmentsRequest" });
@@ -7295,6 +7371,7 @@ function __c94(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/roles/{roleId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetRolesRequest" });
@@ -7338,6 +7415,7 @@ function __c96(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customerId}/schemas/{schemaKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSchemasRequest" });
@@ -7394,6 +7472,7 @@ function __c98(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/users/{userKey}/tokens/{clientId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetTokensRequest" });
@@ -7430,6 +7509,7 @@ function __c100(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/users/{userKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersRequest" });
@@ -7446,6 +7526,7 @@ function __c101(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/users/{userKey}/photos/thumbnail",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUsersPhotosRequest" });
@@ -7480,6 +7561,7 @@ function __c103(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/groups/{groupKey}/hasMember/{memberKey}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "HasMemberMembersRequest" });
@@ -7503,6 +7585,7 @@ function __c104(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customer}/domainaliases",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertDomainAliasesRequest" });
@@ -7520,6 +7603,7 @@ function __c105(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customer}/domains",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertDomainsRequest" });
@@ -7545,6 +7629,7 @@ function __c106(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customerId}/devices/chromeos:batchChangeStatus",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchChangeStatusCustomerDevicesChromeosRequest" });
@@ -7599,6 +7684,7 @@ function __c109(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/groups",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertGroupsRequest" });
@@ -7616,6 +7702,7 @@ function __c110(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/groups/{groupKey}/aliases",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertGroupsAliasesRequest" });
@@ -7647,6 +7734,7 @@ function __c112(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/groups/{groupKey}/members",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertMembersRequest" });
@@ -7664,6 +7752,7 @@ function __c113(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customerId}/orgunits",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertOrgunitsRequest" });
@@ -7682,6 +7771,7 @@ function __c114(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customer}/resources/buildings",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertResourcesBuildingsRequest" });
@@ -7699,6 +7789,7 @@ function __c115(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customer}/resources/calendars",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertResourcesCalendarsRequest" });
@@ -7716,6 +7807,7 @@ function __c116(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customer}/resources/features",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertResourcesFeaturesRequest" });
@@ -7733,6 +7825,7 @@ function __c117(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customer}/roleassignments",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertRoleAssignmentsRequest" });
@@ -7750,6 +7843,7 @@ function __c118(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customer}/roles",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertRolesRequest" });
@@ -7767,6 +7861,7 @@ function __c119(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customerId}/schemas",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertSchemasRequest" });
@@ -7799,6 +7894,7 @@ function __c120(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/{+parent}/chrome/printers:batchCreatePrinters",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchCreatePrintersCustomersChromePrintersRequest" });
@@ -7873,6 +7969,7 @@ function __c124(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/users",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertUsersRequest" });
@@ -7890,6 +7987,7 @@ function __c125(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/users/{userKey}/aliases",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertUsersAliasesRequest" });
@@ -7906,6 +8004,7 @@ function __c126(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/users/{userKey}/verificationCodes/invalidate",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InvalidateVerificationCodesRequest" });
@@ -7931,6 +8030,7 @@ function __c127(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customerId}/devices/chromeos/{deviceId}:issueCommand",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "IssueCommandCustomerDevicesChromeosRequest" });
@@ -7953,6 +8053,7 @@ function __c128(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/users/{userKey}/asps",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListAspsRequest" });
@@ -7987,6 +8088,7 @@ function __c129(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customerId}/devices/chromeos",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListChromeosdevicesRequest" });
@@ -8019,6 +8121,7 @@ function __c130(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/{+parent}/chrome/printers",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCustomersChromePrintersRequest" });
@@ -8047,6 +8150,7 @@ function __c131(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/{+parent}/chrome/printServers",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCustomersChromePrintServersRequest" });
@@ -8071,6 +8175,7 @@ function __c132(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/domainaliases",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListDomainAliasesRequest" });
@@ -8095,6 +8200,7 @@ function __c133(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/domains",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListDomainsRequest" });
@@ -8137,6 +8243,7 @@ function __c134(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/{+parent}/chrome/printServers:batchCreatePrintServers",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchCreatePrintServersCustomersChromePrintServersRequest" });
@@ -8204,6 +8311,7 @@ function __c138(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/groups",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListGroupsRequest" });
@@ -8231,6 +8339,7 @@ function __c139(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/groups/{groupKey}/aliases",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListGroupsAliasesRequest" });
@@ -8265,6 +8374,7 @@ function __c141(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/groups/{groupKey}/members",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListMembersRequest" });
@@ -8298,6 +8408,7 @@ function __c142(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customerId}/devices/mobile",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListMobiledevicesRequest" });
@@ -8327,6 +8438,7 @@ function __c143(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customerId}/orgunits",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListOrgunitsRequest" });
@@ -8356,6 +8468,7 @@ function __c144(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/{+parent}/chrome/printers:listPrinterModels",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListPrinterModelsCustomersChromePrintersRequest" });
@@ -8389,6 +8502,7 @@ function __c145(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/roles/ALL/privileges",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListPrivilegesRequest" });
@@ -8429,6 +8543,7 @@ function __c146(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/resources/buildings",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListResourcesBuildingsRequest" });
@@ -8460,6 +8575,7 @@ function __c147(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/resources/calendars",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListResourcesCalendarsRequest" });
@@ -8489,6 +8605,7 @@ function __c148(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/resources/features",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListResourcesFeaturesRequest" });
@@ -8523,6 +8640,7 @@ function __c149(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/{+parent}/chrome/printers:batchDeletePrinters",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchDeletePrintersCustomersChromePrintersRequest" });
@@ -8551,6 +8669,7 @@ function __c150(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/roleassignments",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListRoleAssignmentsRequest" });
@@ -8580,6 +8699,7 @@ function __c151(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customer}/roles",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListRolesRequest" });
@@ -8607,6 +8727,7 @@ function __c152(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/customer/{customerId}/schemas",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListSchemasRequest" });
@@ -8633,6 +8754,7 @@ function __c153(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/users/{userKey}/tokens",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListTokensRequest" });
@@ -8670,6 +8792,7 @@ function __c154(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/users",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersRequest" });
@@ -8699,6 +8822,7 @@ function __c155(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/users/{userKey}/aliases",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersAliasesRequest" });
@@ -8715,6 +8839,7 @@ function __c156(j: number): any {
             method: "GET",
             uri: "admin/directory/v1/users/{userKey}/verificationCodes",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListVerificationCodesRequest" });
@@ -8757,6 +8882,7 @@ function __c157(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/users/{userKey}/makeAdmin",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "MakeAdminUsersRequest" });
@@ -8781,6 +8907,7 @@ function __c158(j: number): any {
             method: "POST",
             uri: "admin/directory/v1/customer/{customerId}/devices/chromeos/moveDevicesToOu",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "MoveDevicesToOuChromeosdevicesRequest" });
@@ -8800,6 +8927,7 @@ function __c159(j: number): any {
             method: "PATCH",
             uri: "admin/directory/v1/customer/{customerId}/devices/chromeos/{deviceId}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchChromeosdevicesRequest" });

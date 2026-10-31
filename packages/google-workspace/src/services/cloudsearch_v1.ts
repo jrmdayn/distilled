@@ -2946,6 +2946,7 @@ function __c0(j: number): any {
             method: "DELETE",
             uri: "v1/settings/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteSettingsDatasourcesRequest" });
@@ -2963,6 +2964,7 @@ function __c1(j: number): any {
             method: "DELETE",
             uri: "v1/settings/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteSettingsSearchapplicationsRequest" });
@@ -2977,6 +2979,7 @@ function __c2(j: number): any {
             method: "GET",
             uri: "v1/settings/customer",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCustomerSettingsRequest" });
@@ -3021,6 +3024,7 @@ function __c4(j: number): any {
             method: "GET",
             uri: "v1/indexing/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetIndexingDatasourcesItemsRequest" });
@@ -3236,6 +3240,7 @@ function __c8(j: number): any {
             method: "GET",
             uri: "v1/stats/index",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetIndexStatsRequest" });
@@ -3282,6 +3287,7 @@ function __c10(j: number): any {
             method: "GET",
             uri: "v1/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetOperationsRequest" });
@@ -3303,6 +3309,7 @@ function __c11(j: number): any {
             method: "GET",
             uri: "v1/stats/query",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetQueryStatsRequest" });
@@ -3349,6 +3356,7 @@ function __c13(j: number): any {
             method: "GET",
             uri: "v1/indexing/{+name}/schema",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSchemaIndexingDatasourcesRequest" });
@@ -3545,6 +3553,7 @@ function __c15(j: number): any {
             method: "GET",
             uri: "v1/stats/searchapplication",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSearchapplicationStatsRequest" });
@@ -3582,6 +3591,7 @@ function __c16(j: number): any {
             method: "GET",
             uri: "v1/stats/session",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSessionStatsRequest" });
@@ -3614,6 +3624,7 @@ function __c17(j: number): any {
             method: "GET",
             uri: "v1/settings/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSettingsDatasourcesRequest" });
@@ -3631,6 +3642,7 @@ function __c18(j: number): any {
             method: "GET",
             uri: "v1/settings/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSettingsSearchapplicationsRequest" });
@@ -3653,6 +3665,7 @@ function __c19(j: number): any {
             method: "GET",
             uri: "v1/stats/index/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetStatsIndexDatasourcesRequest" });
@@ -3691,6 +3704,7 @@ function __c20(j: number): any {
             method: "GET",
             uri: "v1/stats/query/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetStatsQuerySearchapplicationsRequest" });
@@ -3729,6 +3743,7 @@ function __c21(j: number): any {
             method: "GET",
             uri: "v1/stats/session/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetStatsSessionSearchapplicationsRequest" });
@@ -3766,6 +3781,7 @@ function __c22(j: number): any {
             method: "GET",
             uri: "v1/stats/user/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetStatsUserSearchapplicationsRequest" });
@@ -3804,6 +3820,7 @@ function __c23(j: number): any {
             method: "GET",
             uri: "v1/stats/user",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUserStatsRequest" });
@@ -3854,6 +3871,7 @@ function __c24(j: number): any {
             method: "POST",
             uri: "v1/indexing/{+name}:index",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "IndexIndexingDatasourcesItemsRequest" });
@@ -3870,6 +3888,7 @@ function __c25(j: number): any {
             method: "POST",
             uri: "v1:initializeCustomer",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InitializeCustomerV1Request" });
@@ -3895,6 +3914,7 @@ function __c27(j: number): any {
             method: "GET",
             uri: "v1/debug/{+parent}/unmappedids",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListDebugDatasourcesItemsUnmappedidsRequest" });
@@ -3935,6 +3955,7 @@ function __c29(j: number): any {
             method: "GET",
             uri: "v1/debug/{+parent}/unmappedids",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListDebugIdentitysourcesUnmappedidsRequest" });
@@ -3956,6 +3977,7 @@ function __c30(j: number): any {
             method: "GET",
             uri: "v1/debug/{+parent}/items:forunmappedidentity",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListForunmappedidentityDebugIdentitysourcesItemsRequest" });
@@ -3984,6 +4006,7 @@ function __c31(j: number): any {
             method: "GET",
             uri: "v1/indexing/{+name}/items",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListIndexingDatasourcesItemsRequest" });
@@ -4017,6 +4040,7 @@ function __c33(j: number): any {
             method: "GET",
             uri: "v1/{+name}/lro",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListOperationsLroRequest" });
@@ -4049,6 +4073,7 @@ function __c34(j: number): any {
             method: "GET",
             uri: "v1/query/sources",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListQuerySourcesRequest" });
@@ -4104,6 +4129,7 @@ function __c35(j: number): any {
             method: "GET",
             uri: "v1/settings/datasources",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListSettingsDatasourcesRequest" });
@@ -4131,6 +4157,7 @@ function __c36(j: number): any {
             method: "GET",
             uri: "v1/settings/searchapplications",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListSettingsSearchapplicationsRequest" });
@@ -4159,6 +4186,7 @@ function __c37(j: number): any {
             method: "PATCH",
             uri: "v1/settings/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchSettingsDatasourcesRequest" });
@@ -4177,6 +4205,7 @@ function __c38(j: number): any {
             method: "PATCH",
             uri: "v1/settings/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchSettingsSearchapplicationsRequest" });
@@ -4206,6 +4235,7 @@ function __c39(j: number): any {
             method: "POST",
             uri: "v1/indexing/{+name}/items:poll",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PollIndexingDatasourcesItemsRequest" });
@@ -4230,6 +4260,7 @@ function __c40(j: number): any {
             method: "POST",
             uri: "v1/debug/{+name}:checkAccess",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CheckAccessDebugDatasourcesItemsRequest" });
@@ -4297,6 +4328,7 @@ function __c43(j: number): any {
             method: "POST",
             uri: "v1/indexing/{+name}:push",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PushIndexingDatasourcesItemsRequest" });
@@ -4332,6 +4364,7 @@ function __c44(j: number): any {
             method: "POST",
             uri: "v1/query:removeActivity",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "RemoveActivityQueryRequest" });
@@ -4370,6 +4403,7 @@ function __c46(j: number): any {
             method: "POST",
             uri: "v1/settings/{+name}:reset",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ResetSettingsSearchapplicationsRequest" });
@@ -4395,6 +4429,7 @@ function __c47(j: number): any {
             method: "POST",
             uri: "v1/debug/{+name}/items:searchByViewUrl",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SearchByViewUrlDebugDatasourcesItemsRequest" });
@@ -4440,6 +4475,7 @@ function __c48(j: number): any {
             method: "POST",
             uri: "v1/query/search",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SearchQueryRequest" });
@@ -4694,6 +4730,7 @@ function __c50(j: number): any {
             method: "POST",
             uri: "v1/query/suggest",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SuggestQueryRequest" });
@@ -4743,6 +4780,7 @@ function __c51(j: number): any {
             method: "POST",
             uri: "v1/indexing/{+name}/items:unreserve",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UnreserveIndexingDatasourcesItemsRequest" });
@@ -4760,6 +4798,7 @@ function __c52(j: number): any {
             method: "PATCH",
             uri: "v1/settings/customer",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateCustomerSettingsRequest" });
@@ -4785,6 +4824,7 @@ function __c53(j: number): any {
             method: "PUT",
             uri: "v1/indexing/{+name}/schema",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateSchemaIndexingDatasourcesRequest" });
@@ -4810,6 +4850,7 @@ function __c54(j: number): any {
             method: "PUT",
             uri: "v1/settings/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateSettingsDatasourcesRequest" });
@@ -4826,6 +4867,7 @@ function __c55(j: number): any {
             method: "POST",
             uri: "v1/settings/datasources",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateSettingsDatasourcesRequest" });
@@ -4896,6 +4938,7 @@ function __c59(j: number): any {
             method: "PUT",
             uri: "v1/settings/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateSettingsSearchapplicationsRequest" });
@@ -4920,6 +4963,7 @@ function __c60(j: number): any {
             method: "POST",
             uri: "v1/indexing/{+name}:upload",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UploadIndexingDatasourcesItemsRequest" });
@@ -4943,6 +4987,7 @@ function __c61(j: number): any {
             method: "POST",
             uri: "v1/media/{+resourceName}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UploadMediaRequest" });
@@ -4959,6 +5004,7 @@ function __c62(j: number): any {
             method: "POST",
             uri: "v1/settings/searchapplications",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateSettingsSearchapplicationsRequest" });
@@ -5148,6 +5194,7 @@ function __c69(j: number): any {
             method: "DELETE",
             uri: "v1/indexing/{+name}",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteIndexingDatasourcesItemsRequest" });
@@ -5173,6 +5220,7 @@ function __c70(j: number): any {
             method: "POST",
             uri: "v1/indexing/{+name}/items:deleteQueueItems",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteQueueItemsIndexingDatasourcesItemsRequest" });
@@ -5200,6 +5248,7 @@ function __c72(j: number): any {
             method: "DELETE",
             uri: "v1/indexing/{+name}/schema",
             baseUrl: "https://cloudsearch.googleapis.com/",
+            batchUrl: "https://cloudsearch.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteSchemaIndexingDatasourcesRequest" });

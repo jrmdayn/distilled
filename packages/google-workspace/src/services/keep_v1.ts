@@ -391,7 +391,12 @@ function __c0(j: number): any {
           pageToken: S.optional(S.String.pipe(T.Query())),
           filter: S.optional(S.String.pipe(T.Query())),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/notes", baseUrl: "https://keep.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/notes",
+            baseUrl: "https://keep.googleapis.com/",
+            batchUrl: "https://keep.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "ListNotesRequest" });
     case 1:
@@ -432,6 +437,7 @@ function __c1(j: number): any {
             method: "POST",
             uri: "v1/{+parent}/permissions:batchCreate",
             baseUrl: "https://keep.googleapis.com/",
+            batchUrl: "https://keep.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchCreateNotesPermissionsRequest" });
@@ -491,6 +497,7 @@ function __c4(j: number): any {
             method: "POST",
             uri: "v1/{+parent}/permissions:batchDelete",
             baseUrl: "https://keep.googleapis.com/",
+            batchUrl: "https://keep.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchDeleteNotesPermissionsRequest" });
@@ -509,7 +516,12 @@ function __c6(j: number): any {
         S.Struct({
           body: S.optional(__S(70, __c8, 6).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "POST", uri: "v1/notes", baseUrl: "https://keep.googleapis.com/" }),
+          T.Http({
+            method: "POST",
+            uri: "v1/notes",
+            baseUrl: "https://keep.googleapis.com/",
+            batchUrl: "https://keep.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "CreateNotesRequest" });
   }
@@ -581,7 +593,12 @@ function __c9(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "DELETE", uri: "v1/{+name}", baseUrl: "https://keep.googleapis.com/" }),
+          T.Http({
+            method: "DELETE",
+            uri: "v1/{+name}",
+            baseUrl: "https://keep.googleapis.com/",
+            batchUrl: "https://keep.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "DeleteNotesRequest" });
   }
@@ -594,7 +611,12 @@ function __c10(j: number): any {
           mimeType: S.optional(S.String.pipe(T.Query())),
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://keep.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://keep.googleapis.com/",
+            batchUrl: "https://keep.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "DownloadMediaRequest" });
   }
@@ -606,7 +628,12 @@ function __c11(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://keep.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://keep.googleapis.com/",
+            batchUrl: "https://keep.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetNotesRequest" });
   }

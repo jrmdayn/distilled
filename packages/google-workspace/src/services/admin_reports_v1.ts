@@ -852,6 +852,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "admin/reports/v1/usage/dates/{date}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCustomerUsageReportsRequest" });
@@ -947,6 +948,7 @@ function __c2(j: number): any {
             method: "GET",
             uri: "admin/reports/v1/usage/{entityType}/{entityKey}/dates/{date}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetEntityUsageReportsRequest" });
@@ -971,6 +973,7 @@ function __c3(j: number): any {
             method: "GET",
             uri: "admin/reports/v1/usage/users/{userKey}/dates/{date}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUserUsageReportRequest" });
@@ -1005,6 +1008,7 @@ function __c4(j: number): any {
             method: "GET",
             uri: "admin/reports/v1/activity/users/{userKey}/applications/{applicationName}",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListActivitiesRequest" });
@@ -1325,6 +1329,7 @@ function __c6(j: number): any {
             method: "POST",
             uri: "admin/reports_v1/channels/stop",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "StopChannelsRequest" });
@@ -1376,6 +1381,7 @@ function __c8(j: number): any {
             method: "POST",
             uri: "admin/reports/v1/activity/users/{userKey}/applications/{applicationName}/watch",
             baseUrl: "https://admin.googleapis.com/",
+            batchUrl: "https://admin.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "WatchActivitiesRequest" });

@@ -2,6 +2,7 @@ import * as API from "@distilled.cloud/core/api";
 import { debugHttp } from "@distilled.cloud/core/debug";
 import { HTTP_STATUS_MAP } from "@distilled.cloud/core/errors";
 import type { ConfigError, DefaultErrors } from "@distilled.cloud/core/errors";
+import { BATCH_URL_HEADER, BatchScope } from "@distilled.cloud/core/http-batch";
 import { getAnn, getProps, hasPropAnn, nameOf } from "@distilled.cloud/core/protocol-http";
 import { validateResponse } from "@distilled.cloud/core/response-validation";
 import { parseRetryAfterForStatus } from "@distilled.cloud/core/retry-after";
@@ -45,6 +46,7 @@ import type * as HttpClientError from "effect/http/HttpClientError";
 import * as HttpClientRequest from "effect/http/HttpClientRequest";
 import type * as HttpClientResponse from "effect/http/HttpClientResponse";
 import * as Layer from "effect/Layer";
+import * as Option from "effect/Option";
 import * as Redacted from "effect/Redacted";
 import type * as AST from "effect/SchemaAST";
 import { Credentials, type Config } from "./credentials.ts";
@@ -166,6 +168,11 @@ const encode = ({ input, inputAst }: { readonly input: unknown; readonly inputAs
     const headers: Record<string, string> = {
       Authorization: `Bearer ${Redacted.value(creds.accessToken)}`,
     };
+    // Inside `Batch.batch`, tell the batching client where this request may
+    // be sent (the header is removed before anything reaches the wire).
+    if (http.batchUrl !== undefined && Option.isSome(yield* Effect.serviceOption(BatchScope))) {
+      headers[BATCH_URL_HEADER] = http.batchUrl;
+    }
     const query = new URLSearchParams();
     let uri = http.uri;
     let rawBody: unknown;

@@ -155,6 +155,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "appsmarket/v2/customerLicense/{applicationId}/{customerId}",
             baseUrl: "https://appsmarket.googleapis.com/",
+            batchUrl: "https://appsmarket.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCustomerLicenseRequest" });
@@ -193,6 +194,7 @@ function __c1(j: number): any {
             method: "GET",
             uri: "appsmarket/v2/userLicense/{applicationId}/{userId}",
             baseUrl: "https://appsmarket.googleapis.com/",
+            batchUrl: "https://appsmarket.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUserLicenseRequest" });

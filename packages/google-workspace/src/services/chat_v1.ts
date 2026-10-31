@@ -3567,6 +3567,7 @@ function __c0(j: number): any {
             method: "POST",
             uri: "v1/{+parent}/reactions",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateSpacesMessagesReactionsRequest" });
@@ -3596,6 +3597,7 @@ function __c2(j: number): any {
             method: "POST",
             uri: "v1/{+parent}/sections",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateUsersSectionsRequest" });
@@ -3621,7 +3623,12 @@ function __c4(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "DELETE", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "DELETE",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "DeleteCustomEmojisRequest" });
   }
@@ -3634,7 +3641,12 @@ function __c5(j: number): any {
           useAdminAccess: S.optional(S.Boolean.pipe(T.Query())),
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "DELETE", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "DELETE",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "DeleteSpacesRequest" });
   }
@@ -3647,7 +3659,12 @@ function __c6(j: number): any {
           useAdminAccess: S.optional(S.Boolean.pipe(T.Query())),
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "DELETE", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "DELETE",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "DeleteSpacesMembersRequest" });
   }
@@ -3659,7 +3676,12 @@ function __c7(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "DELETE", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "DELETE",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "DeleteSpacesMessagePinsRequest" });
   }
@@ -3672,7 +3694,12 @@ function __c8(j: number): any {
           force: S.optional(S.Boolean.pipe(T.Query())),
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "DELETE", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "DELETE",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "DeleteSpacesMessagesRequest" });
   }
@@ -3684,7 +3711,12 @@ function __c9(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "DELETE", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "DELETE",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "DeleteSpacesMessagesReactionsRequest" });
   }
@@ -3696,7 +3728,12 @@ function __c10(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "DELETE", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "DELETE",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "DeleteUsersSectionsRequest" });
   }
@@ -3712,6 +3749,7 @@ function __c11(j: number): any {
             method: "GET",
             uri: "v1/media/{+resourceName}",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DownloadMediaRequest" });
@@ -3734,6 +3772,7 @@ function __c12(j: number): any {
             method: "GET",
             uri: "v1/spaces:findDirectMessage",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "FindDirectMessageSpacesRequest" });
@@ -3753,6 +3792,7 @@ function __c13(j: number): any {
             method: "GET",
             uri: "v1/spaces:findGroupChats",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "FindGroupChatsSpacesRequest" });
@@ -3778,7 +3818,12 @@ function __c15(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetCustomEmojisRequest" });
   }
@@ -3790,7 +3835,12 @@ function __c16(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetSpaceReadStateUsersSpacesRequest" });
   }
@@ -3814,7 +3864,12 @@ function __c18(j: number): any {
           useAdminAccess: S.optional(S.Boolean.pipe(T.Query())),
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetSpacesRequest" });
   }
@@ -3827,7 +3882,12 @@ function __c19(j: number): any {
           name: S.String.pipe(T.Label()),
           useAdminAccess: S.optional(S.Boolean.pipe(T.Query())),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetSpacesMembersRequest" });
   }
@@ -3840,7 +3900,12 @@ function __c20(j: number): any {
           markupSyntax: S.optional(S.String.pipe(T.Query())),
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetSpacesMessagesRequest" });
   }
@@ -3852,7 +3917,12 @@ function __c21(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetSpacesMessagesAttachmentsRequest" });
   }
@@ -3864,7 +3934,12 @@ function __c22(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetSpacesSpaceEventsRequest" });
   }
@@ -3960,7 +4035,12 @@ function __c25(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetThreadReadStateUsersSpacesThreadsRequest" });
     case 1:
@@ -3979,7 +4059,12 @@ function __c26(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetUsersAvailabilityRequest" });
   }
@@ -4019,7 +4104,12 @@ function __c28(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetUsersSpacesSpaceNotificationSettingRequest" });
   }
@@ -4049,6 +4139,7 @@ function __c30(j: number): any {
             method: "GET",
             uri: "v1/customEmojis",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCustomEmojisRequest" });
@@ -4072,7 +4163,12 @@ function __c31(j: number): any {
           pageSize: S.optional(S.Number.pipe(T.Query())),
           pageToken: S.optional(S.String.pipe(T.Query())),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/spaces", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/spaces",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "ListSpacesRequest" });
     case 1:
@@ -4101,6 +4197,7 @@ function __c32(j: number): any {
             method: "GET",
             uri: "v1/{+parent}/members",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListSpacesMembersRequest" });
@@ -4132,6 +4229,7 @@ function __c34(j: number): any {
             method: "GET",
             uri: "v1/{+parent}/messagePins",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListSpacesMessagePinsRequest" });
@@ -4163,6 +4261,7 @@ function __c35(j: number): any {
             method: "GET",
             uri: "v1/{+parent}/messages",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListSpacesMessagesRequest" });
@@ -4191,6 +4290,7 @@ function __c36(j: number): any {
             method: "GET",
             uri: "v1/{+parent}/reactions",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListSpacesMessagesReactionsRequest" });
@@ -4219,6 +4319,7 @@ function __c37(j: number): any {
             method: "GET",
             uri: "v1/{+parent}/spaceEvents",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListSpacesSpaceEventsRequest" });
@@ -4246,6 +4347,7 @@ function __c38(j: number): any {
             method: "GET",
             uri: "v1/{+parent}/sections",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersSectionsRequest" });
@@ -4272,6 +4374,7 @@ function __c39(j: number): any {
             method: "POST",
             uri: "v1/{+name}:completeImport",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CompleteImportSpacesRequest" });
@@ -4413,6 +4516,7 @@ function __c44(j: number): any {
             method: "GET",
             uri: "v1/{+parent}/items",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUsersSectionsItemsRequest" });
@@ -4457,6 +4561,7 @@ function __c46(j: number): any {
             method: "POST",
             uri: "v1/{+name}:markAsActive",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "MarkAsActiveUsersAvailabilityRequest" });
@@ -4474,6 +4579,7 @@ function __c47(j: number): any {
             method: "POST",
             uri: "v1/{+name}:markAsAway",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "MarkAsAwayUsersAvailabilityRequest" });
@@ -4498,6 +4604,7 @@ function __c48(j: number): any {
             method: "POST",
             uri: "v1/{+name}:markAsDoNotDisturb",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "MarkAsDoNotDisturbUsersAvailabilityRequest" });
@@ -4521,6 +4628,7 @@ function __c49(j: number): any {
             method: "POST",
             uri: "v1/{+name}:move",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "MoveUsersSectionsItemsRequest" });
@@ -4542,7 +4650,12 @@ function __c50(j: number): any {
           name: S.String.pipe(T.Label()),
           body: S.optional(__S(1353, __c42, 9).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "PATCH", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "PATCH",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "PatchSpacesRequest" });
   }
@@ -4557,7 +4670,12 @@ function __c51(j: number): any {
           useAdminAccess: S.optional(S.Boolean.pipe(T.Query())),
           body: S.optional(__S(2144, __c67, 0).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "PATCH", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "PATCH",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "PatchSpacesMembersRequest" });
   }
@@ -4572,7 +4690,12 @@ function __c52(j: number): any {
           updateMask: S.optional(S.String.pipe(T.Query())),
           body: S.optional(__S(2555, __c79, 27).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "PATCH", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "PATCH",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "PatchSpacesMessagesRequest" });
   }
@@ -4586,7 +4709,12 @@ function __c53(j: number): any {
           updateMask: S.optional(S.String.pipe(T.Query())),
           body: S.optional(__S(866, __c27, 2).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "PATCH", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "PATCH",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "PatchUsersAvailabilityRequest" });
   }
@@ -4600,7 +4728,12 @@ function __c54(j: number): any {
           updateMask: S.optional(S.String.pipe(T.Query())),
           body: S.optional(__S(96, __c3, 0).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "PATCH", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "PATCH",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "PatchUsersSectionsRequest" });
   }
@@ -4616,6 +4749,7 @@ function __c55(j: number): any {
             method: "POST",
             uri: "v1/customEmojis",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCustomEmojisRequest" });
@@ -4651,7 +4785,12 @@ function __c57(j: number): any {
           updateMask: S.optional(S.String.pipe(T.Query())),
           body: S.optional(__S(928, __c29, 0).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "PATCH", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "PATCH",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "PatchUsersSpacesSpaceNotificationSettingRequest" });
   }
@@ -4675,6 +4814,7 @@ function __c58(j: number): any {
             method: "POST",
             uri: "v1/{+name}:position",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PositionUsersSectionsRequest" });
@@ -4701,6 +4841,7 @@ function __c59(j: number): any {
             method: "GET",
             uri: "v1/spaces:search",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SearchSpacesRequest" });
@@ -4738,6 +4879,7 @@ function __c60(j: number): any {
             method: "POST",
             uri: "v1/{+parent}/messages:search",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SearchSpacesMessagesRequest" });
@@ -4779,6 +4921,7 @@ function __c61(j: number): any {
             method: "POST",
             uri: "v1/spaces:setup",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SetupSpacesRequest" });
@@ -4793,7 +4936,12 @@ function __c62(j: number): any {
           updateMask: S.optional(S.String.pipe(T.Query())),
           body: S.optional(__S(544, __c17, 0).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "PATCH", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "PATCH",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "UpdateSpaceReadStateUsersSpacesRequest" });
   }
@@ -4808,7 +4956,12 @@ function __c63(j: number): any {
           updateMask: S.optional(S.String.pipe(T.Query())),
           body: S.optional(__S(2555, __c79, 27).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "PUT", uri: "v1/{+name}", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "PUT",
+            uri: "v1/{+name}",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "UpdateSpacesMessagesRequest" });
   }
@@ -4831,6 +4984,7 @@ function __c64(j: number): any {
             method: "POST",
             uri: "v1/{+parent}/attachments:upload",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UploadMediaRequest" });
@@ -4850,7 +5004,12 @@ function __c65(j: number): any {
           requestId: S.optional(S.String.pipe(T.Query())),
           body: S.optional(__S(1353, __c42, 9).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "POST", uri: "v1/spaces", baseUrl: "https://chat.googleapis.com/" }),
+          T.Http({
+            method: "POST",
+            uri: "v1/spaces",
+            baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "CreateSpacesRequest" });
   }
@@ -4868,6 +5027,7 @@ function __c66(j: number): any {
             method: "POST",
             uri: "v1/{+parent}/members",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateSpacesMembersRequest" });
@@ -4918,6 +5078,7 @@ function __c69(j: number): any {
             method: "POST",
             uri: "v1/{+parent}/messagePins",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateSpacesMessagePinsRequest" });
@@ -4951,6 +5112,7 @@ function __c71(j: number): any {
             method: "POST",
             uri: "v1/{+parent}/messages",
             baseUrl: "https://chat.googleapis.com/",
+            batchUrl: "https://chat.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateSpacesMessagesRequest" });

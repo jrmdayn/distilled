@@ -3116,6 +3116,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "v1beta1/{+parent}/memberships:checkTransitiveMembership",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CheckTransitiveMembershipGroupsMembershipsRequest" });
@@ -3138,6 +3139,7 @@ function __c1(j: number): any {
             method: "POST",
             uri: "v1beta1/allowlistedDomains",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateAllowlistedDomainsRequest" });
@@ -3172,6 +3174,7 @@ function __c3(j: number): any {
             method: "POST",
             uri: "v1beta1/devices",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateDevicesRequest" });
@@ -3359,6 +3362,7 @@ function __c6(j: number): any {
             method: "POST",
             uri: "v1beta1/groups",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateGroupsRequest" });
@@ -3453,6 +3457,7 @@ function __c11(j: number): any {
             method: "POST",
             uri: "v1beta1/{+parent}/memberships",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateGroupsMembershipsRequest" });
@@ -3522,6 +3527,7 @@ function __c15(j: number): any {
             method: "POST",
             uri: "v1beta1/inboundOidcSsoProfiles",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateInboundOidcSsoProfilesRequest" });
@@ -3567,6 +3573,7 @@ function __c17(j: number): any {
             method: "POST",
             uri: "v1beta1/inboundSamlSsoProfiles",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateInboundSamlSsoProfilesRequest" });
@@ -3613,6 +3620,7 @@ function __c19(j: number): any {
             method: "POST",
             uri: "v1beta1/inboundSsoAssignments",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateInboundSsoAssignmentsRequest" });
@@ -3665,6 +3673,7 @@ function __c21(j: number): any {
             method: "POST",
             uri: "v1beta1/policies",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreatePoliciesRequest" });
@@ -3711,6 +3720,7 @@ function __c23(j: number): any {
             method: "DELETE",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteAllowlistedDomainsRequest" });
@@ -3728,6 +3738,7 @@ function __c24(j: number): any {
             method: "DELETE",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteDevicesRequest" });
@@ -3745,6 +3756,7 @@ function __c25(j: number): any {
             method: "DELETE",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteDevicesDeviceUsersRequest" });
@@ -3761,6 +3773,7 @@ function __c26(j: number): any {
             method: "DELETE",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteGroupsRequest" });
@@ -3777,6 +3790,7 @@ function __c27(j: number): any {
             method: "DELETE",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteGroupsMembershipsRequest" });
@@ -3793,6 +3807,7 @@ function __c28(j: number): any {
             method: "DELETE",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteInboundOidcSsoProfilesRequest" });
@@ -3809,6 +3824,7 @@ function __c29(j: number): any {
             method: "DELETE",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteInboundSamlSsoProfilesRequest" });
@@ -3825,6 +3841,7 @@ function __c30(j: number): any {
             method: "DELETE",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteInboundSamlSsoProfilesIdpCredentialsRequest" });
@@ -3841,6 +3858,7 @@ function __c31(j: number): any {
             method: "DELETE",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteInboundSsoAssignmentsRequest" });
@@ -3857,6 +3875,7 @@ function __c32(j: number): any {
             method: "DELETE",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeletePoliciesRequest" });
@@ -3873,6 +3892,7 @@ function __c33(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetAllowlistedDomainsRequest" });
@@ -3889,6 +3909,7 @@ function __c34(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCustomersUserinvitationsRequest" });
@@ -3919,6 +3940,7 @@ function __c36(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetDevicesRequest" });
@@ -3936,6 +3958,7 @@ function __c37(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetDevicesDeviceUsersRequest" });
@@ -3972,6 +3995,7 @@ function __c39(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetDevicesDeviceUsersClientStatesRequest" });
@@ -4019,6 +4043,7 @@ function __c41(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetGroupsRequest" });
@@ -4035,6 +4060,7 @@ function __c42(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetGroupsMembershipsRequest" });
@@ -4051,6 +4077,7 @@ function __c43(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetInboundOidcSsoProfilesRequest" });
@@ -4067,6 +4094,7 @@ function __c44(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetInboundSamlSsoProfilesRequest" });
@@ -4083,6 +4111,7 @@ function __c45(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetInboundSamlSsoProfilesIdpCredentialsRequest" });
@@ -4118,6 +4147,7 @@ function __c47(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetInboundSsoAssignmentsRequest" });
@@ -4141,6 +4171,7 @@ function __c48(j: number): any {
             method: "POST",
             uri: "v1beta1/{+parent}/idpCredentials:add",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "AddInboundSamlSsoProfilesIdpCredentialsRequest" });
@@ -4188,6 +4219,7 @@ function __c51(j: number): any {
             method: "GET",
             uri: "v1beta1/{+parent}/memberships:getMembershipGraph",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetMembershipGraphGroupsMembershipsRequest" });
@@ -4204,6 +4236,7 @@ function __c52(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetPoliciesRequest" });
@@ -4221,6 +4254,7 @@ function __c53(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSecuritySettingsGroupsRequest" });
@@ -4255,6 +4289,7 @@ function __c55(j: number): any {
             method: "GET",
             uri: "v1beta1/{+name}:isInvitableUser",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "IsInvitableUserCustomersUserinvitationsRequest" });
@@ -4279,6 +4314,7 @@ function __c56(j: number): any {
             method: "GET",
             uri: "v1beta1/allowlistedDomains",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListAllowlistedDomainsRequest" });
@@ -4308,6 +4344,7 @@ function __c57(j: number): any {
             method: "GET",
             uri: "v1beta1/{+parent}/userinvitations",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCustomersUserinvitationsRequest" });
@@ -4338,6 +4375,7 @@ function __c58(j: number): any {
             method: "GET",
             uri: "v1beta1/devices",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListDevicesRequest" });
@@ -4368,6 +4406,7 @@ function __c59(j: number): any {
             method: "GET",
             uri: "v1beta1/{+parent}/deviceUsers",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListDevicesDeviceUsersRequest" });
@@ -4396,6 +4435,7 @@ function __c60(j: number): any {
             method: "GET",
             uri: "v1beta1/groups",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListGroupsRequest" });
@@ -4428,6 +4468,7 @@ function __c62(j: number): any {
             method: "GET",
             uri: "v1beta1/{+parent}/memberships",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListGroupsMembershipsRequest" });
@@ -4454,6 +4495,7 @@ function __c63(j: number): any {
             method: "POST",
             uri: "v1beta1/{+name}:approve",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ApproveDevicesDeviceUsersRequest" });
@@ -4482,6 +4524,7 @@ function __c65(j: number): any {
             method: "GET",
             uri: "v1beta1/inboundOidcSsoProfiles",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListInboundOidcSsoProfilesRequest" });
@@ -4509,6 +4552,7 @@ function __c66(j: number): any {
             method: "GET",
             uri: "v1beta1/inboundSamlSsoProfiles",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListInboundSamlSsoProfilesRequest" });
@@ -4536,6 +4580,7 @@ function __c67(j: number): any {
             method: "GET",
             uri: "v1beta1/{+parent}/idpCredentials",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListInboundSamlSsoProfilesIdpCredentialsRequest" });
@@ -4563,6 +4608,7 @@ function __c68(j: number): any {
             method: "GET",
             uri: "v1beta1/inboundSsoAssignments",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListInboundSsoAssignmentsRequest" });
@@ -4592,6 +4638,7 @@ function __c69(j: number): any {
             method: "GET",
             uri: "v1beta1/{+parent}/memberships",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListOrgUnitsMembershipsRequest" });
@@ -4628,6 +4675,7 @@ function __c70(j: number): any {
             method: "GET",
             uri: "v1beta1/policies",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListPoliciesRequest" });
@@ -4660,6 +4708,7 @@ function __c71(j: number): any {
             method: "GET",
             uri: "v1beta1/{+parent}:lookup",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "LookupDevicesDeviceUsersRequest" });
@@ -4685,6 +4734,7 @@ function __c72(j: number): any {
             method: "GET",
             uri: "v1beta1/groups:lookup",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "LookupGroupsRequest" });
@@ -4713,6 +4763,7 @@ function __c74(j: number): any {
             method: "GET",
             uri: "v1beta1/{+parent}/memberships:lookup",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "LookupGroupsMembershipsRequest" });
@@ -4747,6 +4798,7 @@ function __c75(j: number): any {
             method: "POST",
             uri: "v1beta1/{+name}:modifyMembershipRoles",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ModifyMembershipRolesGroupsMembershipsRequest" });
@@ -4770,6 +4822,7 @@ function __c76(j: number): any {
             method: "POST",
             uri: "v1beta1/{+name}:block",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BlockDevicesDeviceUsersRequest" });
@@ -4794,6 +4847,7 @@ function __c77(j: number): any {
             method: "POST",
             uri: "v1beta1/{+name}:move",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "MoveOrgUnitsMembershipsRequest" });
@@ -4813,6 +4867,7 @@ function __c78(j: number): any {
             method: "PATCH",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchDevicesDeviceUsersClientStatesRequest" });
@@ -4831,6 +4886,7 @@ function __c79(j: number): any {
             method: "PATCH",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchGroupsRequest" });
@@ -4849,6 +4905,7 @@ function __c80(j: number): any {
             method: "PATCH",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchInboundOidcSsoProfilesRequest" });
@@ -4867,6 +4924,7 @@ function __c81(j: number): any {
             method: "PATCH",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchInboundSamlSsoProfilesRequest" });
@@ -4885,6 +4943,7 @@ function __c82(j: number): any {
             method: "PATCH",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchInboundSsoAssignmentsRequest" });
@@ -4902,6 +4961,7 @@ function __c83(j: number): any {
             method: "PATCH",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchPoliciesRequest" });
@@ -4922,6 +4982,7 @@ function __c84(j: number): any {
             method: "GET",
             uri: "v1beta1/{+parent}/memberships:searchDirectGroups",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SearchDirectGroupsGroupsMembershipsRequest" });
@@ -4963,6 +5024,7 @@ function __c85(j: number): any {
             method: "GET",
             uri: "v1beta1/groups:search",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SearchGroupsRequest" });
@@ -4982,6 +5044,7 @@ function __c86(j: number): any {
             method: "GET",
             uri: "v1beta1/{+parent}/memberships:searchTransitiveGroups",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SearchTransitiveGroupsGroupsMembershipsRequest" });
@@ -5031,6 +5094,7 @@ function __c88(j: number): any {
             method: "POST",
             uri: "v1beta1/{+name}:cancel",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CancelCustomersUserinvitationsRequest" });
@@ -5055,6 +5119,7 @@ function __c90(j: number): any {
             method: "GET",
             uri: "v1beta1/{+parent}/memberships:searchTransitiveMemberships",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SearchTransitiveMembershipsGroupsMembershipsRequest" });
@@ -5090,6 +5155,7 @@ function __c91(j: number): any {
             method: "POST",
             uri: "v1beta1/{+name}:send",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SendCustomersUserinvitationsRequest" });
@@ -5108,6 +5174,7 @@ function __c92(j: number): any {
             method: "PATCH",
             uri: "v1beta1/{+name}",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateSecuritySettingsGroupsRequest" });
@@ -5132,6 +5199,7 @@ function __c93(j: number): any {
             method: "POST",
             uri: "v1beta1/{+name}:wipe",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "WipeDevicesRequest" });
@@ -5149,6 +5217,7 @@ function __c94(j: number): any {
             method: "POST",
             uri: "v1beta1/{+name}:wipe",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "WipeDevicesDeviceUsersRequest" });
@@ -5166,6 +5235,7 @@ function __c95(j: number): any {
             method: "POST",
             uri: "v1beta1/{+name}:cancelWipe",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CancelWipeDevicesRequest" });
@@ -5183,6 +5253,7 @@ function __c96(j: number): any {
             method: "POST",
             uri: "v1beta1/{+name}:cancelWipe",
             baseUrl: "https://cloudidentity.googleapis.com/",
+            batchUrl: "https://cloudidentity.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CancelWipeDevicesDeviceUsersRequest" });

@@ -3121,6 +3121,7 @@ function __c1(j: number): any {
             method: "POST",
             uri: "v1/documents/{documentId}:batchUpdate",
             baseUrl: "https://docs.googleapis.com/",
+            batchUrl: "https://docs.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchUpdateDocumentsRequest" });
@@ -3681,7 +3682,12 @@ function __c5(j: number): any {
         S.Struct({
           body: S.optional(__S(305, __c9, 17).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "POST", uri: "v1/documents", baseUrl: "https://docs.googleapis.com/" }),
+          T.Http({
+            method: "POST",
+            uri: "v1/documents",
+            baseUrl: "https://docs.googleapis.com/",
+            batchUrl: "https://docs.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "CreateDocumentsRequest" });
   }
@@ -4543,6 +4549,7 @@ function __c10(j: number): any {
             method: "GET",
             uri: "v1/documents/{documentId}",
             baseUrl: "https://docs.googleapis.com/",
+            batchUrl: "https://docs.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetDocumentsRequest" });

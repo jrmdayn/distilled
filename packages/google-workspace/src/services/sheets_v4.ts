@@ -4698,6 +4698,7 @@ function __c2(j: number): any {
             method: "POST",
             uri: "v4/spreadsheets/{spreadsheetId}:batchUpdate",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchUpdateSpreadsheetsRequest" });
@@ -6254,6 +6255,7 @@ function __c12(j: number): any {
             method: "POST",
             uri: "v4/spreadsheets/{spreadsheetId}/values:batchUpdate",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchUpdateSpreadsheetsValuesRequest" });
@@ -6287,6 +6289,7 @@ function __c13(j: number): any {
             method: "POST",
             uri: "v4/spreadsheets/{spreadsheetId}/values/{range}:clear",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ClearSpreadsheetsValuesRequest" });
@@ -6318,6 +6321,7 @@ function __c14(j: number): any {
             method: "POST",
             uri: "v4/spreadsheets/{spreadsheetId}/sheets/{sheetId}:copyTo",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CopyToSpreadsheetsSheetsRequest" });
@@ -6334,6 +6338,7 @@ function __c15(j: number): any {
             method: "POST",
             uri: "v4/spreadsheets",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateSpreadsheetsRequest" });
@@ -6360,6 +6365,7 @@ function __c16(j: number): any {
             method: "POST",
             uri: "v4/spreadsheets/{spreadsheetId}:getByDataFilter",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetByDataFilterSpreadsheetsRequest" });
@@ -6380,6 +6386,7 @@ function __c17(j: number): any {
             method: "GET",
             uri: "v4/spreadsheets/{spreadsheetId}",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSpreadsheetsRequest" });
@@ -6397,6 +6404,7 @@ function __c18(j: number): any {
             method: "GET",
             uri: "v4/spreadsheets/{spreadsheetId}/developerMetadata/{metadataId}",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSpreadsheetsDeveloperMetadataRequest" });
@@ -6417,6 +6425,7 @@ function __c19(j: number): any {
             method: "GET",
             uri: "v4/spreadsheets/{spreadsheetId}/values/{range}",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetSpreadsheetsValuesRequest" });
@@ -6434,6 +6443,7 @@ function __c20(j: number): any {
             method: "POST",
             uri: "v4/spreadsheets/{spreadsheetId}/developerMetadata:search",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SearchSpreadsheetsDeveloperMetadataRequest" });
@@ -6471,6 +6481,7 @@ function __c21(j: number): any {
             method: "PUT",
             uri: "v4/spreadsheets/{spreadsheetId}/values/{range}",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateSpreadsheetsValuesRequest" });
@@ -6494,6 +6505,7 @@ function __c22(j: number): any {
             method: "POST",
             uri: "v4/spreadsheets/{spreadsheetId}/values/{range}:append",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "AppendSpreadsheetsValuesRequest" });
@@ -6550,6 +6562,7 @@ function __c25(j: number): any {
             method: "POST",
             uri: "v4/spreadsheets/{spreadsheetId}/values:batchClearByDataFilter",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchClearByDataFilterSpreadsheetsValuesRequest" });
@@ -6666,6 +6679,7 @@ function __c33(j: number): any {
             method: "POST",
             uri: "v4/spreadsheets/{spreadsheetId}/values:batchClear",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchClearSpreadsheetsValuesRequest" });
@@ -6692,6 +6706,7 @@ function __c34(j: number): any {
             method: "POST",
             uri: "v4/spreadsheets/{spreadsheetId}/values:batchGetByDataFilter",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchGetByDataFilterSpreadsheetsValuesRequest" });
@@ -6728,6 +6743,7 @@ function __c35(j: number): any {
             method: "GET",
             uri: "v4/spreadsheets/{spreadsheetId}/values:batchGet",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchGetSpreadsheetsValuesRequest" });
@@ -6778,6 +6794,7 @@ function __c37(j: number): any {
             method: "POST",
             uri: "v4/spreadsheets/{spreadsheetId}/values:batchUpdateByDataFilter",
             baseUrl: "https://sheets.googleapis.com/",
+            batchUrl: "https://sheets.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchUpdateByDataFilterSpreadsheetsValuesRequest" });

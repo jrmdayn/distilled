@@ -44,6 +44,12 @@
       "worker": "./src/protocol.ts",
       "default": "./lib/protocol.js"
     },
+    "./Batch": {
+      "types": "./lib/batch.d.ts",
+      "bun": "./src/batch.ts",
+      "worker": "./src/batch.ts",
+      "default": "./lib/batch.js"
+    },
     "./Retry": {
       "types": "./lib/retry.d.ts",
       "bun": "./src/retry.ts",
@@ -85,7 +91,7 @@
     "effect": "catalog:"
   },
   "distilled": {
-    "generatedAt": "2026-10-25",
+    "generatedAt": "2026-10-31",
     "specUpdatedAt": "2026-10-06"
   }
 }

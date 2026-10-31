@@ -938,6 +938,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "v1/projects/{scriptId}",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetProjectsRequest" });
@@ -955,6 +956,7 @@ function __c1(j: number): any {
             method: "GET",
             uri: "v1/projects/{scriptId}/deployments/{deploymentId}",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetProjectsDeploymentsRequest" });
@@ -972,6 +974,7 @@ function __c2(j: number): any {
             method: "GET",
             uri: "v1/projects/{scriptId}/versions/{versionNumber}",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetProjectsVersionsRequest" });
@@ -994,7 +997,12 @@ function __c3(j: number): any {
           "userProcessFilter.statuses": S.optional(__S(64, __c4, 0).pipe(T.Query())),
           "userProcessFilter.projectName": S.optional(S.String.pipe(T.Query())),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/processes", baseUrl: "https://script.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/processes",
+            baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "ListProcessesRequest" });
   }
@@ -1040,6 +1048,7 @@ function __c5(j: number): any {
             method: "GET",
             uri: "v1/projects/{scriptId}/deployments",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListProjectsDeploymentsRequest" });
@@ -1067,6 +1076,7 @@ function __c6(j: number): any {
             method: "GET",
             uri: "v1/projects/{scriptId}/versions",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListProjectsVersionsRequest" });
@@ -1101,6 +1111,7 @@ function __c7(j: number): any {
             method: "GET",
             uri: "v1/processes:listScriptProcesses",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListScriptProcessesProcessesRequest" });
@@ -1129,6 +1140,7 @@ function __c8(j: number): any {
             method: "POST",
             uri: "v1/scripts/{scriptId}:run",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "RunScriptsRequest" });
@@ -1166,6 +1178,7 @@ function __c9(j: number): any {
             method: "PUT",
             uri: "v1/projects/{scriptId}/content",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateContentProjectsRequest" });
@@ -1190,6 +1203,7 @@ function __c10(j: number): any {
             method: "PUT",
             uri: "v1/projects/{scriptId}/deployments/{deploymentId}",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateProjectsDeploymentsRequest" });
@@ -1209,7 +1223,12 @@ function __c11(j: number): any {
         S.Struct({
           body: S.optional(__S(176, __c11, 0).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "POST", uri: "v1/projects", baseUrl: "https://script.googleapis.com/" }),
+          T.Http({
+            method: "POST",
+            uri: "v1/projects",
+            baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "CreateProjectsRequest" });
   }
@@ -1255,6 +1274,7 @@ function __c14(j: number): any {
             method: "POST",
             uri: "v1/projects/{scriptId}/deployments",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateProjectsDeploymentsRequest" });
@@ -1342,6 +1362,7 @@ function __c16(j: number): any {
             method: "POST",
             uri: "v1/projects/{scriptId}/versions",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateProjectsVersionsRequest" });
@@ -1372,6 +1393,7 @@ function __c18(j: number): any {
             method: "DELETE",
             uri: "v1/projects/{scriptId}/deployments/{deploymentId}",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteProjectsDeploymentsRequest" });
@@ -1391,6 +1413,7 @@ function __c19(j: number): any {
             method: "GET",
             uri: "v1/projects/{scriptId}/content",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetContentProjectsRequest" });
@@ -1451,6 +1474,7 @@ function __c21(j: number): any {
             method: "GET",
             uri: "v1/projects/{scriptId}/metrics",
             baseUrl: "https://script.googleapis.com/",
+            batchUrl: "https://script.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetMetricsProjectsRequest" });

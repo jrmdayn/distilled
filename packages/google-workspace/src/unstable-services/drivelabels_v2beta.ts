@@ -1770,6 +1770,7 @@ function __c0(j: number): any {
             method: "POST",
             uri: "v2beta/{+parent}/permissions",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateLabelsRevisionsPermissionsRequest" });
@@ -1788,6 +1789,7 @@ function __c1(j: number): any {
             method: "DELETE",
             uri: "v2beta/{+name}",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteLabelsRequest" });
@@ -1805,6 +1807,7 @@ function __c2(j: number): any {
             method: "DELETE",
             uri: "v2beta/{+name}",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteLabelsPermissionsRequest" });
@@ -1822,6 +1825,7 @@ function __c3(j: number): any {
             method: "DELETE",
             uri: "v2beta/{+name}",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteLabelsRevisionsPermissionsRequest" });
@@ -1973,6 +1977,7 @@ function __c4(j: number): any {
             method: "POST",
             uri: "v2beta/{+name}:delta",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeltaLabelsRequest" });
@@ -2064,6 +2069,7 @@ function __c6(j: number): any {
             method: "POST",
             uri: "v2beta/{+name}:disable",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DisableLabelsRequest" });
@@ -2089,6 +2095,7 @@ function __c7(j: number): any {
             method: "POST",
             uri: "v2beta/{+name}:enable",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "EnableLabelsRequest" });
@@ -2106,6 +2113,7 @@ function __c8(j: number): any {
             method: "GET",
             uri: "v2beta/{+name}",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCapabilitiesUsersRequest" });
@@ -2132,6 +2140,7 @@ function __c9(j: number): any {
             method: "GET",
             uri: "v2beta/limits/label",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetLabelLimitsRequest" });
@@ -2207,6 +2216,7 @@ function __c10(j: number): any {
             method: "GET",
             uri: "v2beta/{+name}",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetLabelsRequest" });
@@ -2230,6 +2240,7 @@ function __c11(j: number): any {
             method: "GET",
             uri: "v2beta/labels",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListLabelsRequest" });
@@ -2257,6 +2268,7 @@ function __c12(j: number): any {
             method: "GET",
             uri: "v2beta/{+parent}/locks",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListLabelsLocksRequest" });
@@ -2308,6 +2320,7 @@ function __c14(j: number): any {
             method: "GET",
             uri: "v2beta/{+parent}/permissions",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListLabelsPermissionsRequest" });
@@ -2337,6 +2350,7 @@ function __c16(j: number): any {
             method: "GET",
             uri: "v2beta/{+parent}/locks",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListLabelsRevisionsLocksRequest" });
@@ -2356,6 +2370,7 @@ function __c17(j: number): any {
             method: "GET",
             uri: "v2beta/{+parent}/permissions",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListLabelsRevisionsPermissionsRequest" });
@@ -2381,6 +2396,7 @@ function __c18(j: number): any {
             method: "POST",
             uri: "v2beta/{+name}:publish",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PublishLabelsRequest" });
@@ -2407,6 +2423,7 @@ function __c19(j: number): any {
             method: "POST",
             uri: "v2beta/{+name}:updateLabelCopyMode",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateLabelCopyModeLabelsRequest" });
@@ -2433,6 +2450,7 @@ function __c20(j: number): any {
             method: "POST",
             uri: "v2beta/{+name}:updateLabelEnabledAppSettings",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateLabelEnabledAppSettingsLabelsRequest" });
@@ -2451,6 +2469,7 @@ function __c21(j: number): any {
             method: "PATCH",
             uri: "v2beta/{+parent}/permissions",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdatePermissionsLabelsRequest" });
@@ -2469,6 +2488,7 @@ function __c22(j: number): any {
             method: "PATCH",
             uri: "v2beta/{+parent}/permissions",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdatePermissionsLabelsRevisionsRequest" });
@@ -2486,6 +2506,7 @@ function __c23(j: number): any {
             method: "POST",
             uri: "v2beta/{+parent}/permissions:batchDelete",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchDeleteLabelsPermissionsRequest" });
@@ -2529,6 +2550,7 @@ function __c26(j: number): any {
             method: "POST",
             uri: "v2beta/{+parent}/permissions:batchDelete",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchDeleteLabelsRevisionsPermissionsRequest" });
@@ -2546,6 +2568,7 @@ function __c27(j: number): any {
             method: "POST",
             uri: "v2beta/{+parent}/permissions:batchUpdate",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchUpdateLabelsPermissionsRequest" });
@@ -2611,6 +2634,7 @@ function __c31(j: number): any {
             method: "POST",
             uri: "v2beta/{+parent}/permissions:batchUpdate",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchUpdateLabelsRevisionsPermissionsRequest" });
@@ -2629,6 +2653,7 @@ function __c32(j: number): any {
             method: "POST",
             uri: "v2beta/labels",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateLabelsRequest" });
@@ -2969,6 +2994,7 @@ function __c36(j: number): any {
             method: "POST",
             uri: "v2beta/{+parent}/permissions",
             baseUrl: "https://drivelabels.googleapis.com/",
+            batchUrl: "https://drivelabels.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateLabelsPermissionsRequest" });

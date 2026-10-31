@@ -1801,6 +1801,7 @@ function __c0(j: number): any {
             method: "POST",
             uri: "v1/people:createContact",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateContactPeopleRequest" });
@@ -1818,6 +1819,7 @@ function __c1(j: number): any {
             method: "DELETE",
             uri: "v1/{+resourceName}",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteContactGroupsRequest" });
@@ -1834,6 +1836,7 @@ function __c2(j: number): any {
             method: "DELETE",
             uri: "v1/{+resourceName}:deleteContact",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteContactPeopleRequest" });
@@ -1852,6 +1855,7 @@ function __c3(j: number): any {
             method: "DELETE",
             uri: "v1/{+resourceName}:deleteContactPhoto",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteContactPhotoPeopleRequest" });
@@ -1881,6 +1885,7 @@ function __c5(j: number): any {
             method: "GET",
             uri: "v1/people:batchGet",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetBatchGetPeopleRequest" });
@@ -1905,6 +1910,7 @@ function __c6(j: number): any {
             method: "GET",
             uri: "v1/{+resourceName}",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetContactGroupsRequest" });
@@ -1924,6 +1930,7 @@ function __c7(j: number): any {
             method: "GET",
             uri: "v1/{+resourceName}",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetPeopleRequest" });
@@ -1943,6 +1950,7 @@ function __c8(j: number): any {
             method: "GET",
             uri: "v1/contactGroups",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListContactGroupsRequest" });
@@ -1976,6 +1984,7 @@ function __c9(j: number): any {
             method: "GET",
             uri: "v1/people:listDirectoryPeople",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListDirectoryPeoplePeopleRequest" });
@@ -2011,6 +2020,7 @@ function __c11(j: number): any {
             method: "GET",
             uri: "v1/otherContacts",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListOtherContactsRequest" });
@@ -2044,6 +2054,7 @@ function __c12(j: number): any {
             method: "GET",
             uri: "v1/{+resourceName}/connections",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListPeopleConnectionsRequest" });
@@ -2078,6 +2089,7 @@ function __c13(j: number): any {
             method: "POST",
             uri: "v1/{+resourceName}/members:modify",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ModifyContactGroupsMembersRequest" });
@@ -2104,6 +2116,7 @@ function __c14(j: number): any {
             method: "GET",
             uri: "v1/people:searchContacts",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SearchContactsPeopleRequest" });
@@ -2137,6 +2150,7 @@ function __c16(j: number): any {
             method: "GET",
             uri: "v1/people:searchDirectoryPeople",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SearchDirectoryPeoplePeopleRequest" });
@@ -2163,6 +2177,7 @@ function __c17(j: number): any {
             method: "GET",
             uri: "v1/otherContacts:search",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SearchOtherContactsRequest" });
@@ -2188,6 +2203,7 @@ function __c18(j: number): any {
             method: "PUT",
             uri: "v1/{+resourceName}",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateContactGroupsRequest" });
@@ -2208,6 +2224,7 @@ function __c19(j: number): any {
             method: "PATCH",
             uri: "v1/{+resourceName}:updateContact",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateContactPeopleRequest" });
@@ -2233,6 +2250,7 @@ function __c20(j: number): any {
             method: "PATCH",
             uri: "v1/{+resourceName}:updateContactPhoto",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateContactPhotoPeopleRequest" });
@@ -2265,6 +2283,7 @@ function __c21(j: number): any {
             method: "POST",
             uri: "v1/people:batchCreateContacts",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchCreateContactsPeopleRequest" });
@@ -2791,6 +2810,7 @@ function __c29(j: number): any {
             method: "POST",
             uri: "v1/people:batchDeleteContacts",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchDeleteContactsPeopleRequest" });
@@ -2815,6 +2835,7 @@ function __c31(j: number): any {
             method: "GET",
             uri: "v1/contactGroups:batchGet",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchGetContactGroupsRequest" });
@@ -2892,6 +2913,7 @@ function __c33(j: number): any {
             method: "POST",
             uri: "v1/people:batchUpdateContacts",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchUpdateContactsPeopleRequest" });
@@ -2925,6 +2947,7 @@ function __c34(j: number): any {
             method: "POST",
             uri: "v1/{+resourceName}:copyOtherContactToMyContactsGroup",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CopyOtherContactToMyContactsGroupOtherContactsRequest" });
@@ -2948,6 +2971,7 @@ function __c35(j: number): any {
             method: "POST",
             uri: "v1/contactGroups",
             baseUrl: "https://people.googleapis.com/",
+            batchUrl: "https://people.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateContactGroupsRequest" });

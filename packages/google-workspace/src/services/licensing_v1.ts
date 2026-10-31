@@ -345,6 +345,7 @@ function __c0(j: number): any {
             method: "PUT",
             uri: "apps/licensing/v1/product/{productId}/sku/{skuId}/user/{userId}",
             baseUrl: "https://licensing.googleapis.com/",
+            batchUrl: "https://licensing.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateLicenseAssignmentsRequest" });
@@ -363,6 +364,7 @@ function __c1(j: number): any {
             method: "DELETE",
             uri: "apps/licensing/v1/product/{productId}/sku/{skuId}/user/{userId}",
             baseUrl: "https://licensing.googleapis.com/",
+            batchUrl: "https://licensing.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteLicenseAssignmentsRequest" });
@@ -383,6 +385,7 @@ function __c2(j: number): any {
             method: "GET",
             uri: "apps/licensing/v1/product/{productId}/sku/{skuId}/user/{userId}",
             baseUrl: "https://licensing.googleapis.com/",
+            batchUrl: "https://licensing.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetLicenseAssignmentsRequest" });
@@ -424,6 +427,7 @@ function __c4(j: number): any {
             method: "POST",
             uri: "apps/licensing/v1/product/{productId}/sku/{skuId}/user",
             baseUrl: "https://licensing.googleapis.com/",
+            batchUrl: "https://licensing.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "InsertLicenseAssignmentsRequest" });
@@ -444,6 +448,7 @@ function __c5(j: number): any {
             method: "GET",
             uri: "apps/licensing/v1/product/{productId}/sku/{skuId}/users",
             baseUrl: "https://licensing.googleapis.com/",
+            batchUrl: "https://licensing.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListForProductAndSkuLicenseAssignmentsRequest" });
@@ -478,6 +483,7 @@ function __c7(j: number): any {
             method: "GET",
             uri: "apps/licensing/v1/product/{productId}/users",
             baseUrl: "https://licensing.googleapis.com/",
+            batchUrl: "https://licensing.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListForProductLicenseAssignmentsRequest" });
@@ -497,6 +503,7 @@ function __c8(j: number): any {
             method: "PATCH",
             uri: "apps/licensing/v1/product/{productId}/sku/{skuId}/user/{userId}",
             baseUrl: "https://licensing.googleapis.com/",
+            batchUrl: "https://licensing.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchLicenseAssignmentsRequest" });

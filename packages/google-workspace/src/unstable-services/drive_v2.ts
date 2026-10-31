@@ -3810,6 +3810,7 @@ function __c0(j: number): any {
             method: "DELETE",
             uri: "files/{fileId}/permissions/{permissionId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "DeletePermissionsRequest" });
@@ -3828,6 +3829,7 @@ function __c1(j: number): any {
             method: "DELETE",
             uri: "files/{fileId}/properties/{propertyKey}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "DeletePropertiesRequest" });
@@ -3846,6 +3848,7 @@ function __c2(j: number): any {
             method: "DELETE",
             uri: "files/{fileId}/comments/{commentId}/replies/{replyId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "DeleteRepliesRequest" });
@@ -3863,6 +3866,7 @@ function __c3(j: number): any {
             method: "DELETE",
             uri: "files/{fileId}/revisions/{revisionId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "DeleteRevisionsRequest" });
@@ -3879,6 +3883,7 @@ function __c4(j: number): any {
             method: "DELETE",
             uri: "teamdrives/{teamDriveId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "DeleteTeamdrivesRequest" });
@@ -3896,6 +3901,7 @@ function __c5(j: number): any {
             method: "DELETE",
             uri: "files/trash",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "EmptyTrashFilesRequest" });
@@ -3913,6 +3919,7 @@ function __c6(j: number): any {
             method: "GET",
             uri: "files/{fileId}/export",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "ExportFilesRequest" });
@@ -3930,6 +3937,7 @@ function __c7(j: number): any {
             method: "GET",
             uri: "files/generateCseToken",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GenerateCseTokenFilesRequest" });
@@ -3958,6 +3966,7 @@ function __c8(j: number): any {
             method: "GET",
             uri: "files/generateIds",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GenerateIdsFilesRequest" });
@@ -3980,7 +3989,12 @@ function __c9(j: number): any {
           includeSubscribed: S.optional(S.Boolean.pipe(T.Query())),
           maxChangeIdCount: S.optional(S.String.pipe(T.Query())),
         }).pipe(
-          T.Http({ method: "GET", uri: "about", baseUrl: "https://www.googleapis.com/drive/v2/" }),
+          T.Http({
+            method: "GET",
+            uri: "about",
+            baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
+          }),
         ),
       ).annotate({ identifier: "GetAboutRequest" });
     case 1:
@@ -4103,6 +4117,7 @@ function __c10(j: number): any {
             method: "GET",
             uri: "apps/{appId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetAppsRequest" });
@@ -4166,6 +4181,7 @@ function __c12(j: number): any {
             method: "GET",
             uri: "changes/{changeId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetChangesRequest" });
@@ -4330,6 +4346,7 @@ function __c17(j: number): any {
             method: "GET",
             uri: "files/{folderId}/children/{childId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetChildrenRequest" });
@@ -4361,6 +4378,7 @@ function __c19(j: number): any {
             method: "GET",
             uri: "files/{fileId}/comments/{commentId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetCommentsRequest" });
@@ -4433,6 +4451,7 @@ function __c23(j: number): any {
             method: "GET",
             uri: "drives/{driveId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetDrivesRequest" });
@@ -4457,6 +4476,7 @@ function __c24(j: number): any {
             method: "GET",
             uri: "files/{fileId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetFilesRequest" });
@@ -4473,6 +4493,7 @@ function __c25(j: number): any {
             method: "GET",
             uri: "permissionIds/{email}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetIdForEmailPermissionsRequest" });
@@ -4497,6 +4518,7 @@ function __c26(j: number): any {
             method: "GET",
             uri: "files/{fileId}/parents/{parentId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetParentsRequest" });
@@ -4517,6 +4539,7 @@ function __c27(j: number): any {
             method: "GET",
             uri: "files/{fileId}/permissions/{permissionId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetPermissionsRequest" });
@@ -4535,6 +4558,7 @@ function __c28(j: number): any {
             method: "GET",
             uri: "files/{fileId}/properties/{propertyKey}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetPropertiesRequest" });
@@ -4554,6 +4578,7 @@ function __c29(j: number): any {
             method: "GET",
             uri: "files/{fileId}/comments/{commentId}/replies/{replyId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetRepliesRequest" });
@@ -4571,6 +4596,7 @@ function __c30(j: number): any {
             method: "GET",
             uri: "files/{fileId}/revisions/{revisionId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetRevisionsRequest" });
@@ -4617,6 +4643,7 @@ function __c32(j: number): any {
             method: "GET",
             uri: "changes/startPageToken",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetStartPageTokenChangesRequest" });
@@ -4641,6 +4668,7 @@ function __c33(j: number): any {
             method: "GET",
             uri: "teamdrives/{teamDriveId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "GetTeamdrivesRequest" });
@@ -4657,6 +4685,7 @@ function __c34(j: number): any {
             method: "POST",
             uri: "drives/{driveId}/hide",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "HideDrivesRequest" });
@@ -4677,6 +4706,7 @@ function __c35(j: number): any {
             method: "POST",
             uri: "files/{folderId}/children",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "InsertChildrenRequest" });
@@ -4694,6 +4724,7 @@ function __c36(j: number): any {
             method: "POST",
             uri: "files/{fileId}/comments",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "InsertCommentsRequest" });
@@ -4711,6 +4742,7 @@ function __c37(j: number): any {
             method: "POST",
             uri: "drives",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "InsertDrivesRequest" });
@@ -4736,7 +4768,12 @@ function __c38(j: number): any {
           ocr: S.optional(S.Boolean.pipe(T.Query())),
           body: S.optional(__S(1646, __c51, 14).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "POST", uri: "files", baseUrl: "https://www.googleapis.com/drive/v2/" }),
+          T.Http({
+            method: "POST",
+            uri: "files",
+            baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
+          }),
         ),
       ).annotate({ identifier: "InsertFilesRequest" });
   }
@@ -4756,6 +4793,7 @@ function __c39(j: number): any {
             method: "POST",
             uri: "files/{fileId}/parents",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "InsertParentsRequest" });
@@ -4785,6 +4823,7 @@ function __c40(j: number): any {
             method: "POST",
             uri: "files/{fileId}/copy",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "CopyFilesRequest" });
@@ -5230,6 +5269,7 @@ function __c52(j: number): any {
             method: "POST",
             uri: "files/{fileId}/permissions",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "InsertPermissionsRequest" });
@@ -5247,6 +5287,7 @@ function __c53(j: number): any {
             method: "POST",
             uri: "files/{fileId}/properties",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "InsertPropertiesRequest" });
@@ -5265,6 +5306,7 @@ function __c54(j: number): any {
             method: "POST",
             uri: "files/{fileId}/comments/{commentId}/replies",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "InsertRepliesRequest" });
@@ -5282,6 +5324,7 @@ function __c55(j: number): any {
             method: "POST",
             uri: "teamdrives",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "InsertTeamdrivesRequest" });
@@ -5296,7 +5339,12 @@ function __c56(j: number): any {
           appFilterExtensions: S.optional(S.String.pipe(T.Query())),
           appFilterMimeTypes: S.optional(S.String.pipe(T.Query())),
         }).pipe(
-          T.Http({ method: "GET", uri: "apps", baseUrl: "https://www.googleapis.com/drive/v2/" }),
+          T.Http({
+            method: "GET",
+            uri: "apps",
+            baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
+          }),
         ),
       ).annotate({ identifier: "ListAppsRequest" });
     case 1:
@@ -5338,6 +5386,7 @@ function __c57(j: number): any {
             method: "GET",
             uri: "changes",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "ListChangesRequest" });
@@ -5373,6 +5422,7 @@ function __c58(j: number): any {
             method: "GET",
             uri: "files/{folderId}/children",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "ListChildrenRequest" });
@@ -5406,6 +5456,7 @@ function __c59(j: number): any {
             method: "GET",
             uri: "files/{fileId}/comments",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "ListCommentsRequest" });
@@ -5433,7 +5484,12 @@ function __c60(j: number): any {
           pageToken: S.optional(S.String.pipe(T.Query())),
           q: S.optional(S.String.pipe(T.Query())),
         }).pipe(
-          T.Http({ method: "GET", uri: "drives", baseUrl: "https://www.googleapis.com/drive/v2/" }),
+          T.Http({
+            method: "GET",
+            uri: "drives",
+            baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
+          }),
         ),
       ).annotate({ identifier: "ListDrivesRequest" });
     case 1:
@@ -5470,7 +5526,12 @@ function __c61(j: number): any {
           driveId: S.optional(S.String.pipe(T.Query())),
           orderBy: S.optional(S.String.pipe(T.Query())),
         }).pipe(
-          T.Http({ method: "GET", uri: "files", baseUrl: "https://www.googleapis.com/drive/v2/" }),
+          T.Http({
+            method: "GET",
+            uri: "files",
+            baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
+          }),
         ),
       ).annotate({ identifier: "ListFilesRequest" });
     case 1:
@@ -5502,6 +5563,7 @@ function __c62(j: number): any {
             method: "DELETE",
             uri: "files/{folderId}/children/{childId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "DeleteChildrenRequest" });
@@ -5526,6 +5588,7 @@ function __c64(j: number): any {
             method: "GET",
             uri: "files/{fileId}/listLabels",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "ListLabelsFilesRequest" });
@@ -5550,6 +5613,7 @@ function __c65(j: number): any {
             method: "GET",
             uri: "files/{fileId}/parents",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "ListParentsRequest" });
@@ -5581,6 +5645,7 @@ function __c66(j: number): any {
             method: "GET",
             uri: "files/{fileId}/permissions",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "ListPermissionsRequest" });
@@ -5607,6 +5672,7 @@ function __c67(j: number): any {
             method: "GET",
             uri: "files/{fileId}/properties",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "ListPropertiesRequest" });
@@ -5636,6 +5702,7 @@ function __c68(j: number): any {
             method: "GET",
             uri: "files/{fileId}/comments/{commentId}/replies",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "ListRepliesRequest" });
@@ -5664,6 +5731,7 @@ function __c69(j: number): any {
             method: "GET",
             uri: "files/{fileId}/revisions",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "ListRevisionsRequest" });
@@ -5695,6 +5763,7 @@ function __c70(j: number): any {
             method: "GET",
             uri: "teamdrives",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "ListTeamdrivesRequest" });
@@ -5755,6 +5824,7 @@ function __c71(j: number): any {
             method: "POST",
             uri: "files/{fileId}/modifyLabels",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "ModifyLabelsFilesRequest" });
@@ -5780,6 +5850,7 @@ function __c72(j: number): any {
             method: "PATCH",
             uri: "files/{fileId}/comments/{commentId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "PatchCommentsRequest" });
@@ -5815,6 +5886,7 @@ function __c73(j: number): any {
             method: "PATCH",
             uri: "files/{fileId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "PatchFilesRequest" });
@@ -5832,6 +5904,7 @@ function __c74(j: number): any {
             method: "DELETE",
             uri: "files/{fileId}/comments/{commentId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "DeleteCommentsRequest" });
@@ -5856,6 +5929,7 @@ function __c75(j: number): any {
             method: "PATCH",
             uri: "files/{fileId}/permissions/{permissionId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "PatchPermissionsRequest" });
@@ -5875,6 +5949,7 @@ function __c76(j: number): any {
             method: "PATCH",
             uri: "files/{fileId}/properties/{propertyKey}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "PatchPropertiesRequest" });
@@ -5894,6 +5969,7 @@ function __c77(j: number): any {
             method: "PATCH",
             uri: "files/{fileId}/comments/{commentId}/replies/{replyId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "PatchRepliesRequest" });
@@ -5912,6 +5988,7 @@ function __c78(j: number): any {
             method: "PATCH",
             uri: "files/{fileId}/revisions/{revisionId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "PatchRevisionsRequest" });
@@ -5928,6 +6005,7 @@ function __c79(j: number): any {
             method: "POST",
             uri: "channels/stop",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "StopChannelsRequest" });
@@ -5967,6 +6045,7 @@ function __c81(j: number): any {
             method: "POST",
             uri: "files/{fileId}/touch",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "TouchFilesRequest" });
@@ -5987,6 +6066,7 @@ function __c82(j: number): any {
             method: "POST",
             uri: "files/{fileId}/trash",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "TrashFilesRequest" });
@@ -6003,6 +6083,7 @@ function __c83(j: number): any {
             method: "POST",
             uri: "drives/{driveId}/unhide",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "UnhideDrivesRequest" });
@@ -6023,6 +6104,7 @@ function __c84(j: number): any {
             method: "POST",
             uri: "files/{fileId}/untrash",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "UntrashFilesRequest" });
@@ -6041,6 +6123,7 @@ function __c85(j: number): any {
             method: "PUT",
             uri: "files/{fileId}/comments/{commentId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "UpdateCommentsRequest" });
@@ -6059,6 +6142,7 @@ function __c86(j: number): any {
             method: "DELETE",
             uri: "drives/{driveId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "DeleteDrivesRequest" });
@@ -6077,6 +6161,7 @@ function __c87(j: number): any {
             method: "PUT",
             uri: "drives/{driveId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "UpdateDrivesRequest" });
@@ -6112,6 +6197,7 @@ function __c88(j: number): any {
             method: "PUT",
             uri: "files/{fileId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "UpdateFilesRequest" });
@@ -6136,6 +6222,7 @@ function __c89(j: number): any {
             method: "PUT",
             uri: "files/{fileId}/permissions/{permissionId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "UpdatePermissionsRequest" });
@@ -6155,6 +6242,7 @@ function __c90(j: number): any {
             method: "PUT",
             uri: "files/{fileId}/properties/{propertyKey}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "UpdatePropertiesRequest" });
@@ -6174,6 +6262,7 @@ function __c91(j: number): any {
             method: "PUT",
             uri: "files/{fileId}/comments/{commentId}/replies/{replyId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "UpdateRepliesRequest" });
@@ -6192,6 +6281,7 @@ function __c92(j: number): any {
             method: "PUT",
             uri: "files/{fileId}/revisions/{revisionId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "UpdateRevisionsRequest" });
@@ -6210,6 +6300,7 @@ function __c93(j: number): any {
             method: "PUT",
             uri: "teamdrives/{teamDriveId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "UpdateTeamdrivesRequest" });
@@ -6241,6 +6332,7 @@ function __c94(j: number): any {
             method: "POST",
             uri: "changes/watch",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "WatchChangesRequest" });
@@ -6266,6 +6358,7 @@ function __c95(j: number): any {
             method: "POST",
             uri: "files/{fileId}/watch",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "WatchFilesRequest" });
@@ -6285,6 +6378,7 @@ function __c96(j: number): any {
             method: "DELETE",
             uri: "files/{fileId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "DeleteFilesRequest" });
@@ -6303,6 +6397,7 @@ function __c97(j: number): any {
             method: "DELETE",
             uri: "files/{fileId}/parents/{parentId}",
             baseUrl: "https://www.googleapis.com/drive/v2/",
+            batchUrl: "https://www.googleapis.com/batch/drive/v2",
           }),
         ),
       ).annotate({ identifier: "DeleteParentsRequest" });

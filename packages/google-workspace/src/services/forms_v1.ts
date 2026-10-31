@@ -921,6 +921,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "v1/forms/{formId}/responses",
             baseUrl: "https://forms.googleapis.com/",
+            batchUrl: "https://forms.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListFormsResponsesRequest" });
@@ -946,6 +947,7 @@ function __c1(j: number): any {
             method: "GET",
             uri: "v1/forms/{formId}/watches",
             baseUrl: "https://forms.googleapis.com/",
+            batchUrl: "https://forms.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListFormsWatchesRequest" });
@@ -972,6 +974,7 @@ function __c2(j: number): any {
             method: "POST",
             uri: "v1/forms/{formId}/watches/{watchId}:renew",
             baseUrl: "https://forms.googleapis.com/",
+            batchUrl: "https://forms.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "RenewFormsWatchesRequest" });
@@ -996,6 +999,7 @@ function __c3(j: number): any {
             method: "POST",
             uri: "v1/forms/{formId}:setPublishSettings",
             baseUrl: "https://forms.googleapis.com/",
+            batchUrl: "https://forms.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "SetPublishSettingsFormsRequest" });
@@ -1096,6 +1100,7 @@ function __c4(j: number): any {
             method: "POST",
             uri: "v1/forms/{formId}:batchUpdate",
             baseUrl: "https://forms.googleapis.com/",
+            batchUrl: "https://forms.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchUpdateFormsRequest" });
@@ -1417,7 +1422,12 @@ function __c9(j: number): any {
           unpublished: S.optional(S.Boolean.pipe(T.Query())),
           body: S.optional(__S(219, __c6, 27).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "POST", uri: "v1/forms", baseUrl: "https://forms.googleapis.com/" }),
+          T.Http({
+            method: "POST",
+            uri: "v1/forms",
+            baseUrl: "https://forms.googleapis.com/",
+            batchUrl: "https://forms.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "CreateFormsRequest" });
   }
@@ -1441,6 +1451,7 @@ function __c10(j: number): any {
             method: "POST",
             uri: "v1/forms/{formId}/watches",
             baseUrl: "https://forms.googleapis.com/",
+            batchUrl: "https://forms.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateFormsWatchesRequest" });
@@ -1486,6 +1497,7 @@ function __c12(j: number): any {
             method: "DELETE",
             uri: "v1/forms/{formId}/watches/{watchId}",
             baseUrl: "https://forms.googleapis.com/",
+            batchUrl: "https://forms.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteFormsWatchesRequest" });
@@ -1502,6 +1514,7 @@ function __c13(j: number): any {
             method: "GET",
             uri: "v1/forms/{formId}",
             baseUrl: "https://forms.googleapis.com/",
+            batchUrl: "https://forms.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetFormsRequest" });
@@ -1519,6 +1532,7 @@ function __c14(j: number): any {
             method: "GET",
             uri: "v1/forms/{formId}/responses/{responseId}",
             baseUrl: "https://forms.googleapis.com/",
+            batchUrl: "https://forms.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetFormsResponsesRequest" });

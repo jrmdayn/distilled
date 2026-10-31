@@ -2904,6 +2904,7 @@ function __c1(j: number): any {
             method: "POST",
             uri: "v1/presentations/{presentationId}:batchUpdate",
             baseUrl: "https://slides.googleapis.com/",
+            batchUrl: "https://slides.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "BatchUpdatePresentationsRequest" });
@@ -3645,6 +3646,7 @@ function __c6(j: number): any {
             method: "POST",
             uri: "v1/presentations",
             baseUrl: "https://slides.googleapis.com/",
+            batchUrl: "https://slides.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreatePresentationsRequest" });
@@ -3684,6 +3686,7 @@ function __c8(j: number): any {
             method: "GET",
             uri: "v1/presentations/{+presentationId}",
             baseUrl: "https://slides.googleapis.com/",
+            batchUrl: "https://slides.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetPresentationsRequest" });
@@ -3702,6 +3705,7 @@ function __c9(j: number): any {
             method: "GET",
             uri: "v1/presentations/{presentationId}/pages/{pageObjectId}",
             baseUrl: "https://slides.googleapis.com/",
+            batchUrl: "https://slides.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetPresentationsPagesRequest" });
@@ -3721,6 +3725,7 @@ function __c10(j: number): any {
             method: "GET",
             uri: "v1/presentations/{presentationId}/pages/{pageObjectId}/thumbnail",
             baseUrl: "https://slides.googleapis.com/",
+            batchUrl: "https://slides.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetThumbnailPresentationsPagesRequest" });

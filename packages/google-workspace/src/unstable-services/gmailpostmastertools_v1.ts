@@ -285,6 +285,7 @@ function __c0(j: number): any {
             method: "GET",
             uri: "v1/{+name}",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetDomainsRequest" });
@@ -313,6 +314,7 @@ function __c2(j: number): any {
             method: "GET",
             uri: "v1/{+name}",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetDomainsTrafficStatsRequest" });
@@ -383,6 +385,7 @@ function __c4(j: number): any {
             method: "GET",
             uri: "v1/domains",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListDomainsRequest" });
@@ -416,6 +419,7 @@ function __c5(j: number): any {
             method: "GET",
             uri: "v1/{+parent}/trafficStats",
             baseUrl: "https://gmailpostmastertools.googleapis.com/",
+            batchUrl: "https://gmailpostmastertools.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListDomainsTrafficStatsRequest" });

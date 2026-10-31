@@ -1653,6 +1653,7 @@ function __c0(j: number): any {
             method: "POST",
             uri: "v1/matters/{matterId}/exports",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateMattersExportsRequest" });
@@ -1756,6 +1757,7 @@ function __c2(j: number): any {
             method: "POST",
             uri: "v1/matters/{matterId}/holds",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateMattersHoldsRequest" });
@@ -1838,6 +1840,7 @@ function __c5(j: number): any {
             method: "POST",
             uri: "v1/matters/{matterId}/holds/{holdId}/accounts",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateMattersHoldsAccountsRequest" });
@@ -1855,6 +1858,7 @@ function __c6(j: number): any {
             method: "POST",
             uri: "v1/matters/{matterId}/savedQueries",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateMattersSavedQueriesRequest" });
@@ -1885,6 +1889,7 @@ function __c8(j: number): any {
             method: "DELETE",
             uri: "v1/matters/{matterId}",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteMattersRequest" });
@@ -1902,6 +1907,7 @@ function __c9(j: number): any {
             method: "DELETE",
             uri: "v1/matters/{matterId}/exports/{exportId}",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteMattersExportsRequest" });
@@ -1919,6 +1925,7 @@ function __c10(j: number): any {
             method: "DELETE",
             uri: "v1/matters/{matterId}/holds/{holdId}",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteMattersHoldsRequest" });
@@ -1937,6 +1944,7 @@ function __c11(j: number): any {
             method: "DELETE",
             uri: "v1/matters/{matterId}/holds/{holdId}/accounts/{accountId}",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteMattersHoldsAccountsRequest" });
@@ -1954,6 +1962,7 @@ function __c12(j: number): any {
             method: "DELETE",
             uri: "v1/matters/{matterId}/savedQueries/{savedQueryId}",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteMattersSavedQueriesRequest" });
@@ -1966,7 +1975,12 @@ function __c13(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "DELETE", uri: "v1/{+name}", baseUrl: "https://vault.googleapis.com/" }),
+          T.Http({
+            method: "DELETE",
+            uri: "v1/{+name}",
+            baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "DeleteOperationsRequest" });
   }
@@ -1983,6 +1997,7 @@ function __c14(j: number): any {
             method: "GET",
             uri: "v1/matters/{matterId}",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetMattersRequest" });
@@ -2000,6 +2015,7 @@ function __c15(j: number): any {
             method: "GET",
             uri: "v1/matters/{matterId}/exports/{exportId}",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetMattersExportsRequest" });
@@ -2018,6 +2034,7 @@ function __c16(j: number): any {
             method: "GET",
             uri: "v1/matters/{matterId}/holds/{holdId}",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetMattersHoldsRequest" });
@@ -2035,6 +2052,7 @@ function __c17(j: number): any {
             method: "GET",
             uri: "v1/matters/{matterId}/savedQueries/{savedQueryId}",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetMattersSavedQueriesRequest" });
@@ -2047,7 +2065,12 @@ function __c18(j: number): any {
         S.Struct({
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://vault.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "GetOperationsRequest" });
   }
@@ -2062,7 +2085,12 @@ function __c19(j: number): any {
           pageToken: S.optional(S.String.pipe(T.Query())),
           state: S.optional(S.String.pipe(T.Query())),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/matters", baseUrl: "https://vault.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/matters",
+            baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "ListMattersRequest" });
     case 1:
@@ -2089,6 +2117,7 @@ function __c20(j: number): any {
             method: "GET",
             uri: "v1/matters/{matterId}/exports",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListMattersExportsRequest" });
@@ -2117,6 +2146,7 @@ function __c21(j: number): any {
             method: "GET",
             uri: "v1/matters/{matterId}/holds",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListMattersHoldsRequest" });
@@ -2143,6 +2173,7 @@ function __c22(j: number): any {
             method: "GET",
             uri: "v1/matters/{matterId}/holds/{holdId}/accounts",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListMattersHoldsAccountsRequest" });
@@ -2167,6 +2198,7 @@ function __c23(j: number): any {
             method: "GET",
             uri: "v1/matters/{matterId}/savedQueries",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListMattersSavedQueriesRequest" });
@@ -2192,7 +2224,12 @@ function __c24(j: number): any {
           pageToken: S.optional(S.String.pipe(T.Query())),
           name: S.String.pipe(T.Label()),
         }).pipe(
-          T.Http({ method: "GET", uri: "v1/{+name}", baseUrl: "https://vault.googleapis.com/" }),
+          T.Http({
+            method: "GET",
+            uri: "v1/{+name}",
+            baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "ListOperationsRequest" });
     case 1:
@@ -2226,6 +2263,7 @@ function __c25(j: number): any {
             method: "POST",
             uri: "v1/matters/{matterId}/holds/{holdId}:removeHeldAccounts",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "RemoveHeldAccountsMattersHoldsRequest" });
@@ -2257,6 +2295,7 @@ function __c26(j: number): any {
             method: "POST",
             uri: "v1/matters/{matterId}:removePermissions",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "RemovePermissionsMattersRequest" });
@@ -2274,6 +2313,7 @@ function __c27(j: number): any {
             method: "POST",
             uri: "v1/matters/{matterId}:reopen",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ReopenMattersRequest" });
@@ -2291,6 +2331,7 @@ function __c28(j: number): any {
             method: "POST",
             uri: "v1/matters/{matterId}:undelete",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UndeleteMattersRequest" });
@@ -2308,6 +2349,7 @@ function __c29(j: number): any {
             method: "PUT",
             uri: "v1/matters/{matterId}",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateMattersRequest" });
@@ -2326,6 +2368,7 @@ function __c30(j: number): any {
             method: "PUT",
             uri: "v1/matters/{matterId}/holds/{holdId}",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateMattersHoldsRequest" });
@@ -2351,6 +2394,7 @@ function __c31(j: number): any {
             method: "POST",
             uri: "v1/matters/{matterId}/holds/{holdId}:addHeldAccounts",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "AddHeldAccountsMattersHoldsRequest" });
@@ -2427,6 +2471,7 @@ function __c35(j: number): any {
             method: "POST",
             uri: "v1/matters/{matterId}:addPermissions",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "AddPermissionsMattersRequest" });
@@ -2455,6 +2500,7 @@ function __c37(j: number): any {
             method: "POST",
             uri: "v1/{+name}:cancel",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CancelOperationsRequest" });
@@ -2478,6 +2524,7 @@ function __c39(j: number): any {
             method: "POST",
             uri: "v1/matters/{matterId}:close",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CloseMattersRequest" });
@@ -2529,6 +2576,7 @@ function __c42(j: number): any {
             method: "POST",
             uri: "v1/matters/{matterId}:count",
             baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CountMattersRequest" });
@@ -2678,7 +2726,12 @@ function __c46(j: number): any {
         S.Struct({
           body: S.optional(__S(657, __c41, 1).pipe(T.HttpBody())),
         }).pipe(
-          T.Http({ method: "POST", uri: "v1/matters", baseUrl: "https://vault.googleapis.com/" }),
+          T.Http({
+            method: "POST",
+            uri: "v1/matters",
+            baseUrl: "https://vault.googleapis.com/",
+            batchUrl: "https://vault.googleapis.com/batch",
+          }),
         ),
       ).annotate({ identifier: "CreateMattersRequest" });
   }

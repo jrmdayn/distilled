@@ -4264,6 +4264,7 @@ function __c0(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/courseWork/{itemId}/addOnAttachments",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesCourseWorkAddOnAttachmentsRequest" });
@@ -4283,6 +4284,7 @@ function __c1(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/topics/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesTopicsRequest" });
@@ -4302,6 +4304,7 @@ function __c2(j: number): any {
             method: "PATCH",
             uri: "v1/userProfiles/{studentId}/guardianInvitations/{invitationId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchUserProfilesGuardianInvitationsRequest" });
@@ -4321,6 +4324,7 @@ function __c3(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions/{id}:reclaim",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ReclaimCoursesCourseWorkStudentSubmissionsRequest" });
@@ -4340,6 +4344,7 @@ function __c4(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions/{id}:return",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ReturnCoursesCourseWorkStudentSubmissionsRequest" });
@@ -4359,6 +4364,7 @@ function __c5(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions/{id}:turnIn",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "TurnInCoursesCourseWorkStudentSubmissionsRequest" });
@@ -4376,6 +4382,7 @@ function __c6(j: number): any {
             method: "PUT",
             uri: "v1/courses/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateCoursesRequest" });
@@ -4394,6 +4401,7 @@ function __c7(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/gradingPeriodSettings",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateGradingPeriodSettingsCoursesRequest" });
@@ -4414,6 +4422,7 @@ function __c8(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/rubric",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "UpdateRubricCoursesCourseWorkRequest" });
@@ -4431,6 +4440,7 @@ function __c9(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/courseWorkMaterials",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesCourseWorkMaterialsRequest" });
@@ -4474,6 +4484,7 @@ function __c11(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/courseWorkMaterials/{itemId}/addOnAttachments",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesCourseWorkMaterialsAddOnAttachmentsRequest" });
@@ -4492,6 +4503,7 @@ function __c12(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/rubrics",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesCourseWorkRubricsRequest" });
@@ -4550,6 +4562,7 @@ function __c14(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/posts/{postId}/addOnAttachments",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesPostsAddOnAttachmentsRequest" });
@@ -4567,6 +4580,7 @@ function __c15(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/studentGroups",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesStudentGroupsRequest" });
@@ -4597,6 +4611,7 @@ function __c17(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/studentGroups/{studentGroupId}/studentGroupMembers",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesStudentGroupsStudentGroupMembersRequest" });
@@ -4627,6 +4642,7 @@ function __c19(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/students",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesStudentsRequest" });
@@ -4688,6 +4704,7 @@ function __c22(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/teachers",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesTeachersRequest" });
@@ -4717,6 +4734,7 @@ function __c24(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/topics",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesTopicsRequest" });
@@ -4746,6 +4764,7 @@ function __c26(j: number): any {
             method: "POST",
             uri: "v1/invitations",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateInvitationsRequest" });
@@ -4804,6 +4823,7 @@ function __c28(j: number): any {
             method: "POST",
             uri: "v1/registrations",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateRegistrationsRequest" });
@@ -4821,6 +4841,7 @@ function __c29(j: number): any {
             method: "POST",
             uri: "v1/userProfiles/{studentId}/guardianInvitations",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateUserProfilesGuardianInvitationsRequest" });
@@ -4851,6 +4872,7 @@ function __c31(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesRequest" });
@@ -4868,6 +4890,7 @@ function __c32(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/aliases/{alias}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesAliasesRequest" });
@@ -4885,6 +4908,7 @@ function __c33(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/announcements/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesAnnouncementsRequest" });
@@ -4904,6 +4928,7 @@ function __c34(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/announcements/{itemId}/addOnAttachments/{attachmentId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesAnnouncementsAddOnAttachmentsRequest" });
@@ -4921,6 +4946,7 @@ function __c35(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/courseWork/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesCourseWorkRequest" });
@@ -4940,6 +4966,7 @@ function __c36(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/courseWork/{itemId}/addOnAttachments/{attachmentId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesCourseWorkAddOnAttachmentsRequest" });
@@ -4957,6 +4984,7 @@ function __c37(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/courseWorkMaterials/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesCourseWorkMaterialsRequest" });
@@ -4976,6 +5004,7 @@ function __c38(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/courseWorkMaterials/{itemId}/addOnAttachments/{attachmentId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesCourseWorkMaterialsAddOnAttachmentsRequest" });
@@ -4994,6 +5023,7 @@ function __c39(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/rubrics/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesCourseWorkRubricsRequest" });
@@ -5013,6 +5043,7 @@ function __c40(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/posts/{postId}/addOnAttachments/{attachmentId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesPostsAddOnAttachmentsRequest" });
@@ -5030,6 +5061,7 @@ function __c41(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/studentGroups/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesStudentGroupsRequest" });
@@ -5048,6 +5080,7 @@ function __c42(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/studentGroups/{studentGroupId}/studentGroupMembers/{userId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesStudentGroupsStudentGroupMembersRequest" });
@@ -5065,6 +5098,7 @@ function __c43(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/students/{userId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesStudentsRequest" });
@@ -5082,6 +5116,7 @@ function __c44(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/teachers/{userId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesTeachersRequest" });
@@ -5099,6 +5134,7 @@ function __c45(j: number): any {
             method: "DELETE",
             uri: "v1/courses/{courseId}/topics/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteCoursesTopicsRequest" });
@@ -5115,6 +5151,7 @@ function __c46(j: number): any {
             method: "DELETE",
             uri: "v1/invitations/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteInvitationsRequest" });
@@ -5131,6 +5168,7 @@ function __c47(j: number): any {
             method: "DELETE",
             uri: "v1/registrations/{registrationId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteRegistrationsRequest" });
@@ -5147,6 +5185,7 @@ function __c48(j: number): any {
             method: "POST",
             uri: "v1/invitations/{id}:accept",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "AcceptInvitationsRequest" });
@@ -5170,6 +5209,7 @@ function __c50(j: number): any {
             method: "DELETE",
             uri: "v1/userProfiles/{studentId}/guardians/{guardianId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "DeleteUserProfilesGuardiansRequest" });
@@ -5190,6 +5230,7 @@ function __c51(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/announcements/{itemId}/addOnContext",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetAddOnContextCoursesAnnouncementsRequest" });
@@ -5231,6 +5272,7 @@ function __c53(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWork/{itemId}/addOnContext",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetAddOnContextCoursesCourseWorkRequest" });
@@ -5251,6 +5293,7 @@ function __c54(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWorkMaterials/{itemId}/addOnContext",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetAddOnContextCoursesCourseWorkMaterialsRequest" });
@@ -5271,6 +5314,7 @@ function __c55(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/posts/{postId}/addOnContext",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetAddOnContextCoursesPostsRequest" });
@@ -5287,6 +5331,7 @@ function __c56(j: number): any {
             method: "GET",
             uri: "v1/courses/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesRequest" });
@@ -5304,6 +5349,7 @@ function __c57(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/announcements/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesAnnouncementsRequest" });
@@ -5323,6 +5369,7 @@ function __c58(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/announcements/{itemId}/addOnAttachments/{attachmentId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesAnnouncementsAddOnAttachmentsRequest" });
@@ -5340,6 +5387,7 @@ function __c59(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWork/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesCourseWorkRequest" });
@@ -5359,6 +5407,7 @@ function __c60(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWork/{itemId}/addOnAttachments/{attachmentId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesCourseWorkAddOnAttachmentsRequest" });
@@ -5375,6 +5424,7 @@ function __c61(j: number): any {
             method: "POST",
             uri: "v1/courses",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesRequest" });
@@ -5519,6 +5569,7 @@ function __c66(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWork/{itemId}/addOnAttachments/{attachmentId}/studentSubmissions/{submissionId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesCourseWorkAddOnAttachmentsStudentSubmissionsRequest" });
@@ -5550,6 +5601,7 @@ function __c68(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWorkMaterials/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesCourseWorkMaterialsRequest" });
@@ -5569,6 +5621,7 @@ function __c69(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWorkMaterials/{itemId}/addOnAttachments/{attachmentId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesCourseWorkMaterialsAddOnAttachmentsRequest" });
@@ -5587,6 +5640,7 @@ function __c70(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/rubrics/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesCourseWorkRubricsRequest" });
@@ -5605,6 +5659,7 @@ function __c71(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesCourseWorkStudentSubmissionsRequest" });
@@ -5712,6 +5767,7 @@ function __c73(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/posts/{postId}/addOnAttachments/{attachmentId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesPostsAddOnAttachmentsRequest" });
@@ -5732,6 +5788,7 @@ function __c74(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/posts/{postId}/addOnAttachments/{attachmentId}/studentSubmissions/{submissionId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesPostsAddOnAttachmentsStudentSubmissionsRequest" });
@@ -5749,6 +5806,7 @@ function __c75(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/students/{userId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesStudentsRequest" });
@@ -5766,6 +5824,7 @@ function __c76(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/teachers/{userId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesTeachersRequest" });
@@ -5783,6 +5842,7 @@ function __c77(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/topics/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetCoursesTopicsRequest" });
@@ -5800,6 +5860,7 @@ function __c78(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/aliases",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesAliasesRequest" });
@@ -5826,6 +5887,7 @@ function __c80(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/gradingPeriodSettings",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetGradingPeriodSettingsCoursesRequest" });
@@ -5864,6 +5926,7 @@ function __c82(j: number): any {
             method: "GET",
             uri: "v1/invitations/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetInvitationsRequest" });
@@ -5880,6 +5943,7 @@ function __c83(j: number): any {
             method: "GET",
             uri: "v1/userProfiles/{userId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUserProfilesRequest" });
@@ -5897,6 +5961,7 @@ function __c84(j: number): any {
             method: "GET",
             uri: "v1/userProfiles/{studentId}/guardianInvitations/{invitationId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUserProfilesGuardianInvitationsRequest" });
@@ -5914,6 +5979,7 @@ function __c85(j: number): any {
             method: "GET",
             uri: "v1/userProfiles/{studentId}/guardians/{guardianId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "GetUserProfilesGuardiansRequest" });
@@ -5947,6 +6013,7 @@ function __c87(j: number): any {
             method: "GET",
             uri: "v1/courses",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesRequest" });
@@ -5980,6 +6047,7 @@ function __c89(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/aliases",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesAliasesRequest" });
@@ -6009,6 +6077,7 @@ function __c90(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/announcements",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesAnnouncementsRequest" });
@@ -6038,6 +6107,7 @@ function __c91(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/announcements/{itemId}/addOnAttachments",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesAnnouncementsAddOnAttachmentsRequest" });
@@ -6071,6 +6141,7 @@ function __c93(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWork",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesCourseWorkRequest" });
@@ -6097,6 +6168,7 @@ function __c94(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/announcements",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesAnnouncementsRequest" });
@@ -6178,6 +6250,7 @@ function __c97(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWork/{itemId}/addOnAttachments",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesCourseWorkAddOnAttachmentsRequest" });
@@ -6200,6 +6273,7 @@ function __c98(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWorkMaterials",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesCourseWorkMaterialsRequest" });
@@ -6229,6 +6303,7 @@ function __c99(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWorkMaterials/{itemId}/addOnAttachments",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesCourseWorkMaterialsAddOnAttachmentsRequest" });
@@ -6248,6 +6323,7 @@ function __c100(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/rubrics",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesCourseWorkRubricsRequest" });
@@ -6279,6 +6355,7 @@ function __c101(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesCourseWorkStudentSubmissionsRequest" });
@@ -6308,6 +6385,7 @@ function __c102(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/posts/{postId}/addOnAttachments",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesPostsAddOnAttachmentsRequest" });
@@ -6326,6 +6404,7 @@ function __c103(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/studentGroups",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesStudentGroupsRequest" });
@@ -6354,6 +6433,7 @@ function __c104(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/studentGroups/{studentGroupId}/studentGroupMembers",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesStudentGroupsStudentGroupMembersRequest" });
@@ -6381,6 +6461,7 @@ function __c105(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/students",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesStudentsRequest" });
@@ -6408,6 +6489,7 @@ function __c106(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/teachers",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesTeachersRequest" });
@@ -6437,6 +6519,7 @@ function __c107(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/announcements/{itemId}/addOnAttachments",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesAnnouncementsAddOnAttachmentsRequest" });
@@ -6518,6 +6601,7 @@ function __c111(j: number): any {
             method: "GET",
             uri: "v1/courses/{courseId}/topics",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListCoursesTopicsRequest" });
@@ -6546,6 +6630,7 @@ function __c112(j: number): any {
             method: "GET",
             uri: "v1/invitations",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListInvitationsRequest" });
@@ -6575,6 +6660,7 @@ function __c113(j: number): any {
             method: "GET",
             uri: "v1/userProfiles/{studentId}/guardianInvitations",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUserProfilesGuardianInvitationsRequest" });
@@ -6603,6 +6689,7 @@ function __c114(j: number): any {
             method: "GET",
             uri: "v1/userProfiles/{studentId}/guardians",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ListUserProfilesGuardiansRequest" });
@@ -6637,6 +6724,7 @@ function __c115(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/announcements/{id}:modifyAssignees",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ModifyAssigneesCoursesAnnouncementsRequest" });
@@ -6673,6 +6761,7 @@ function __c117(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/courseWork/{id}:modifyAssignees",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ModifyAssigneesCoursesCourseWorkRequest" });
@@ -6698,6 +6787,7 @@ function __c118(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions/{id}:modifyAttachments",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "ModifyAttachmentsCoursesCourseWorkStudentSubmissionsRequest" });
@@ -6716,6 +6806,7 @@ function __c119(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesRequest" });
@@ -6735,6 +6826,7 @@ function __c120(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/announcements/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesAnnouncementsRequest" });
@@ -6756,6 +6848,7 @@ function __c121(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/announcements/{itemId}/addOnAttachments/{attachmentId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesAnnouncementsAddOnAttachmentsRequest" });
@@ -6773,6 +6866,7 @@ function __c122(j: number): any {
             method: "POST",
             uri: "v1/courses/{courseId}/courseWork",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "CreateCoursesCourseWorkRequest" });
@@ -6837,6 +6931,7 @@ function __c124(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/courseWork/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesCourseWorkRequest" });
@@ -6858,6 +6953,7 @@ function __c125(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/courseWork/{itemId}/addOnAttachments/{attachmentId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesCourseWorkAddOnAttachmentsRequest" });
@@ -6880,6 +6976,7 @@ function __c126(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/courseWork/{itemId}/addOnAttachments/{attachmentId}/studentSubmissions/{submissionId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesCourseWorkAddOnAttachmentsStudentSubmissionsRequest" });
@@ -6899,6 +6996,7 @@ function __c127(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/courseWorkMaterials/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesCourseWorkMaterialsRequest" });
@@ -6920,6 +7018,7 @@ function __c128(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/courseWorkMaterials/{itemId}/addOnAttachments/{attachmentId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesCourseWorkMaterialsAddOnAttachmentsRequest" });
@@ -6940,6 +7039,7 @@ function __c129(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/rubrics/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesCourseWorkRubricsRequest" });
@@ -6960,6 +7060,7 @@ function __c130(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/courseWork/{courseWorkId}/studentSubmissions/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesCourseWorkStudentSubmissionsRequest" });
@@ -6981,6 +7082,7 @@ function __c131(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/posts/{postId}/addOnAttachments/{attachmentId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesPostsAddOnAttachmentsRequest" });
@@ -7003,6 +7105,7 @@ function __c132(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/posts/{postId}/addOnAttachments/{attachmentId}/studentSubmissions/{submissionId}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesPostsAddOnAttachmentsStudentSubmissionsRequest" });
@@ -7022,6 +7125,7 @@ function __c133(j: number): any {
             method: "PATCH",
             uri: "v1/courses/{courseId}/studentGroups/{id}",
             baseUrl: "https://classroom.googleapis.com/",
+            batchUrl: "https://classroom.googleapis.com/batch",
           }),
         ),
       ).annotate({ identifier: "PatchCoursesStudentGroupsRequest" });
