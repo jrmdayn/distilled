@@ -1,5 +1,5 @@
 {
-  "description": "W5b forms, flows, connection profiles, rate limit policies and user attribute profiles (agent B). Observed live on the test tenant, 2026-12-11: GET/PATCH /forms/{id} on a deleted form -> 404 'Form not found'; GET/PATCH /flows/{id} on a deleted flow -> 404 'Flow not found'; DELETE /flows/{id} while a form's FLOW node runs it -> 409 'You cannot delete a flow associated to a form'; GET/PATCH /flows/vault/connections/{id} on a deleted connection -> 404 'Connection not found'; GET/PATCH /connection-profiles/{id} on a deleted profile -> 404 'Connection profile not found.'; GET/POST /connections/{id}/keys on a deleted connection -> 404 inexistent_connection; POST /connections/{id}/keys when the keys exist -> 409 keys_already_exist, for an encryption key on an oidc connection -> 400 'keys are not available for this connection', and past 5 provisions a day on the tenant -> 429 'Endpoint limit has been reached' (x-ratelimit-limit 5, retry-after ~86300 s). DELETE /forms, /flows, /flows/vault/connections and /connection-profiles on a missing id answer 204, so the delete operations get no not-found tag.",
+  "description": "W5b forms, flows, connection profiles, rate limit policies and user attribute profiles (agent B). Observed live on the test tenant, 2026-12-11: GET/PATCH /forms/{id} on a deleted form -> 404 'Form not found'; GET/PATCH /flows/{id} on a deleted flow -> 404 'Flow not found'; DELETE /flows/{id} while a form's FLOW node runs it -> 409 'You cannot delete a flow associated to a form'; GET/PATCH /flows/vault/connections/{id} on a deleted connection -> 404 'Connection not found'; GET/PATCH /connection-profiles/{id} on a deleted profile -> 404 'Connection profile not found.'; GET/POST /connections/{id}/keys on a deleted connection -> 404 inexistent_connection; POST /connections/{id}/keys when the keys exist -> 409 keys_already_exist, for an encryption key on an oidc connection -> 400 'keys are not available for this connection', and past 5 provisions a day on the tenant -> 429 'Endpoint limit has been reached' (x-ratelimit-limit 5, retry-after ~86300 s); GET/PATCH/DELETE /rate-limit-policies/{id} on a deleted policy -> 404 'not found' (no errorCode; DELETE too), POST of an existing resource/consumer/consumer_selector -> 409 'policy with this resource, consumer, and consumer_selector already exists for this tenant: already exists'. DELETE /forms, /flows, /flows/vault/connections and /connection-profiles on a missing id answer 204, so the delete operations get no not-found tag. GET/PATCH /user-attribute-profiles/{id} on a deleted profile -> 404 'User attribute profile not found.' (DELETE answers 204; names are not unique, so create has no conflict to type).",
   "patches": [
     {
       "op": "add",
@@ -321,6 +321,132 @@
       "path": "/shapes/com.auth0.api#PostKeys/errors/-",
       "value": {
         "target": "com.auth0.api#ConnectionKeysLimitReached"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#RateLimitPolicyNotFound",
+      "value": {
+        "type": "structure",
+        "members": {
+          "message": {
+            "target": "smithy.api#String"
+          },
+          "errorCode": {
+            "target": "smithy.api#String"
+          }
+        },
+        "traits": {
+          "smithy.api#error": "client",
+          "smithy.api#httpError": 404,
+          "smithy.api#documentation": "The rate limit policy does not exist: 404 \"not found\" on `/rate-limit-policies/{id}`.",
+          "com.distilled.openapi#errorMatchers": [
+            {
+              "status": 404,
+              "message": {
+                "includes": "not found"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#GetRateLimitPoliciesById/errors/-",
+      "value": {
+        "target": "com.auth0.api#RateLimitPolicyNotFound"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#PatchRateLimitPoliciesById/errors/-",
+      "value": {
+        "target": "com.auth0.api#RateLimitPolicyNotFound"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#DeleteRateLimitPoliciesById/errors/-",
+      "value": {
+        "target": "com.auth0.api#RateLimitPolicyNotFound"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#RateLimitPolicyAlreadyExists",
+      "value": {
+        "type": "structure",
+        "members": {
+          "message": {
+            "target": "smithy.api#String"
+          },
+          "errorCode": {
+            "target": "smithy.api#String"
+          }
+        },
+        "traits": {
+          "smithy.api#error": "client",
+          "smithy.api#httpError": 409,
+          "smithy.api#documentation": "A policy with this resource, consumer and consumer selector exists: 409 \"policy with this resource, consumer, and consumer_selector already exists for this tenant\".",
+          "com.distilled.openapi#errorMatchers": [
+            {
+              "status": 409,
+              "message": {
+                "includes": "already exists"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#PostRateLimitPolicies/errors/-",
+      "value": {
+        "target": "com.auth0.api#RateLimitPolicyAlreadyExists"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#UserAttributeProfileNotFound",
+      "value": {
+        "type": "structure",
+        "members": {
+          "message": {
+            "target": "smithy.api#String"
+          },
+          "errorCode": {
+            "target": "smithy.api#String"
+          }
+        },
+        "traits": {
+          "smithy.api#error": "client",
+          "smithy.api#httpError": 404,
+          "smithy.api#documentation": "The user attribute profile does not exist: 404 \"User attribute profile not found.\".",
+          "com.distilled.openapi#errorMatchers": [
+            {
+              "status": 404,
+              "message": {
+                "includes": "User attribute profile not found"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#GetUserAttributeProfilesById/errors/-",
+      "value": {
+        "target": "com.auth0.api#UserAttributeProfileNotFound"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#PatchUserAttributeProfilesById/errors/-",
+      "value": {
+        "target": "com.auth0.api#UserAttributeProfileNotFound"
       }
     }
   ]
