@@ -5,6 +5,7 @@ import * as S from "@distilled.cloud/core/schema-lite";
 import * as __L from "@distilled.cloud/core/schema-lite";
 import type * as Redacted from "effect/Redacted";
 import { Auth0ServiceErrors } from "../errors.ts";
+import { paginateOffset, paginateCursor } from "../pagination.ts";
 import { Auth0Protocol, type Auth0OpError, type Auth0OpContext } from "../protocol.ts";
 import * as Retry from "../retry.ts";
 import * as T from "../traits.ts";
@@ -1297,7 +1298,7 @@ export interface ActionModuleAction {
 export type GetActionModuleActionsResponseContentActionsList = Array<ActionModuleAction>;
 export interface GetActionModuleActionsResponseContent {
   /** A list of action references. */
-  actions?: GetActionModuleActionsResponseContentActionsList | undefined;
+  actions: GetActionModuleActionsResponseContentActionsList;
   /** The total number of actions using this module. */
   total?: number | undefined;
   /** The page index of the returned results. */
@@ -1341,7 +1342,7 @@ export interface ActionModuleListItem {
 export type GetActionModulesResponseContentModulesList = Array<ActionModuleListItem>;
 export interface GetActionModulesResponseContent {
   /** A list of ActionsModule objects. */
-  modules?: GetActionModulesResponseContentModulesList | undefined;
+  modules: GetActionModulesResponseContentModulesList;
   /** The total number of modules in the tenant. */
   total?: number | undefined;
   /** The page index of the returned results. */
@@ -1407,7 +1408,7 @@ export interface ActionModuleVersion {
 export type GetActionModuleVersionsResponseContentVersionsList = Array<ActionModuleVersion>;
 export interface GetActionModuleVersionsResponseContent {
   /** A list of ActionsModuleVersion objects. */
-  versions?: GetActionModuleVersionsResponseContentVersionsList | undefined;
+  versions: GetActionModuleVersionsResponseContentVersionsList;
   /** The total number of versions for this module. */
   total?: number | undefined;
   /** The page index of the returned results. */
@@ -2466,9 +2467,7 @@ export interface RateLimitPolicy {
 export type ListRateLimitPoliciesPaginatedResponseContentRateLimitPoliciesList =
   Array<RateLimitPolicy>;
 export interface ListRateLimitPoliciesPaginatedResponseContent {
-  rate_limit_policies?:
-    | ListRateLimitPoliciesPaginatedResponseContentRateLimitPoliciesList
-    | undefined;
+  rate_limit_policies: ListRateLimitPoliciesPaginatedResponseContentRateLimitPoliciesList;
   /** A cursor to be used as the "from" query parameter for the next page of results. */
   next?: string | undefined;
 }
@@ -2556,7 +2555,7 @@ export interface RefreshTokenResponseContent {
 export type GetRefreshTokensPaginatedResponseContentRefreshTokensList =
   Array<RefreshTokenResponseContent>;
 export interface GetRefreshTokensPaginatedResponseContent {
-  refresh_tokens?: GetRefreshTokensPaginatedResponseContentRefreshTokensList | undefined;
+  refresh_tokens: GetRefreshTokensPaginatedResponseContentRefreshTokensList;
   /** A cursor to be used as the "from" query parameter for the next page of results. */
   next?: string | undefined;
   [key: string]: unknown;
@@ -2870,9 +2869,7 @@ export type ListUserAttributeProfilesPaginatedResponseContentUserAttributeProfil
 export interface ListUserAttributeProfilesPaginatedResponseContent {
   /** A cursor to be used as the "from" query parameter for the next page of results. */
   next?: string | undefined;
-  user_attribute_profiles?:
-    | ListUserAttributeProfilesPaginatedResponseContentUserAttributeProfilesList
-    | undefined;
+  user_attribute_profiles: ListUserAttributeProfilesPaginatedResponseContentUserAttributeProfilesList;
 }
 export interface GetUserAttributeProfileTemplateRequest {
   /** ID of the user-attribute-profile-template to retrieve. */
@@ -4002,39 +3999,59 @@ export const getActionModule: API.OperationMethod<
 
 export type GetActionModuleActionsError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** List all actions using an Actions Module Lists all actions that are using a specific Actions Module, showing which deployed action versions reference this Actions Module. */
-export const getActionModuleActions: API.OperationMethod<
+export const getActionModuleActions: API.PaginatedOperationMethod<
   GetActionModuleActionsRequest,
   GetActionModuleActionsResponseContent,
   GetActionModuleActionsError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(1568, __c49, 0) as any as S.Schema<GetActionModuleActionsRequest>,
-  output: __S(1575, __c49, 7) as any as S.Schema<GetActionModuleActionsResponseContent>,
-  errors: [BadRequest, Forbidden, NotFound],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetActionModuleActions",
-}));
+  Auth0OpContext,
+  ActionModuleAction
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(1568, __c49, 0) as any as S.Schema<GetActionModuleActionsRequest>,
+    output: __S(1575, __c49, 7) as any as S.Schema<GetActionModuleActionsResponseContent>,
+    errors: [BadRequest, Forbidden, NotFound],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetActionModuleActions",
+    pagination: {
+      mode: "page",
+      inputToken: "page",
+      items: "actions",
+      pageSize: "per_page",
+    } as const,
+  }),
+  paginateOffset,
+) as any;
 
 export type GetActionModulesError = BadRequest | Forbidden | Auth0OpError;
 /** List Actions Modules Retrieve a paginated list of all Actions Modules with optional filtering and totals. */
-export const getActionModules: API.OperationMethod<
+export const getActionModules: API.PaginatedOperationMethod<
   GetActionModulesRequest,
   GetActionModulesResponseContent,
   GetActionModulesError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(1600, __c50, 0) as any as S.Schema<GetActionModulesRequest>,
-  output: __S(1603, __c50, 3) as any as S.Schema<GetActionModulesResponseContent>,
-  errors: [BadRequest, Forbidden],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetActionModules",
-}));
+  Auth0OpContext,
+  ActionModuleListItem
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(1600, __c50, 0) as any as S.Schema<GetActionModulesRequest>,
+    output: __S(1603, __c50, 3) as any as S.Schema<GetActionModulesResponseContent>,
+    errors: [BadRequest, Forbidden],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetActionModules",
+    pagination: {
+      mode: "page",
+      inputToken: "page",
+      items: "modules",
+      pageSize: "per_page",
+    } as const,
+  }),
+  paginateOffset,
+) as any;
 
 export type GetActionModuleVersionError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** Get a specific version of an Actions Module Retrieve the details of a specific, immutable version of an Actions Module. */
@@ -4056,21 +4073,31 @@ export const getActionModuleVersion: API.OperationMethod<
 
 export type GetActionModuleVersionsError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** List all versions of an Actions Module List all published versions of a specific Actions Module. */
-export const getActionModuleVersions: API.OperationMethod<
+export const getActionModuleVersions: API.PaginatedOperationMethod<
   GetActionModuleVersionsRequest,
   GetActionModuleVersionsResponseContent,
   GetActionModuleVersionsError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(1664, __c52, 0) as any as S.Schema<GetActionModuleVersionsRequest>,
-  output: __S(1666, __c52, 2) as any as S.Schema<GetActionModuleVersionsResponseContent>,
-  errors: [BadRequest, Forbidden, NotFound],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetActionModuleVersions",
-}));
+  Auth0OpContext,
+  ActionModuleVersion
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(1664, __c52, 0) as any as S.Schema<GetActionModuleVersionsRequest>,
+    output: __S(1666, __c52, 2) as any as S.Schema<GetActionModuleVersionsResponseContent>,
+    errors: [BadRequest, Forbidden, NotFound],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetActionModuleVersions",
+    pagination: {
+      mode: "page",
+      inputToken: "page",
+      items: "versions",
+      pageSize: "per_page",
+    } as const,
+  }),
+  paginateOffset,
+) as any;
 
 export type GetAgentError = Forbidden | NotFound | Auth0OpError;
 /** Get an agent Get an agent */
@@ -4092,21 +4119,32 @@ export const getAgent: API.OperationMethod<
 
 export type GetAgentsError = BadRequest | Forbidden | Auth0OpError;
 /** Get agents Get agents */
-export const getAgents: API.OperationMethod<
+export const getAgents: API.PaginatedOperationMethod<
   GetAgentsRequest,
   ListAgentsResponseContent,
   GetAgentsError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(1728, __c54, 0) as any as S.Schema<GetAgentsRequest>,
-  output: __S(1730, __c54, 2) as any as S.Schema<ListAgentsResponseContent>,
-  errors: [BadRequest, Forbidden],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetAgents",
-}));
+  Auth0OpContext,
+  AgentResponseContent
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(1728, __c54, 0) as any as S.Schema<GetAgentsRequest>,
+    output: __S(1730, __c54, 2) as any as S.Schema<ListAgentsResponseContent>,
+    errors: [BadRequest, Forbidden],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetAgents",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "agents",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetAllKeysNetworkAclsError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** Get all Network ACL keys Retrieve all keys used to verify HTTP Message Signatures on Network ACL rules, ordered by creation time descending. */
@@ -4128,21 +4166,32 @@ export const getAllKeysNetworkAcls: API.OperationMethod<
 
 export type GetClientGrantsSearchError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** Search client grants Search client grants using SCIM or Lucene filter syntax with low-latency, eventually consistent results. Use the parser parameter to specify "scim" or "lucene" syntax (default: "lucene"). This endpoint provides an alternative to the standard GET /client-grants endpoint with better performance for complex queries. Results may not reflect recent updates immediately. */
-export const getClientGrantsSearch: API.OperationMethod<
+export const getClientGrantsSearch: API.PaginatedOperationMethod<
   GetClientGrantsSearchRequest,
   SearchClientGrantsResponseContent,
   GetClientGrantsSearchError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(1792, __c56, 0) as any as S.Schema<GetClientGrantsSearchRequest>,
-  output: __S(1795, __c56, 3) as any as S.Schema<SearchClientGrantsResponseContent>,
-  errors: [BadRequest, Forbidden, NotFound],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetClientGrantsSearch",
-}));
+  Auth0OpContext,
+  ClientGrantResponseContent
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(1792, __c56, 0) as any as S.Schema<GetClientGrantsSearchRequest>,
+    output: __S(1795, __c56, 3) as any as S.Schema<SearchClientGrantsResponseContent>,
+    errors: [BadRequest, Forbidden, NotFound],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetClientGrantsSearch",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "client_grants",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetClientProfileError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** Get a client profile Retrieve a single client profile by its identifier. Returns <code>404</code> if no profile with the given ID exists for the tenant. */
@@ -4164,39 +4213,61 @@ export const getClientProfile: API.OperationMethod<
 
 export type GetClientProfilesError = BadRequest | Forbidden | Auth0OpError;
 /** List client profiles Retrieve a paginated list of client profiles for the tenant. Uses checkpoint pagination: pass the <code>next</code> cursor from a previous response as the <code>from</code> query parameter to retrieve the following page. */
-export const getClientProfiles: API.OperationMethod<
+export const getClientProfiles: API.PaginatedOperationMethod<
   GetClientProfilesRequest,
   ListClientProfilesPaginatedResponseContent,
   GetClientProfilesError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(1856, __c58, 0) as any as S.Schema<GetClientProfilesRequest>,
-  output: __S(1858, __c58, 2) as any as S.Schema<ListClientProfilesPaginatedResponseContent>,
-  errors: [BadRequest, Forbidden],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetClientProfiles",
-}));
+  Auth0OpContext,
+  ClientProfile
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(1856, __c58, 0) as any as S.Schema<GetClientProfilesRequest>,
+    output: __S(1858, __c58, 2) as any as S.Schema<ListClientProfilesPaginatedResponseContent>,
+    errors: [BadRequest, Forbidden],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetClientProfiles",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "client_profiles",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetClientsSearchError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** Search clients using SCIM or Lucene filter syntax Search clients using SCIM or Lucene filter syntax with low-latency, eventually consistent results. Use the parser parameter to specify "scim" or "lucene" syntax (default: "lucene"). This endpoint provides an alternative to the standard GET /clients endpoint with better performance for complex queries. Results may not reflect recent updates immediately. - This endpoint only supports `read:clients` and `read:client_summary` scopes. The `read:client_keys` and `read:client_credentials` scopes are not supported. - The following fields are never returned by this endpoint: - `client_secret` - `encryption_key` - `signing_keys` - `owners` - `addons` */
-export const getClientsSearch: API.OperationMethod<
+export const getClientsSearch: API.PaginatedOperationMethod<
   GetClientsSearchRequest,
   SearchClientsResponseContent,
   GetClientsSearchError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(1888, __c59, 0) as any as S.Schema<GetClientsSearchRequest>,
-  output: __S(1929, __c60, 9) as any as S.Schema<SearchClientsResponseContent>,
-  errors: [BadRequest, Forbidden, NotFound],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetClientsSearch",
-}));
+  Auth0OpContext,
+  ClientSearchResponse
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(1888, __c59, 0) as any as S.Schema<GetClientsSearchRequest>,
+    output: __S(1929, __c60, 9) as any as S.Schema<SearchClientsResponseContent>,
+    errors: [BadRequest, Forbidden, NotFound],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetClientsSearch",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "clients",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetExperimentError = Forbidden | NotFound | Auth0OpError;
 /** Get an experiment by ID. Retrieve a single experiment with its allocations by ID. */
@@ -4218,21 +4289,32 @@ export const getExperiment: API.OperationMethod<
 
 export type GetExperimentsError = BadRequest | Forbidden | Auth0OpError;
 /** List experiments for the tenant. Retrieve a paginated list of experiments for the tenant, with optional filters. */
-export const getExperiments: API.OperationMethod<
+export const getExperiments: API.PaginatedOperationMethod<
   GetExperimentsRequest,
   ListExperimentsResponseContent,
   GetExperimentsError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(2048, __c64, 0) as any as S.Schema<GetExperimentsRequest>,
-  output: __S(2050, __c64, 2) as any as S.Schema<ListExperimentsResponseContent>,
-  errors: [BadRequest, Forbidden],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetExperiments",
-}));
+  Auth0OpContext,
+  ExperimentListItem
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(2048, __c64, 0) as any as S.Schema<GetExperimentsRequest>,
+    output: __S(2050, __c64, 2) as any as S.Schema<ListExperimentsResponseContent>,
+    errors: [BadRequest, Forbidden],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetExperiments",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "experiments",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetFeatureFlagError = Forbidden | NotFound | Auth0OpError;
 /** Get a feature flag by ID. Retrieve a single feature flag by its ID. */
@@ -4254,21 +4336,32 @@ export const getFeatureFlag: API.OperationMethod<
 
 export type GetFeatureFlagsError = BadRequest | Forbidden | Auth0OpError;
 /** List feature flags for the tenant. Retrieve a paginated list of feature flags for the tenant. */
-export const getFeatureFlags: API.OperationMethod<
+export const getFeatureFlags: API.PaginatedOperationMethod<
   GetFeatureFlagsRequest,
   ListFeatureFlagsResponseContent,
   GetFeatureFlagsError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(2112, __c66, 0) as any as S.Schema<GetFeatureFlagsRequest>,
-  output: __S(2114, __c66, 2) as any as S.Schema<ListFeatureFlagsResponseContent>,
-  errors: [BadRequest, Forbidden],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetFeatureFlags",
-}));
+  Auth0OpContext,
+  FeatureFlag
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(2112, __c66, 0) as any as S.Schema<GetFeatureFlagsRequest>,
+    output: __S(2114, __c66, 2) as any as S.Schema<ListFeatureFlagsResponseContent>,
+    errors: [BadRequest, Forbidden],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetFeatureFlags",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "feature_flags",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetKeysNetworkAclsError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** Get a Network ACL Key Retrieve a specific key used to verify HTTP Message Signatures on Network ACL rules. */
@@ -4308,21 +4401,32 @@ export const getOrganizationClient: API.OperationMethod<
 
 export type GetOrganizationClientsError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** List organization client associations List all clients associated with an organization, using checkpoint pagination. <ul> <li> <b>Note</b>: The first time you call this endpoint, omit the <code>from</code> parameter. If there are more results, a <code>next</code> value is included in the response. You can use this for subsequent API calls. When <code>next</code> is no longer included in the response, no further results are remaining. </li> </ul> */
-export const getOrganizationClients: API.OperationMethod<
+export const getOrganizationClients: API.PaginatedOperationMethod<
   GetOrganizationClientsRequest,
   ListOrganizationClientsResponseContent,
   GetOrganizationClientsError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(2208, __c69, 0) as any as S.Schema<GetOrganizationClientsRequest>,
-  output: __S(2209, __c69, 1) as any as S.Schema<ListOrganizationClientsResponseContent>,
-  errors: [BadRequest, Forbidden, NotFound],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetOrganizationClients",
-}));
+  Auth0OpContext,
+  OrganizationClient
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(2208, __c69, 0) as any as S.Schema<GetOrganizationClientsRequest>,
+    output: __S(2209, __c69, 1) as any as S.Schema<ListOrganizationClientsResponseContent>,
+    errors: [BadRequest, Forbidden, NotFound],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetOrganizationClients",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "clients",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetOrganizationConnectionError = Forbidden | NotFound | Auth0OpError;
 /** Get a specific connection associated with an organization */
@@ -4344,57 +4448,83 @@ export const getOrganizationConnection: API.OperationMethod<
 
 export type GetOrganizationConnectionsError = BadRequest | Forbidden | Auth0OpError;
 /** Get connections associated with an organization */
-export const getOrganizationConnections: API.OperationMethod<
+export const getOrganizationConnections: API.PaginatedOperationMethod<
   GetOrganizationConnectionsRequest,
   GetOrganizationConnectionsResponse,
   GetOrganizationConnectionsError,
   Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(2272, __c71, 0) as any as S.Schema<GetOrganizationConnectionsRequest>,
-  output: __S(2273, __c71, 1) as any as S.Schema<GetOrganizationConnectionsResponse>,
-  errors: [BadRequest, Forbidden],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetOrganizationConnections",
-}));
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(2272, __c71, 0) as any as S.Schema<GetOrganizationConnectionsRequest>,
+    output: __S(2273, __c71, 1) as any as S.Schema<GetOrganizationConnectionsResponse>,
+    errors: [BadRequest, Forbidden],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetOrganizationConnections",
+    pagination: { mode: "page", inputToken: "page", items: "body", pageSize: "per_page" } as const,
+  }),
+  paginateOffset,
+);
 
 export type GetOrganizationRoleGroupsError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** List the groups assigned to a role in the context of an organization Retrieve the list of groups assigned to a role in the context of an organization. */
-export const getOrganizationRoleGroups: API.OperationMethod<
+export const getOrganizationRoleGroups: API.PaginatedOperationMethod<
   GetOrganizationRoleGroupsRequest,
   ListOrganizationRoleGroupsResponseContent,
   GetOrganizationRoleGroupsError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(2304, __c72, 0) as any as S.Schema<GetOrganizationRoleGroupsRequest>,
-  output: __S(2307, __c72, 3) as any as S.Schema<ListOrganizationRoleGroupsResponseContent>,
-  errors: [BadRequest, Forbidden, NotFound],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetOrganizationRoleGroups",
-}));
+  Auth0OpContext,
+  RoleGroup
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(2304, __c72, 0) as any as S.Schema<GetOrganizationRoleGroupsRequest>,
+    output: __S(2307, __c72, 3) as any as S.Schema<ListOrganizationRoleGroupsResponseContent>,
+    errors: [BadRequest, Forbidden, NotFound],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetOrganizationRoleGroups",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "groups",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetOrganizationRoleMembersError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** List the members assigned to a role in the context of an organization List the organization members assigned a specific role within the context of an organization. <ul> <li> <b>Note</b>: Returns only members with direct role assignments. For groups assigned to this role within the organization, use <code>GET /api/v2/organizations/{organization_id}/roles/{role_id}/groups</code>. </li> </ul> */
-export const getOrganizationRoleMembers: API.OperationMethod<
+export const getOrganizationRoleMembers: API.PaginatedOperationMethod<
   GetOrganizationRoleMembersRequest,
   ListOrganizationRoleMembersResponseContent,
   GetOrganizationRoleMembersError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(2336, __c73, 0) as any as S.Schema<GetOrganizationRoleMembersRequest>,
-  output: __S(2339, __c73, 3) as any as S.Schema<ListOrganizationRoleMembersResponseContent>,
-  errors: [BadRequest, Forbidden, NotFound],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetOrganizationRoleMembers",
-}));
+  Auth0OpContext,
+  RoleMember
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(2336, __c73, 0) as any as S.Schema<GetOrganizationRoleMembersRequest>,
+    output: __S(2339, __c73, 3) as any as S.Schema<ListOrganizationRoleMembersResponseContent>,
+    errors: [BadRequest, Forbidden, NotFound],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetOrganizationRoleMembers",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "members",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetPortalError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** Get a portal */
@@ -4416,21 +4546,32 @@ export const getPortal: API.OperationMethod<
 
 export type GetRateLimitPoliciesError = BadRequest | Forbidden | Auth0OpError;
 /** Get rate limit policies */
-export const getRateLimitPolicies: API.OperationMethod<
+export const getRateLimitPolicies: API.PaginatedOperationMethod<
   GetRateLimitPoliciesRequest,
   ListRateLimitPoliciesPaginatedResponseContent,
   GetRateLimitPoliciesError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(2528, __c79, 0) as any as S.Schema<GetRateLimitPoliciesRequest>,
-  output: __S(2530, __c79, 2) as any as S.Schema<ListRateLimitPoliciesPaginatedResponseContent>,
-  errors: [BadRequest, Forbidden],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetRateLimitPolicies",
-}));
+  Auth0OpContext,
+  RateLimitPolicy
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(2528, __c79, 0) as any as S.Schema<GetRateLimitPoliciesRequest>,
+    output: __S(2530, __c79, 2) as any as S.Schema<ListRateLimitPoliciesPaginatedResponseContent>,
+    errors: [BadRequest, Forbidden],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetRateLimitPolicies",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "rate_limit_policies",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetRateLimitPolicyError = Forbidden | NotFound | Auth0OpError;
 /** Get a rate limit policy */
@@ -4452,57 +4593,90 @@ export const getRateLimitPolicy: API.OperationMethod<
 
 export type GetRefreshTokensError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** Get refresh tokens Retrieve a paginated list of refresh tokens for a specific user, with optional filtering by client ID. Results are sorted by credential_id ascending. */
-export const getRefreshTokens: API.OperationMethod<
+export const getRefreshTokens: API.PaginatedOperationMethod<
   GetRefreshTokensRequest,
   GetRefreshTokensPaginatedResponseContent,
   GetRefreshTokensError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(2592, __c81, 0) as any as S.Schema<GetRefreshTokensRequest>,
-  output: __S(2598, __c81, 6) as any as S.Schema<GetRefreshTokensPaginatedResponseContent>,
-  errors: [BadRequest, Forbidden, NotFound],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetRefreshTokens",
-}));
+  Auth0OpContext,
+  RefreshTokenResponseContent
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(2592, __c81, 0) as any as S.Schema<GetRefreshTokensRequest>,
+    output: __S(2598, __c81, 6) as any as S.Schema<GetRefreshTokensPaginatedResponseContent>,
+    errors: [BadRequest, Forbidden, NotFound],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetRefreshTokens",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "refresh_tokens",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetResourceServersSearchError = BadRequest | Forbidden | NotFound | Auth0OpError;
 /** Search resource servers Search resource servers using SCIM or Lucene filter syntax with low-latency, eventually consistent results. Use the parser parameter to specify "scim" or "lucene" syntax (default: "lucene"). This endpoint provides an alternative to the standard GET /resource-servers endpoint with better performance for complex queries. Results may not reflect recent updates immediately. The `signing_secret` field is not supported by this endpoint. */
-export const getResourceServersSearch: API.OperationMethod<
+export const getResourceServersSearch: API.PaginatedOperationMethod<
   GetResourceServersSearchRequest,
   SearchResourceServersResponseContent,
   GetResourceServersSearchError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(2624, __c82, 0) as any as S.Schema<GetResourceServersSearchRequest>,
-  output: __S(2640, __c82, 16) as any as S.Schema<SearchResourceServersResponseContent>,
-  errors: [BadRequest, Forbidden, NotFound],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetResourceServersSearch",
-}));
+  Auth0OpContext,
+  ResourceServerSearchResponse
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(2624, __c82, 0) as any as S.Schema<GetResourceServersSearchRequest>,
+    output: __S(2640, __c82, 16) as any as S.Schema<SearchResourceServersResponseContent>,
+    errors: [BadRequest, Forbidden, NotFound],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetResourceServersSearch",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "resource_servers",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetSearchError = BadRequest | Forbidden | Auth0OpError;
 /** Search organizations Retrieve details of organizations matching a search criteria. It is possible to: - Specify a search criteria for organizations - Search via `name` - Search via `display_name` - Substring matching (`contains` and `ends-with`) requires at least 3 characters - Use wildcards The `q` query parameter can be used to get organizations that match the specified criteria on `name` OR `display_name`. This endpoint supports SCIM or Lucene filter syntax with low-latency, cursor-based pagination. Use the `parser` parameter to specify "scim" or "lucene" syntax (default: "lucene"). Results are eventually consistent and may not reflect recent updates immediately. **Sortable fields:** `name`, `display_name`, `created_at` (ascending only). Defaults to insertion order (oldest first). */
-export const getSearch: API.OperationMethod<
+export const getSearch: API.PaginatedOperationMethod<
   GetSearchRequest,
   SearchOrganizationsPaginatedResponseContent,
   GetSearchError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(2656, __c83, 0) as any as S.Schema<GetSearchRequest>,
-  output: __S(2661, __c83, 5) as any as S.Schema<SearchOrganizationsPaginatedResponseContent>,
-  errors: [BadRequest, Forbidden],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetSearch",
-}));
+  Auth0OpContext,
+  SearchOrganization
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(2656, __c83, 0) as any as S.Schema<GetSearchRequest>,
+    output: __S(2661, __c83, 5) as any as S.Schema<SearchOrganizationsPaginatedResponseContent>,
+    errors: [BadRequest, Forbidden],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetSearch",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "organizations",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetSegmentError = Forbidden | NotFound | Auth0OpError;
 /** Get a segment by ID. Retrieve a single segment by its ID. */
@@ -4524,21 +4698,32 @@ export const getSegment: API.OperationMethod<
 
 export type GetSegmentsError = BadRequest | Forbidden | Auth0OpError;
 /** List segments for the tenant. Retrieve a paginated list of segments for the tenant. */
-export const getSegments: API.OperationMethod<
+export const getSegments: API.PaginatedOperationMethod<
   GetSegmentsRequest,
   ListSegmentsResponseContent,
   GetSegmentsError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(2720, __c85, 0) as any as S.Schema<GetSegmentsRequest>,
-  output: __S(2722, __c85, 2) as any as S.Schema<ListSegmentsResponseContent>,
-  errors: [BadRequest, Forbidden],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetSegments",
-}));
+  Auth0OpContext,
+  Segment
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(2720, __c85, 0) as any as S.Schema<GetSegmentsRequest>,
+    output: __S(2722, __c85, 2) as any as S.Schema<ListSegmentsResponseContent>,
+    errors: [BadRequest, Forbidden],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetSegments",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "segments",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetSupplementalSignalsError = Forbidden | NotFound | Auth0OpError;
 /** Get the supplemental signals configuration for a tenant Get the supplemental signals configuration for a tenant. */
@@ -4578,21 +4763,36 @@ export const getUserAttributeProfile: API.OperationMethod<
 
 export type GetUserAttributeProfilesError = BadRequest | Forbidden | Auth0OpError;
 /** Get User Attribute Profiles Retrieve a list of User Attribute Profiles. This endpoint supports Checkpoint pagination. */
-export const getUserAttributeProfiles: API.OperationMethod<
+export const getUserAttributeProfiles: API.PaginatedOperationMethod<
   GetUserAttributeProfilesRequest,
   ListUserAttributeProfilesPaginatedResponseContent,
   GetUserAttributeProfilesError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(2880, __c90, 0) as any as S.Schema<GetUserAttributeProfilesRequest>,
-  output: __S(2882, __c90, 2) as any as S.Schema<ListUserAttributeProfilesPaginatedResponseContent>,
-  errors: [BadRequest, Forbidden],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetUserAttributeProfiles",
-}));
+  Auth0OpContext,
+  UserAttributeProfile
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(2880, __c90, 0) as any as S.Schema<GetUserAttributeProfilesRequest>,
+    output: __S(
+      2882,
+      __c90,
+      2,
+    ) as any as S.Schema<ListUserAttributeProfilesPaginatedResponseContent>,
+    errors: [BadRequest, Forbidden],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetUserAttributeProfiles",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "user_attribute_profiles",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type GetUserAttributeProfileTemplateError = Forbidden | NotFound | Auth0OpError;
 /** Get User Attribute Profile Template Retrieve a User Attribute Profile Template. */
@@ -4722,25 +4922,36 @@ export const getWorkloadIdentityIssuer: API.OperationMethod<
 
 export type GetWorkloadIdentityIssuersError = BadRequest | Forbidden | Auth0OpError;
 /** List workload identity issuers List the tenant's workload identity issuers, newest first by <code>created_at</code>. Uses checkpoint pagination: pass the <code>next</code> cursor from a previous response as the <code>from</code> query parameter to retrieve the following page. */
-export const getWorkloadIdentityIssuers: API.OperationMethod<
+export const getWorkloadIdentityIssuers: API.PaginatedOperationMethod<
   GetWorkloadIdentityIssuersRequest,
   ListWorkloadIdentityIssuersPaginatedResponseContent,
   GetWorkloadIdentityIssuersError,
-  Auth0OpContext
-> = /*@__PURE__*/ API.make(() => ({
-  input: __S(3200, __c100, 0) as any as S.Schema<GetWorkloadIdentityIssuersRequest>,
-  output: __S(
-    3202,
-    __c100,
-    2,
-  ) as any as S.Schema<ListWorkloadIdentityIssuersPaginatedResponseContent>,
-  errors: [BadRequest, Forbidden],
-  serviceErrors: Auth0ServiceErrors,
-  protocol: Auth0Protocol,
-  retry: Retry.Retry,
-  telemetry: TELEMETRY,
-  span: "GetWorkloadIdentityIssuers",
-}));
+  Auth0OpContext,
+  WorkloadIdentityIssuer
+> = /*@__PURE__*/ API.makePaginated(
+  () => ({
+    input: __S(3200, __c100, 0) as any as S.Schema<GetWorkloadIdentityIssuersRequest>,
+    output: __S(
+      3202,
+      __c100,
+      2,
+    ) as any as S.Schema<ListWorkloadIdentityIssuersPaginatedResponseContent>,
+    errors: [BadRequest, Forbidden],
+    serviceErrors: Auth0ServiceErrors,
+    protocol: Auth0Protocol,
+    retry: Retry.Retry,
+    telemetry: TELEMETRY,
+    span: "GetWorkloadIdentityIssuers",
+    pagination: {
+      mode: "cursor",
+      inputToken: "from",
+      outputToken: "next",
+      items: "workload_identity_issuers",
+      pageSize: "take",
+    } as const,
+  }),
+  paginateCursor,
+) as any;
 
 export type ListPortalsError = Forbidden | NotFound | Auth0OpError;
 /** Retrieve all portals */
@@ -6024,7 +6235,7 @@ function __c49(j: number): any {
     case 7:
       return S.suspend(() =>
         S.Struct({
-          actions: S.optional(__S(1574, __c49, 6)),
+          actions: __S(1574, __c49, 6),
           total: S.optional(S.Number),
           page: S.optional(S.Number),
           per_page: S.optional(S.Number),
@@ -6061,7 +6272,7 @@ function __c50(j: number): any {
     case 3:
       return S.suspend(() =>
         S.Struct({
-          modules: S.optional(__S(1602, __c50, 2)),
+          modules: __S(1602, __c50, 2),
           total: S.optional(S.Number),
           page: S.optional(S.Number),
           per_page: S.optional(S.Number),
@@ -6097,7 +6308,7 @@ function __c52(j: number): any {
     case 2:
       return S.suspend(() =>
         S.Struct({
-          versions: S.optional(__S(1665, __c52, 1)),
+          versions: __S(1665, __c52, 1),
           total: S.optional(S.Number),
           page: S.optional(S.Number),
           per_page: S.optional(S.Number),
@@ -6997,7 +7208,7 @@ function __c79(j: number): any {
     case 2:
       return S.suspend(() =>
         S.Struct({
-          rate_limit_policies: S.optional(__S(2529, __c79, 1)),
+          rate_limit_policies: __S(2529, __c79, 1),
           next: S.optional(S.String),
         }),
       ).annotate({ identifier: "ListRateLimitPoliciesPaginatedResponseContent" });
@@ -7078,7 +7289,7 @@ function __c81(j: number): any {
       return S.suspend(() =>
         S.StructWithRest(
           S.Struct({
-            refresh_tokens: S.optional(__S(2597, __c81, 5)),
+            refresh_tokens: __S(2597, __c81, 5),
             next: S.optional(S.String),
           }),
           [S.Record(S.String, S.Unknown)],
@@ -7363,7 +7574,7 @@ function __c90(j: number): any {
       return S.suspend(() =>
         S.Struct({
           next: S.optional(S.String),
-          user_attribute_profiles: S.optional(__S(2881, __c90, 1)),
+          user_attribute_profiles: __S(2881, __c90, 1),
         }),
       ).annotate({ identifier: "ListUserAttributeProfilesPaginatedResponseContent" });
   }

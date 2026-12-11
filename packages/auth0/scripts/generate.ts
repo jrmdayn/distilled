@@ -55,18 +55,22 @@ const auth0Spec: SdkSpec = {
     `export const ${name} = S.Unknown as any as S.Schema<${name}>;\n`,
   ],
 
-  // Auth0 list endpoints page with `page`/`per_page`; some also expose
-  // cursor-style `from`/`take`. Converter-stamped traits pick a profile.
+  // Auth0 lists page by offset (`page`/`per_page`, 0-based, src/pagination.ts
+  // `paginateOffset`) or by checkpoint (`from`/`take` in, `next` out, core's
+  // `paginateCursor`). patches/pagination.patch.json stamps the trait; its
+  // `mode` picks the profile.
   paginationProfiles: {
     cursor: {
       strategy: "paginateCursor",
       itemsFallback: "items",
     },
     page: {
-      strategy: "paginatePageNumber",
+      strategy: "paginateOffset",
+      requires: () => ["inputToken", "items"],
       itemsFallback: "",
     },
   },
+  paginationProfileFor: (trait) => (trait.mode === "cursor" ? "cursor" : "page"),
 
   operationDecl: {
     contextType: "Auth0OpContext",
