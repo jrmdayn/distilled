@@ -384,6 +384,62 @@
       "value": {
         "target": "com.auth0.api#ConnectionNotFound"
       }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#ScimNotSupported",
+      "value": {
+        "type": "structure",
+        "members": {
+          "message": {
+            "target": "smithy.api#String"
+          },
+          "errorCode": {
+            "target": "smithy.api#String"
+          }
+        },
+        "traits": {
+          "smithy.api#error": "client",
+          "smithy.api#httpError": 404,
+          "smithy.api#documentation": "The connection's strategy has no inbound SCIM (a database or social connection): 404 \"This connection type does not support SCIM. \u2026\".",
+          "com.distilled.openapi#errorMatchers": [
+            {
+              "status": 404,
+              "message": {
+                "includes": "does not support SCIM"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#GetScimConfiguration/errors/-",
+      "value": {
+        "target": "com.auth0.api#ScimNotSupported"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#PostScimConfiguration/errors/-",
+      "value": {
+        "target": "com.auth0.api#ScimNotSupported"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#GetScimTokens/errors/-",
+      "value": {
+        "target": "com.auth0.api#ScimNotSupported"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/shapes/com.auth0.api#PostScimToken/errors/-",
+      "value": {
+        "target": "com.auth0.api#ScimNotSupported"
+      }
     }
   ]
 }
