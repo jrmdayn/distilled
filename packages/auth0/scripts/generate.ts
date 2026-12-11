@@ -42,10 +42,14 @@ const auth0Spec: SdkSpec = {
   memberTraitPipes: {
     [SENSITIVE_TRAIT]: "T.SensitiveValue",
   },
+  // A body-bound Blob is a binary multipart part (the users-import file):
+  // core's multipart encoder sends a Blob or File as a file part.
   memberTsType: (m) =>
     SENSITIVE_TRAIT in m.traits
       ? `string | Redacted.Redacted<string>${m.nullable ? " | null" : ""}`
-      : undefined,
+      : m.target === "smithy.api#Blob"
+        ? "string | File | Blob"
+        : undefined,
 
   // Unions surface as TS type unions over an opaque schema — the REST
   // protocol passes union content through verbatim (wire names ARE the TS
